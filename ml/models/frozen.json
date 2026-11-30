@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-18T16:55:27+00:00",
+  "model_id": "cry-a021629081",
+  "threshold": 0.94,
+  "files": {
+    "src/audio/features.c": "f8b3ae9285694403fb1e018ef410d37ef8ca95d489a932fc94364599f6ba012d",
+    "src/audio/features.h": "c634791fdd1e343031c77736627b9d89d27e928bf505ee3ae7c52a50de9e62c7",
+    "src/audio/cry_model.c": "80116ed5e62db695c3f580afcb6afb344b1cff4899ceb5de7cddc21de6bba060",
+    "src/audio/cry_model_data.h": "e14eb0fd5e68afdb7e1fd692acf1f5d00560b0e19db0129027bf2a8ffb449ae1",
+    "src/core/logic.c": "1fc51074a6b40229d238d1ea1b4a1cec00714dca72516feac211e14a9792ad59",
+    "src/app/app.h": "f1c46eb68068f63ac17e3ab11aacf8376b0f617131e1d4dad9ff95390dad3ac4",
+    "ml/models/model.json": "7303f669c4f6d34f34e25af87989223abf453a1ac04456f00a2b7cc79ca1a87b",
+    "ml/manifest/splits.json": "312d70b1f0c3f2c4efc6d3dd112c12a045b7dfa403b82daac3d599a3f9fda5da",
+    "ml/train.py": "807f9b61246169f8e157373134b8c5f9cb0b0e2354bad2a0e3b0ca7ca90dc3f7",
+    "ml/build_features.py": "488f42aa758b1d1a183a45ce6ab5b67955d289856104b43cca8df435495f3368",
+    "ml/audio_io.py": "6bba4c03b6473229c9848a4aa177fa2de4667911cf6f4fc84261e28d8a88bdf9"
+  }
+}

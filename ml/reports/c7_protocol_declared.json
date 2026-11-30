@@ -1,0 +1,22 @@
+{
+ "declared_utc": "2026-11-29T15:39:59+00:00",
+ "file_sha256": {
+  "ml/c7/PROTOCOL.md": "91b5eadafe45318326378a56e15d4e7ea6268fc09751686f119758347be52cb8",
+  "ml/c7/c7.py": "dd715b4187bf00124f251133b1cfedb6f411283ba1f7e4fc309c05de24051232",
+  "ml/tests/test_c7.py": "5eb5e147266141177307f4598b2c5fb5d83a4687e217a6c12200d75698b9ce96",
+  "ml/c6/c6.py": "0b64a77fe62b1442223053f7c943c001ecdb57e938c6e51ddee02858b21c0781",
+  "ml/reports/c6_frozen.json": "e85968a693c89e6b27eb528f026d704b9c73e25a8712149ea429e531977d603f",
+  "ml/data/c6/dev_0of2.jsonl": "472025889ef85def3ef44ecd88662cd5eadc80f7764018700822a559a52770bf",
+  "ml/data/c6/dev_1of2.jsonl": "ddcd9a34d8df66dc6aeaa43d04dc4c6796d1be1e8be024f1791f83c67ac04374",
+  "ml/data/cache/features_train.npz": "25f4c64fa653ede79662f74b6c8d7933cc1a67a0fa6c6549461b310ef4fb4e56",
+  "ml/models/model.json": "7303f669c4f6d34f34e25af87989223abf453a1ac04456f00a2b7cc79ca1a87b"
+ },
+ "codex_files_sha256": {
+  "confirmation_diagnostic.json": "f1724062801319a3f3d026492814621c62ec91aa5ba9eb9432fbf40f5cf7109d",
+  "excerpt_supervision_diagnostic.json": "ec2614556fa09e38e36311c39cb9c9d5122f64ca4cc58594f358b9901e2d04e2",
+  "results.json": "791ce684d5f6106deaeec6390d980df46205e86f6c5553bf8802883c26fb24be",
+  "screen.py": "4fdebce0a259193c270baae0a724abbfae1da436685b8f81cd6179860867e144"
+ },
+ "c7_outputs_exist": false,
+ "smoke_test": "scoring path run on 3 development groups before declaration (output shapes and exact C6-cache match only, temporary folder, no scores shown)"
+}

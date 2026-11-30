@@ -1,0 +1,12 @@
+{
+ "declared_utc": "2026-11-21T05:38:53+00:00",
+ "section_sha256": "e531d6f794045a98ee02999eaa54e56e0133c601b86dbe3510b6fd0969c0f637",
+ "file_sha256": {
+  "ml/c2/c3g.py": "aef109f60dd4bc2d12011191809ebbfbf17fc0b055356a254ab055e1a4432d93",
+  "ml/reports/c3g_audit.json": "cfca2df1a2081281f28d920772a0ff8ec51a406ce86e587339630ea948331e21",
+  "ml/tests/test_c3f_helpers.py": "f4eecbf4841591159312738cfd8f1a63a36e47bea068aedcc8c162ab011c05fa"
+ },
+ "c3g_outputs_exist": false,
+ "hw09_val_scored_before": false,
+ "holdout_opened_before": false
+}

@@ -1,0 +1,52 @@
+{
+ "note": "training out-of-fold only; C5 FAILED selection; nothing frozen; sim val and 12 HW-10 snapshots NOT scored",
+ "strictest_point_3of5_0.99": {
+  "playback": {
+   "tp": 817,
+   "cries": 948,
+   "fp": 186,
+   "noncry": 4116
+  },
+  "clean": {
+   "tp": 303,
+   "cries": 316,
+   "fp": 53,
+   "noncry": 1372
+  },
+  "B1": {
+   "tp": 302,
+   "cries": 316,
+   "fp": 70,
+   "noncry": 1372
+  },
+  "B2": {
+   "tp": 262,
+   "cries": 316,
+   "fp": 52,
+   "noncry": 1372
+  },
+  "B3": {
+   "tp": 253,
+   "cries": 316,
+   "fp": 64,
+   "noncry": 1372
+  },
+  "BQ": {
+   "tp": 146,
+   "cries": 316,
+   "fp": 25,
+   "noncry": 1372
+  },
+  "silence": {
+   "tp": 0,
+   "cries": 0,
+   "fp": 0,
+   "noncry": 320
+  }
+ },
+ "minimum_over_grid": {
+  "playback_fa": 0.0452,
+  "clean_fa": 0.0386,
+  "BQ_fa": 0.0182
+ }
+}

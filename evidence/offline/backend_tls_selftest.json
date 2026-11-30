@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "checks": {
+    "health_over_tls_with_pinned_ca": true,
+    "device_post_ok": true,
+    "wrong_token_rejected": true,
+    "app_reads_alert": true,
+    "untrusted_ca_rejected": true,
+    "plain_http_refused": true,
+    "tls12_ecdhe_ecdsa_aes128gcm_available": true
+  },
+  "mcu_suite_negotiated": [
+    "TLSv1.2",
+    "ECDHE-ECDSA-AES128-GCM-SHA256"
+  ],
+  "pass": true
+}

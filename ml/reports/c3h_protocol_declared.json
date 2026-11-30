@@ -1,0 +1,14 @@
+{
+ "declared_utc": "2026-11-21T07:53:11+00:00",
+ "section_sha256": "0c56eed9303b041df2820523460cf8c3d6e5008a5df678dcdbd9c9616dbaa7cc",
+ "file_sha256": {
+  "ml/c2/c3h.py": "19c01837b3b52dd78e603987756576bac47bcf016c678facf7d142c382252e12",
+  "ml/reports/c3h_label_exclusions.json": "76d54e7cb7f6c18741d253b85b9583926624d8e0f0cebc7dc3fc27bbdd798506",
+  "ml/reports/label_audit_device.json": "2d292575c2379438df69c6ddd73ce7d3b5a94665530dd76e1cb521998826cb8f",
+  "ml/diag/label_audit_device.py": "571fa7c31df68ab22077d4d5efc22e7757a5002601a852c81d28e8ba7837262c",
+  "ml/tests/test_c3f_helpers.py": "7559c825ec56dc2a3832149c2acab6c306078068959af5ec25c5e0ddf862ebc1"
+ },
+ "c3h_outputs_exist": false,
+ "hw09_val_scored_before": false,
+ "holdout_opened_before": false
+}

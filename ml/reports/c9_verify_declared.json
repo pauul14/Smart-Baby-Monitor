@@ -1,0 +1,18 @@
+{
+ "declared_utc": "2026-11-30T11:25:06+00:00",
+ "sha256": {
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\c9\\VERIFY.md": "a199e579c9599d53a5cfbbb77c276470b084bae562330fb6e503cf7b2746ab59",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\c9\\verify.py": "1503391330cc8ad0f7b0ea3a62e4bc419dbdd91fb24b80980cf7de1f581227af",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\c9\\port\\c9_net.c": "2e73f8d35c8e106b02a958dab8e3a6e1cd14289c75c3cc49caf42d4a0b2e84aa",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\c9\\port\\c9_net.h": "acc61f34f9ad6d2ba5c3d873b6a69157b081f0a775b578d532efa524b0d46614",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\c9\\port\\c9_cli.c": "d97b202488937e80b5037b27c3a800b5e2e1c38faab3e94b25ec4dc333ee05e0",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\data\\c9\\port\\c9_data.h": "8a3f0296b50a5cf74e61823a36df95682777a6822e93b2c1eebdc27052ec6eec",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\data\\c9\\port\\c9_plain.exe": "e16342ce74d9a1d0bb64380caf8ab5fbd8b66deb557d26da48e787eb298bf445",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\data\\c9\\port\\c9_dsp.exe": "457b911a706e77a788dd5a01a4dfc36118bb821e6e898757b4cfc5808a9e09bc",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\reports\\c9_protocol_declared.json": "8c69522197f67604de653bfb39e3521be219f746dbbfd40ce557528a93d00bae",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\reports\\c9_results.json": "967237d53cce2c8b83b847c2819c4a670a98b171e9a0f86a26c035d849a63541",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\data\\c9\\fold_models.json": "fee3b46e1a572e74b73f84126621d4b8e831943ff1bd6541ddd4180682aaf2ea",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\reports\\c9_board_check.json": "8309306a5985fb6cf845a5453e544030a365fe100e996649c2ce57af14cd8f50",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\.pio\\host\\feat_cli.exe": "efdf8811408502705c7dd67d1d8e7a7540a1423a0c3176141c655467ff1ab50b"
+ }
+}

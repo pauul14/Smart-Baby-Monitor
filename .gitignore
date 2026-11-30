@@ -93,7 +93,7 @@ evidence/**
 !evidence/offline/flash_sector_map.json
 evidence/phone/
 evidence/hardware/images/
-ml/reports/*.log
+ml/**/*.log
 *.pcm
 *.m4a
 *.exe

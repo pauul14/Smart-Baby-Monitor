@@ -1,0 +1,25 @@
+{
+ "declared_utc": "2026-11-27T14:20:14+00:00",
+ "file_sha256": {
+  "ml/c4/PROTOCOL.md": "0367758d14fece207d42d27865d688e92df2de71fb8cf6ebc93ba33270e883a9",
+  "ml/c4/c4.py": "b6b492c838a98ea3204bb0c4730e1050831b1e13c4321d9dc9bd1b76c11dbc50",
+  "ml/tests/test_c4.py": "b9d31248113946bcee63f6f922cceeea3f0e5e76e8d8fa65c25379f562cc523a"
+ },
+ "dev_evidence_wav_sha256": {
+  "01.wav": "4b2d1fd86334d309c88a257eaedfb2b7b580f902b233a1e93c38c8efdc418667",
+  "02.wav": "1ba47c60dee20d7a0cce90e0cef37334e2a24494b1be29980cd8e15f120c274d",
+  "03.wav": "283067c19c4c4cc5f6b2cbd5c51d7e14caa423d297dac2bb1a14134c3ffd3364",
+  "04.wav": "9c75207ea5d8b05e9428db11db41e3ad58b6811fe91b4846a46d6a8e171a8f02",
+  "05.wav": "1c46353915c27363f1e5e377a2e183b901c9e81499f8f9ef91746a3f20bccc1c",
+  "06.wav": "3b456138b6be9c22e761542823d410c639372dce2cfc32b2cce9117690595a47",
+  "07.wav": "5c904b7f2fecda0e1c6a2bf5c9d8473cc9de7a87b54bfb415670d89c24a9d5c3",
+  "08.wav": "1f27db2555bfcac97d7bc6c0ad290a5a726d6c0f34cff0bc109a8c0bd7356038",
+  "09.wav": "6eae2f7cb400ada0319dd76dad241f9270b85790fb2e8e78439cd5c1148e05bf",
+  "10.wav": "d776dc64fe046ebe67edff345df45cf0f39d90ed7fbc702d61460cf6cf371472",
+  "11.wav": "57121f6fea43acd503f71abdebebb23b248bf778422dd535edd63efea247b839",
+  "12.wav": "459a0eaebc6c26ddcef658fec61f17e801356f9a96411791c4c725087c1e3d29"
+ },
+ "c4_outputs_exist": false,
+ "c4_scored_before": false,
+ "frozen_baseline": "cry-a021629081"
+}

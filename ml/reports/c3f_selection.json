@@ -1,0 +1,134 @@
+{
+ "protocol": "ml/c2/BENCHMARK.md 'Candidate C3F'",
+ "config": {
+  "w_dev": 40,
+  "ambient_repeat": 1,
+  "inputs": "no64"
+ },
+ "caps": {
+  "amb_per_hour": 2.0,
+  "dev_fa_max": 2,
+  "playback_fa": 0.025,
+  "clean_fa": 0.015
+ },
+ "R3": {
+  "k": 3,
+  "n": 5,
+  "thr": 0.99,
+  "D": {
+   "tp": 31,
+   "fn": 25,
+   "fp": 1,
+   "tn": 69,
+   "recall": 0.5535714285714286,
+   "precision": 0.96875,
+   "fa_rate": 0.014285714285714285,
+   "fa_per_hour": 5.849625623960064,
+   "noncry_seconds": 615.4
+  },
+  "amb": {
+   "episodes": 0,
+   "hours": 0.9987,
+   "per_hour": 0.0,
+   "per_hour_ci95": [
+    0.0,
+    3.69
+   ]
+  },
+  "playback": {
+   "tp": 451,
+   "fn": 518,
+   "fp": 36,
+   "tn": 4092,
+   "recall": 0.46542827657378744,
+   "precision": 0.9260780287474333,
+   "fa_rate": 0.00872093023255814,
+   "fa_per_hour": 3.60625585216579
+  },
+  "clean": {
+   "tp": 297,
+   "fn": 26,
+   "fp": 5,
+   "tn": 1371,
+   "recall": 0.9195046439628483,
+   "precision": 0.9834437086092715,
+   "fa_rate": 0.003633720930232558,
+   "fa_per_hour": 2.5139489249376816
+  },
+  "D_by_session": {
+   "20261120T0708Zt30": {
+    "tp": 24,
+    "fn": 16,
+    "fp": 1,
+    "tn": 69,
+    "recall": 0.6,
+    "precision": 0.96,
+    "fa_rate": 0.014285714285714285,
+    "fa_per_hour": 5.849625623960064,
+    "noncry_seconds": 615.4
+   },
+   "20261121T0356Zh9t30": {
+    "tp": 3,
+    "fn": 5,
+    "fp": 0,
+    "tn": 0,
+    "recall": 0.375,
+    "precision": 1.0,
+    "fa_rate": 0.0,
+    "fa_per_hour": 0.0,
+    "noncry_seconds": 0.0
+   },
+   "20261121T0356Zh9t36": {
+    "tp": 4,
+    "fn": 4,
+    "fp": 0,
+    "tn": 0,
+    "recall": 0.5,
+    "precision": 1.0,
+    "fa_rate": 0.0,
+    "fa_per_hour": 0.0,
+    "noncry_seconds": 0.0
+   }
+  },
+  "D_by_condition": {
+   "unflagged": {
+    "tp": 24,
+    "n": 40
+   },
+   "audible": {
+    "tp": 3,
+    "n": 8
+   },
+   "not_flagged": {
+    "tp": 4,
+    "n": 8
+   }
+  },
+  "D_by_source": {
+   "dac": {
+    "tp": 29,
+    "fn": 14,
+    "fp": 0,
+    "tn": 0,
+    "recall": 0.6744186046511628,
+    "precision": 1.0,
+    "fa_rate": 0.0,
+    "fa_per_hour": 0.0,
+    "noncry_seconds": 0.0
+   },
+   "esc50": {
+    "tp": 2,
+    "fn": 11,
+    "fp": 0,
+    "tn": 27,
+    "recall": 0.15384615384615385,
+    "precision": 1.0,
+    "fa_rate": 0.0,
+    "fa_per_hour": 0.0,
+    "noncry_seconds": 160.8
+   }
+  }
+ },
+ "n_feasible": 1,
+ "cv_ok": false
+}

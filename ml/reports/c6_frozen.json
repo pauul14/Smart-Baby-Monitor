@@ -1,0 +1,362 @@
+{
+ "protocol_sha256": "9515e159fee0f21605ec96725906e14f356732ef2d7d311fa2f229f706c6c179",
+ "code_sha256": "0b64a77fe62b1442223053f7c943c001ecdb57e938c6e51ddee02858b21c0781",
+ "benchmark_sha256": "3a9c5a8dfa1509fe201274946eecb07569dfeed24cdded37a5b271db152d7d24",
+ "google_sha256": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+ "frozen_model_sha256": "7303f669c4f6d34f34e25af87989223abf453a1ac04456f00a2b7cc79ca1a87b",
+ "combo": {
+  "mean": [
+   -3.232772176351152,
+   -5.792939316844171
+  ],
+  "scale": [
+   5.744154943120951,
+   1.398766466133626
+  ],
+  "coef": [
+   2.6457807768806108,
+   2.151199535909344
+  ],
+  "intercept": -1.2396922318022674
+ },
+ "thresholds": {
+  "frozen_cal": 0.8651945590972902,
+  "yamnet": 0.011718750000000002,
+  "combo": 0.8398897186239899
+ },
+ "dev": {
+  "frozen_cal": {
+   "clean": {
+    "tp": 139,
+    "cries": 148,
+    "recall_ci95": [
+     0.888,
+     0.968
+    ],
+    "fp": 13,
+    "noncry": 927,
+    "fa_ci95": [
+     0.008,
+     0.024
+    ],
+    "fp_allowed": 13,
+    "hard_fp": 3,
+    "hard_noncry": 108,
+    "fp_categories": {
+     "cat": 2,
+     "laughing": 1,
+     "rooster": 1,
+     "car_horn": 1,
+     "clock_alarm": 1,
+     "chirping_birds": 1,
+     "washing_machine": 1,
+     "siren": 1,
+     "mouse_click": 1,
+     "coughing": 1,
+     "toilet_flush": 1,
+     "music_piano": 1
+    }
+   },
+   "quiet": {
+    "tp": 46,
+    "cries": 148,
+    "recall_ci95": [
+     0.242,
+     0.389
+    ],
+    "fp": 21,
+    "noncry": 927,
+    "fa_ci95": [
+     0.015,
+     0.034
+    ],
+    "fp_allowed": 23,
+    "hard_fp": 6,
+    "hard_noncry": 108,
+    "fp_categories": {
+     "car_horn": 2,
+     "frog": 2,
+     "church_bells": 2,
+     "laughing": 2,
+     "chirping_birds": 2,
+     "siren": 2,
+     "dog": 1,
+     "clock_alarm": 1,
+     "cat": 1,
+     "crow": 1,
+     "keyboard_typing": 1,
+     "hen": 1,
+     "cow": 1,
+     "music_trumpet": 1,
+     "speech": 1
+    }
+   },
+   "within_caps": true
+  },
+  "yamnet": {
+   "clean": {
+    "tp": 108,
+    "cries": 148,
+    "recall_ci95": [
+     0.653,
+     0.795
+    ],
+    "fp": 12,
+    "noncry": 927,
+    "fa_ci95": [
+     0.007,
+     0.022
+    ],
+    "fp_allowed": 13,
+    "hard_fp": 7,
+    "hard_noncry": 108,
+    "fp_categories": {
+     "cat": 7,
+     "brushing_teeth": 2,
+     "snoring": 1,
+     "coughing": 1,
+     "sheep": 1
+    }
+   },
+   "quiet": {
+    "tp": 45,
+    "cries": 148,
+    "recall_ci95": [
+     0.236,
+     0.382
+    ],
+    "fp": 3,
+    "noncry": 927,
+    "fa_ci95": [
+     0.001,
+     0.009
+    ],
+    "fp_allowed": 23,
+    "hard_fp": 2,
+    "hard_noncry": 108,
+    "fp_categories": {
+     "cat": 2,
+     "rooster": 1
+    }
+   },
+   "within_caps": true
+  },
+  "combo": {
+   "clean": {
+    "tp": 147,
+    "cries": 148,
+    "recall_ci95": [
+     0.963,
+     0.999
+    ],
+    "fp": 13,
+    "noncry": 927,
+    "fa_ci95": [
+     0.008,
+     0.024
+    ],
+    "fp_allowed": 13,
+    "hard_fp": 4,
+    "hard_noncry": 108,
+    "fp_categories": {
+     "cat": 4,
+     "sheep": 2,
+     "rooster": 1,
+     "car_horn": 1,
+     "clock_alarm": 1,
+     "snoring": 1,
+     "brushing_teeth": 1,
+     "mouse_click": 1,
+     "coughing": 1
+    }
+   },
+   "quiet": {
+    "tp": 69,
+    "cries": 148,
+    "recall_ci95": [
+     0.388,
+     0.546
+    ],
+    "fp": 4,
+    "noncry": 927,
+    "fa_ci95": [
+     0.002,
+     0.011
+    ],
+    "fp_allowed": 23,
+    "hard_fp": 1,
+    "hard_noncry": 108,
+    "fp_categories": {
+     "laughing": 2,
+     "sheep": 1,
+     "cat": 1
+    }
+   },
+   "within_caps": true
+  },
+  "frozen_shared": {
+   "clean": {
+    "tp": 139,
+    "cries": 148,
+    "recall_ci95": [
+     0.888,
+     0.968
+    ],
+    "fp": 10,
+    "noncry": 927,
+    "fa_ci95": [
+     0.006,
+     0.02
+    ],
+    "fp_allowed": 13,
+    "hard_fp": 2,
+    "hard_noncry": 108,
+    "fp_categories": {
+     "cat": 2,
+     "laughing": 1,
+     "rooster": 1,
+     "car_horn": 1,
+     "clock_alarm": 1,
+     "chirping_birds": 1,
+     "mouse_click": 1,
+     "coughing": 1,
+     "toilet_flush": 1
+    }
+   },
+   "quiet": {
+    "tp": 29,
+    "cries": 148,
+    "recall_ci95": [
+     0.14,
+     0.267
+    ],
+    "fp": 7,
+    "noncry": 927,
+    "fa_ci95": [
+     0.004,
+     0.016
+    ],
+    "fp_allowed": 23,
+    "hard_fp": 3,
+    "hard_noncry": 108,
+    "fp_categories": {
+     "siren": 2,
+     "dog": 1,
+     "car_horn": 1,
+     "frog": 1,
+     "chirping_birds": 1,
+     "music_trumpet": 1
+    }
+   },
+   "within_caps": true
+  },
+  "either": {
+   "clean": {
+    "tp": 147,
+    "cries": 148,
+    "recall_ci95": [
+     0.963,
+     0.999
+    ],
+    "fp": 20,
+    "noncry": 927,
+    "fa_ci95": [
+     0.014,
+     0.033
+    ],
+    "fp_allowed": 13,
+    "hard_fp": 7,
+    "hard_noncry": 108,
+    "fp_categories": {
+     "cat": 7,
+     "brushing_teeth": 2,
+     "coughing": 2,
+     "laughing": 1,
+     "rooster": 1,
+     "car_horn": 1,
+     "clock_alarm": 1,
+     "chirping_birds": 1,
+     "snoring": 1,
+     "mouse_click": 1,
+     "sheep": 1,
+     "toilet_flush": 1
+    }
+   },
+   "quiet": {
+    "tp": 61,
+    "cries": 148,
+    "recall_ci95": [
+     0.336,
+     0.493
+    ],
+    "fp": 10,
+    "noncry": 927,
+    "fa_ci95": [
+     0.006,
+     0.02
+    ],
+    "fp_allowed": 23,
+    "hard_fp": 5,
+    "hard_noncry": 108,
+    "fp_categories": {
+     "siren": 2,
+     "cat": 2,
+     "rooster": 1,
+     "dog": 1,
+     "car_horn": 1,
+     "frog": 1,
+     "chirping_birds": 1,
+     "music_trumpet": 1
+    }
+   },
+   "within_caps": false
+  }
+ },
+ "dev_note": "frozen_* and either use out-of-fold surrogates of the frozen recipe; combo is out of fold",
+ "dev_real_frozen_in_sample_0.94": {
+  "clean": {
+   "tp": 141,
+   "cries": 148,
+   "recall_ci95": [
+    0.906,
+    0.977
+   ],
+   "fp": 0,
+   "noncry": 927,
+   "fa_ci95": [
+    0.0,
+    0.004
+   ],
+   "fp_allowed": 13,
+   "hard_fp": 0,
+   "hard_noncry": 108,
+   "fp_categories": {}
+  },
+  "quiet": {
+   "tp": 27,
+   "cries": 148,
+   "recall_ci95": [
+    0.129,
+    0.252
+   ],
+   "fp": 7,
+   "noncry": 927,
+   "fa_ci95": [
+    0.004,
+    0.016
+   ],
+   "fp_allowed": 23,
+   "hard_fp": 2,
+   "hard_noncry": 108,
+   "fp_categories": {
+    "siren": 2,
+    "frog": 1,
+    "coughing": 1,
+    "keyboard_typing": 1,
+    "laughing": 1,
+    "music_trumpet": 1
+   }
+  },
+  "within_caps": true
+ }
+}

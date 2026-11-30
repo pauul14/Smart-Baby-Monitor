@@ -1,0 +1,224 @@
+{
+ "note": "post-selection diagnostic on training data only; C3F failed criterion (a); nothing here may re-select or re-tune C3F",
+ "points_with_cv_recall_ge_0.70": 62,
+ "cap_failures_among_points_with_recall_ge_0.70": {
+  "ambient>2/h": 62,
+  "device_nc_fa>2": 62,
+  "sim_playback_fa>2.5%": 57,
+  "clean_fa>1.5%": 48
+ },
+ "top_recall_points": [
+  {
+   "rule": "1/1@0.3",
+   "cv_recall": 1.0,
+   "tp": 56,
+   "n_cry": 56,
+   "device_nc_fp": 30,
+   "ambient_episodes_60min": 124,
+   "sim_playback_fa": 0.2856,
+   "clean_fa": 0.1395,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  },
+  {
+   "rule": "1/1@0.35",
+   "cv_recall": 0.982,
+   "tp": 55,
+   "n_cry": 56,
+   "device_nc_fp": 26,
+   "ambient_episodes_60min": 120,
+   "sim_playback_fa": 0.2711,
+   "clean_fa": 0.1323,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  },
+  {
+   "rule": "1/1@0.4",
+   "cv_recall": 0.982,
+   "tp": 55,
+   "n_cry": 56,
+   "device_nc_fp": 25,
+   "ambient_episodes_60min": 111,
+   "sim_playback_fa": 0.258,
+   "clean_fa": 0.1301,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  },
+  {
+   "rule": "1/1@0.45",
+   "cv_recall": 0.982,
+   "tp": 55,
+   "n_cry": 56,
+   "device_nc_fp": 24,
+   "ambient_episodes_60min": 107,
+   "sim_playback_fa": 0.2444,
+   "clean_fa": 0.1221,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  },
+  {
+   "rule": "1/1@0.5",
+   "cv_recall": 0.964,
+   "tp": 54,
+   "n_cry": 56,
+   "device_nc_fp": 23,
+   "ambient_episodes_60min": 103,
+   "sim_playback_fa": 0.233,
+   "clean_fa": 0.1177,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  },
+  {
+   "rule": "1/1@0.55",
+   "cv_recall": 0.964,
+   "tp": 54,
+   "n_cry": 56,
+   "device_nc_fp": 18,
+   "ambient_episodes_60min": 91,
+   "sim_playback_fa": 0.2204,
+   "clean_fa": 0.1119,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  },
+  {
+   "rule": "1/1@0.6",
+   "cv_recall": 0.964,
+   "tp": 54,
+   "n_cry": 56,
+   "device_nc_fp": 14,
+   "ambient_episodes_60min": 83,
+   "sim_playback_fa": 0.2103,
+   "clean_fa": 0.1047,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  },
+  {
+   "rule": "1/1@0.65",
+   "cv_recall": 0.964,
+   "tp": 54,
+   "n_cry": 56,
+   "device_nc_fp": 14,
+   "ambient_episodes_60min": 78,
+   "sim_playback_fa": 0.2011,
+   "clean_fa": 0.1003,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  },
+  {
+   "rule": "1/1@0.7",
+   "cv_recall": 0.964,
+   "tp": 54,
+   "n_cry": 56,
+   "device_nc_fp": 13,
+   "ambient_episodes_60min": 69,
+   "sim_playback_fa": 0.1875,
+   "clean_fa": 0.093,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  },
+  {
+   "rule": "2/3@0.3",
+   "cv_recall": 0.946,
+   "tp": 53,
+   "n_cry": 56,
+   "device_nc_fp": 11,
+   "ambient_episodes_60min": 49,
+   "sim_playback_fa": 0.1146,
+   "clean_fa": 0.0465,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  },
+  {
+   "rule": "2/3@0.35",
+   "cv_recall": 0.946,
+   "tp": 53,
+   "n_cry": 56,
+   "device_nc_fp": 11,
+   "ambient_episodes_60min": 45,
+   "sim_playback_fa": 0.1059,
+   "clean_fa": 0.0451,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  },
+  {
+   "rule": "2/3@0.4",
+   "cv_recall": 0.946,
+   "tp": 53,
+   "n_cry": 56,
+   "device_nc_fp": 10,
+   "ambient_episodes_60min": 41,
+   "sim_playback_fa": 0.0996,
+   "clean_fa": 0.0414,
+   "fails": [
+    "ambient>2/h",
+    "device_nc_fa>2",
+    "sim_playback_fa>2.5%",
+    "clean_fa>1.5%"
+   ]
+  }
+ ],
+ "t30_same_rule_c3f_vs_c3e_tp_of_40": {
+  "3/5@0.9": {
+   "t30_c3f_oof": 29,
+   "t30_c3e_oof": 31,
+   "c3f_ambient_episodes": 4,
+   "c3e_ambient_episodes": 0
+  },
+  "3/5@0.95": {
+   "t30_c3f_oof": 28,
+   "t30_c3e_oof": 27,
+   "c3f_ambient_episodes": 3,
+   "c3e_ambient_episodes": 0
+  },
+  "3/5@0.99": {
+   "t30_c3f_oof": 24,
+   "t30_c3e_oof": 20,
+   "c3f_ambient_episodes": 0,
+   "c3e_ambient_episodes": 0
+  }
+ }
+}

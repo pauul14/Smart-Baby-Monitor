@@ -1,0 +1,19 @@
+{
+ "declared_utc": "2026-11-30T10:10:11+00:00",
+ "sha256": {
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\c9\\PROTOCOL.md": "d928de61a01203335817e61f471cb31cfef206e6e6ee5d1eda1a6da52e945427",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\c9\\c9.py": "78c46b5d6eb2e30f4e511ea341600b885ca599a920ad6c73e82705281e6770a9",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\tests\\test_c9.py": "33a0a8e19b69c4ab21a6accb74ff9722a819fe5e7f74af7c5ee344d68106584c",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\c6\\c6.py": "0b64a77fe62b1442223053f7c943c001ecdb57e938c6e51ddee02858b21c0781",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\c2\\sim.py": "38dbd235f3c8b943dcb8c12ce67013c299ee758cf2e1f41db2fbb6fc750254bd",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\audio_io.py": "6bba4c03b6473229c9848a4aa177fa2de4667911cf6f4fc84261e28d8a88bdf9",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\featlib.py": "ecd3e40272e7edf870fa84a86cb443df5902b879e775f71accc21f1258cb35de",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\src\\audio\\features.c": "f8b3ae9285694403fb1e018ef410d37ef8ca95d489a932fc94364599f6ba012d",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\manifest\\splits.json": "312d70b1f0c3f2c4efc6d3dd112c12a045b7dfa403b82daac3d599a3f9fda5da",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\manifest\\sources.csv": "ae6192e6563839f10877f82a9dc00c7fe3176303b8eeae0d76b840b6f16cdfbf",
+  "C:\\Users\\John Paul\\Documents\\ChatGPT\\JP\\output\\bca182_pretrained_benchmark_20261129\\benchmark.py": "3a9c5a8dfa1509fe201274946eecb07569dfeed24cdded37a5b271db152d7d24",
+  "C:\\Users\\John Paul\\Documents\\ChatGPT\\JP\\output\\bca182_pretrained_benchmark_20261129\\models\\google.tflite": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\data\\c6\\dev_0of2.jsonl": "472025889ef85def3ef44ecd88662cd5eadc80f7764018700822a559a52770bf",
+  "C:\\Users\\John Paul\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\ml\\data\\c6\\dev_1of2.jsonl": "ddcd9a34d8df66dc6aeaa43d04dc4c6796d1be1e8be024f1791f83c67ac04374"
+ }
+}

@@ -1,0 +1,58 @@
+{
+  "utc": "20261130T122309Z",
+  "all_pass": true,
+  "results": {
+    "host_c_build": {
+      "rc": 0,
+      "pass": true,
+      "tail": ""
+    },
+    "host_c_tests": {
+      "rc": 0,
+      "pass": true,
+      "tail": "host core tests: 16619 checks, 0 failures"
+    },
+    "host_build_test_m3_feature_level": {
+      "rc": 0,
+      "pass": true,
+      "tail": ""
+    },
+    "host_test_m3_feature_level": {
+      "rc": 0,
+      "pass": true,
+      "tail": "| 1 clap(s)/win, tau 15 ms, in_ac 1026   |   1055.3 | x 13.77 (+22.78 dB) | -12.605 |  +0.50 |  1.728 | 0.047 |    1 |\n| 3 clap(s)/win, tau 15 ms, in_ac 1026   |   1025.9 | x 13.39 (+22.54 dB) | -11.921 |  +1.18 |  2.347 | 0.156 |    0 |\n| 5 clap(s)/win, tau 15 ms, in_ac 1026   |   1018.1 | x 13.29 (+22.47 dB) | -11.350 |  +1.75 |  2.549 | 0.255 |    0 |\n| 1 clap(s)/win, tau 40 ms, in_ac 1026   |   1002.8 | x 13.09 (+22.34 dB) | -12.188 |  +0.92 |  2.132 | 0.109 |    0 |\n| 3 clap(s)/win, tau 40 ms, in_ac 1026   |   1027.7 | x 13.41 (+22.55 dB) | -10.939 |  +2.17 |  2.554 | 0.328 |    0 |\n| 5 clap(s)/win, tau 40 ms, in_ac 1026   |   1023.7 | x 13.36 (+22.52 dB) |  -9.918 |  +3.19 |  2.290 | 0.557 |    0 |\n| 1 clap/win, tau  5 ms, in_ac x2        |    158.1 | x  2.06 ( +6.29 dB) | -12.986 |  +0.12 |  0.707 | 0.047 |    0 |\n| 1 clap/win, tau 15 ms, in_ac x2        |    152.0 | x  1.98 ( +5.95 dB) | -12.925 |  +0.18 |  0.795 | 0.063 |    0 |\n| 1 clap/win, tau 40 ms, in_ac x2        |    151.2 | x  1.97 ( +5.90 dB) | -12.816 |  +0.29 |  0.922 | 0.698 |    0 |\n\nsingle clap at the HW-04 clap RMS (x13.4, +22.6 dB): level rise <= 0.92 nats (< 1.38 required by M3)\nhost m3 validation: 93 checks, 0 failed"
+    },
+    "backend_pytest": {
+      "rc": 0,
+      "pass": true,
+      "tail": "..................                                                       [100%]\n============================== warnings summary ===============================\n.venv\\Lib\\site-packages\\starlette\\testclient.py:40\n  %USERPROFILE%\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\.venv\\Lib\\site-packages\\starlette\\testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.\n    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n18 passed, 1 warning in 2.58s"
+    },
+    "tool_tests": {
+      "rc": 0,
+      "pass": true,
+      "tail": "........................................................................ [ 40%]\n........................................................................ [ 80%]\n....................................                                     [100%]\n180 passed in 12.73s"
+    },
+    "net_tls_host_tests": {
+      "rc": 0,
+      "pass": true,
+      "tail": "......                                                                   [100%]\n============================== warnings summary ===============================\ntests/net/test_e2e_host.py::test_ack_roundtrip_duplicates_and_queue\n  %USERPROFILE%\\Documents\\PlatformIO\\Projects\\BCA182-Project1-Smart-Baby-Monitor\\.venv\\Lib\\site-packages\\httpx\\_config.py:51: DeprecationWarning: `verify=<str>` is deprecated. Use `verify=ssl.create_default_context(cafile=...)` or `verify=ssl.create_default_context(capath=...)` instead.\n    warnings.warn(message, DeprecationWarning)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n6 passed, 1 warning in 8.48s"
+    },
+    "ml_tests": {
+      "rc": 0,
+      "pass": true,
+      "tail": "........................................................................ [ 60%]\n............................................ss..                         [100%]\n118 passed, 2 skipped in 45.05s"
+    },
+    "cppcheck": {
+      "rc": 0,
+      "pass": true,
+      "tail": "",
+      "findings": []
+    },
+    "backend_tls_selftest": {
+      "rc": 0,
+      "pass": true,
+      "tail": "    \"wrong_token_rejected\": true,\n    \"app_reads_alert\": true,\n    \"untrusted_ca_rejected\": true,\n    \"plain_http_refused\": true,\n    \"tls12_ecdhe_ecdsa_aes128gcm_available\": true\n  },\n  \"mcu_suite_negotiated\": [\n    \"TLSv1.2\",\n    \"ECDHE-ECDSA-AES128-GCM-SHA256\"\n  ],\n  \"pass\": true\n}"
+    }
+  },
+  "note": "Offline checks only (synthetic inputs where data is needed); not hardware evidence."
+}

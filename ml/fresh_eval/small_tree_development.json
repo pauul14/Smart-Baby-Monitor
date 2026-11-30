@@ -1,0 +1,52 @@
+{
+  "stage": "development-only grouped screen",
+  "script_sha256": "1164b777e0325f31634cbe686aac24ab2f43888c9796396dea3874e500a41c95",
+  "parameters": {
+    "max_iter": 80,
+    "learning_rate": 0.075,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 20,
+    "l2_regularization": 4.0,
+    "early_stopping": false,
+    "random_state": 182
+  },
+  "threshold_rule": "maximum of three; one calibration cutoff for both conditions",
+  "thresholds": [
+    0.8839127415585457,
+    0.8873301964144652,
+    0.8839644391389515,
+    0.8798295758641311,
+    0.8652527436036404
+  ],
+  "results": {
+    "clean": {
+      "tp": 144,
+      "cries": 148,
+      "fp": 7,
+      "noncry": 927
+    },
+    "quiet": {
+      "tp": 99,
+      "cries": 148,
+      "fp": 17,
+      "noncry": 927
+    }
+  },
+  "passed": true,
+  "arms": {
+    "small_tree": {
+      "clean": {
+        "tp": 144,
+        "cries": 148,
+        "fp": 7,
+        "noncry": 927
+      },
+      "quiet": {
+        "tp": 99,
+        "cries": 148,
+        "fp": 17,
+        "noncry": 927
+      }
+    }
+  }
+}

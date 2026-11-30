@@ -1,0 +1,169 @@
+{
+ "note": "C3E development validation, scored ONCE; reserved holdout NOT opened; v30f is USED (second use, comparative only); sim validation third use",
+ "model_id": "cry-c3e-98a8e9bdb6",
+ "config": {
+  "w_dev": 40,
+  "ambient_repeat": 1,
+  "inputs": "no64"
+ },
+ "rule": {
+  "threshold": 0.9,
+  "k": 3,
+  "n": 5
+ },
+ "cv": {
+  "D30": {
+   "tp": 31,
+   "fn": 9,
+   "fp": 1,
+   "tn": 69,
+   "recall": 0.775,
+   "precision": 0.96875,
+   "fa_rate": 0.014285714285714285,
+   "fa_per_hour": 5.849625623960064,
+   "noncry_seconds": 615.4
+  },
+  "amb": {
+   "episodes": 0,
+   "hours": 0.9987,
+   "per_hour": 0.0,
+   "per_hour_ci95": [
+    0.0,
+    3.69
+   ]
+  },
+  "playback": {
+   "tp": 566,
+   "fn": 403,
+   "fp": 86,
+   "tn": 4042,
+   "recall": 0.5841073271413829,
+   "precision": 0.8680981595092024,
+   "fa_rate": 0.020833333333333332,
+   "fa_per_hour": 8.614944535729387
+  },
+  "clean": {
+   "tp": 300,
+   "fn": 23,
+   "fp": 15,
+   "tn": 1361,
+   "recall": 0.9287925696594427,
+   "precision": 0.9523809523809523,
+   "fa_rate": 0.010901162790697675,
+   "fa_per_hour": 7.541846774813044
+  }
+ },
+ "ambient_dev": {
+  "episodes": 0,
+  "hours": 0.4156,
+  "per_hour": 0.0,
+  "per_hour_ci95": [
+   0.0,
+   8.88
+  ],
+  "frac_p_ge_thr": 0.0089
+ },
+ "ambient_train_in_sample_info": {
+  "episodes": 0,
+  "hours": 0.9987,
+  "per_hour": 0.0,
+  "per_hour_ci95": [
+   0.0,
+   3.69
+  ]
+ },
+ "v30f_USED": {
+  "tp": 6,
+  "fn": 9,
+  "fp": 0,
+  "tn": 25,
+  "recall": 0.4,
+  "precision": 1.0,
+  "fa_rate": 0.0,
+  "fa_per_hour": 0.0,
+  "noncry_seconds": 192.5,
+  "recall_ci95": [
+   0.198,
+   0.643
+  ],
+  "missed": [
+   "esc50:4-185575-C-20",
+   "dac:837fd072-8704-4196-9ff1-1d2c07886e55-1432429478471-1.7-m-22-dc",
+   "dac:88da3fbd-926b-4ee7-ae8f-85f92f2783b0-1430114329442-1.7-m-04-hu",
+   "dac:5B416CE8-2591-4531-9ADC-86D085B5D48B-1430144827-1.0-m-48-ti",
+   "esc50:4-59579-A-20",
+   "dac:AEA8AE04-D00E-48A7-8A0B-6D87E2175121-1430563241-1.0-f-72-bu",
+   "dac:adb53808-8b13-4c08-b055-6653c75298be-1430133962749-1.7-m-72-hu",
+   "dac:85FAB169-4DCC-406D-AC93-2F6A8D797DAB-1437632141-1.1-m-04-hu",
+   "dac:9aa8bac5-eeb9-4f19-a4bf-7c439e87364b-1430745385374-1.7-m-04-hu"
+  ],
+  "false_alarm_trials": [],
+  "silence_max_p": [
+   0.041,
+   0.007,
+   0.003,
+   0.101,
+   0.001,
+   0.001,
+   0.001,
+   0.015,
+   0.091,
+   0.029
+  ]
+ },
+ "v30f_c3d_reference": {
+  "recall": "8/15",
+  "false_alarms": "1/25"
+ },
+ "sim_val": {
+  "B0": {
+   "tp": 61,
+   "fn": 4,
+   "fp": 9,
+   "tn": 420,
+   "recall": 0.9384615384615385,
+   "precision": 0.8714285714285714,
+   "fa_rate": 0.02097902097902098,
+   "fa_per_hour": 14.6960769638994
+  },
+  "playback_B1_B3": {
+   "tp": 117,
+   "fn": 78,
+   "fp": 33,
+   "tn": 1254,
+   "recall": 0.6,
+   "precision": 0.78,
+   "fa_rate": 0.02564102564102564,
+   "fa_per_hour": 10.68371264410198
+  }
+ },
+ "sim_val_baseline": {
+  "B0": {
+   "tp": 60,
+   "fn": 5,
+   "fp": 8,
+   "tn": 421,
+   "recall": 0.9230769230769231,
+   "precision": 0.8823529411764706,
+   "fa_rate": 0.018648018648018648,
+   "fa_per_hour": 13.063179523466134
+  },
+  "playback_B1_B3": {
+   "tp": 120,
+   "fn": 75,
+   "fp": 50,
+   "tn": 1237,
+   "recall": 0.6153846153846154,
+   "precision": 0.7058823529411765,
+   "fa_rate": 0.03885003885003885,
+   "fa_per_hour": 16.187443400154514
+  }
+ },
+ "credibility": {
+  "a_ambient_dev_le_1_episode": true,
+  "b_v30f_recall_ge_8of15_and_cv_D30_ge_0.70": false,
+  "c_v30f_fa_le_2of25": true,
+  "d_sim_fa_and_clean_precision_vs_baseline": true,
+  "credible": false
+ }
+}

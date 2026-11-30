@@ -1,0 +1,19 @@
+{
+ "declared_sha256": "b5f0b5a7391ab995de5e6a4d020d56b4315b8082237c7ba7624ba8cd6eb1fc00",
+ "generated": {
+  "windows": 20,
+  "plain_exact": 20,
+  "dsp_pattern_exact": 20
+ },
+ "hw10": {
+  "windows": 24,
+  "plain_exact": 24,
+  "dsp_pattern_exact": 24
+ },
+ "development": {
+  "windows": 100,
+  "plain_exact": 100,
+  "dsp_pattern_exact": 100
+ },
+ "passes": true
+}

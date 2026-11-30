@@ -1,0 +1,13 @@
+{
+ "declared_utc": "2026-11-27T14:50:00+00:00",
+ "file_sha256": {
+  "ml/c5/PROTOCOL.md": "62e5899548a4f65ff1e1ad5be79edb8a683af48115611abe2986c199e28f385a",
+  "ml/c5/c5.py": "30f5f2161f1d4fe4ae044c4a7b30630d1e7daa1f5ec2d58935c11d95399880cb",
+  "ml/tests/test_c5.py": "245a24303c336c9835c99d5469ba5cb7f2ebac5588c499228b071f48e4482085",
+  "ml/c4/c4.py": "b6b492c838a98ea3204bb0c4730e1050831b1e13c4321d9dc9bd1b76c11dbc50"
+ },
+ "c5_outputs_exist": false,
+ "c4_val_scored": false,
+ "snapshots_scored_by_c4": false,
+ "frozen_baseline": "cry-a021629081"
+}

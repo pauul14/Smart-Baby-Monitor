@@ -1,0 +1,40 @@
+{
+ "rule": "max pooled playback recall s.t. FA <= 1.2% playback and <= 0.8% clean (OOF, train split)",
+ "selected": null,
+ "n_feasible": 0,
+ "fallback_rule": "FA <= 2.5% playback and <= 1.5% clean",
+ "fallback": {
+  "h": 48,
+  "alpha": 0.001,
+  "k": 3,
+  "n": 5,
+  "thr": 0.85,
+  "playback": {
+   "tp": 603,
+   "fn": 366,
+   "fp": 99,
+   "tn": 4029,
+   "recall": 0.6222910216718266,
+   "precision": 0.8589743589743589,
+   "fa_rate": 0.023982558139534885,
+   "fa_per_hour": 9.917203593455923
+  },
+  "clean": {
+   "tp": 298,
+   "fn": 25,
+   "fp": 15,
+   "tn": 1361,
+   "recall": 0.9226006191950464,
+   "precision": 0.952076677316294,
+   "fa_rate": 0.010901162790697675,
+   "fa_per_hour": 7.541846774813044
+  }
+ },
+ "candidate": "c2",
+ "per_config_best": {
+  "h32_a0.001": null,
+  "h32_a0.01": null,
+  "h48_a0.001": null,
+  "h48_a0.01": null
+ }
+}

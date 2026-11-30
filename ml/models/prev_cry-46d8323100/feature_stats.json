@@ -1,0 +1,34 @@
+{
+  "train": {
+    "windows": 16969,
+    "cry_windows": 5523,
+    "noncry_windows": 11446,
+    "clips": 1693,
+    "by_variant": {
+      "clean": 6966,
+      "aug0": 7152,
+      "aug1": 1413,
+      "aug2": 1438
+    }
+  },
+  "val": {
+    "windows": 4039,
+    "cry_windows": 515,
+    "noncry_windows": 3524,
+    "clips": 493,
+    "by_variant": {
+      "clean": 1996,
+      "dev": 2043
+    }
+  },
+  "test": {
+    "windows": 4569,
+    "cry_windows": 891,
+    "noncry_windows": 3678,
+    "clips": 547,
+    "by_variant": {
+      "clean": 2246,
+      "dev": 2323
+    }
+  }
+}

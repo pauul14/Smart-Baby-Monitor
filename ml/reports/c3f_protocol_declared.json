@@ -1,0 +1,63 @@
+{
+ "declared_utc": "2026-11-20T15:22:33+00:00",
+ "section_sha256": "2b59ba9c050b61b41cf2d4082a25e81adadf755205764a2826844483df462739",
+ "hw09_device_data_exist": false,
+ "c3f_outputs_exist": false,
+ "reserved_ambient_holdout_opened": false,
+ "file_sha256": {
+  "ml/c2/c3f.py": "4ca3d546dc4f85dc3c4ae65daa83b2c0163d00c568c781d2ca0a200b2a5d2340",
+  "ml/c2/c3f_plan.py": "9106bed40b6a9fc9281eaf5237c5d2fdfad227b7a79ca49b58d99558c1cc18eb",
+  "ml/tests/test_c3f_helpers.py": "e7f0b924b9b6f80610038efa414cff9cb9e019a874163d0c26769d0ca917f2de",
+  "ml/reports/hw09_capture_plan.json": "e71b8e4fa8d5e47fe7e7fb8cf0a9fc1611582e489c8428acad705094512cc275",
+  "ml/reports/c3f_miss_analysis.json": "26815d6b6b84ea5a4a1a227b02a09377f2b5a91c8f701221bfc56161a8255b0d",
+  "ml/reports/c3f_learning_curve.json": "1306eda0653621baecfa155088e7c5a09bb7d6f46bab6bdb08ec3f6622790b5e",
+  "docs/hardware/hw09_cry_capture.md": "586f4fee78ed5cbdce478e24b8c7ec0b8b64022584018f2a238fe0134b2c2e3a",
+  "tools/hw/capture_training.py": "a444899dd415c05593b671f435e5129b7b893d0d38a8a9f550b42829938f2bf4",
+  "tools/hw/probe_readonly.py": "d4f7f461ba23d5a789e63ef0e32ad52be92b4bdb89b097ab73b0f95cee22426d",
+  "ml/manifest/playback_hw09_t30.csv": "ced2d662b86ef84999c3c83cea7b15150c9260923d00ac25abdf54444302d6d9",
+  "ml/manifest/playback_hw09_v30.csv": "1ac2d9511d00a7070e05ab46b74929d8dfa087d7280a53e16a2bccde16539f9d",
+  "ml/manifest/playback_hw09_t36.csv": "d0c470d1dfcdeb59e19f8ac46c6ce72284fea31ee5e8da4ed4969513d3f9866d",
+  "ml/manifest/playback_hw09_v36.csv": "b1071a5d611eae34b4df34733c2a3b2c188942314e5a1a2379749efeabffb8bc",
+  "tests/tools/test_capture_conditions.py": "4b63a18bf462bb42b71cfaeec36dcc7af86f5111748b5b7e3007ab2fa4b7bf67"
+ },
+ "file_hashes_refreshed_utc": "2026-11-21T03:46:16+00:00",
+ "refresh_reason": "hw09_cry_capture.md section 1 learning-curve sentence filled in; protocol section unchanged; no HW-09 data exists",
+ "amendments": [
+  {
+   "id": 1,
+   "utc": "2026-11-21T03:46:16+00:00",
+   "sha256": "239a1d9ae9a0552a2ceb058084fea08347fd3bf3f442417bff8477a9cb19142a",
+   "hw09_device_data_exist": false,
+   "c3f_outputs_exist": false,
+   "summary": "ambient non-cry trials + operator condition flags (metadata only)"
+  },
+  {
+   "id": 2,
+   "utc": "2026-11-21T04:10:14+00:00",
+   "sha256": "2f11b093558d56045a0e45d0ba8ff5c6ddabc1b283b540c6c4890d59fa0a8b8f",
+   "hw09_device_data_exist": [
+    "20261121T0356Zh9t30 (training)"
+   ],
+   "c3f_outputs_exist": false,
+   "summary": "end-of-block flag mode; h9t30 deviations (flags misread, board moved, distance uncertain)"
+  },
+  {
+   "id": 3,
+   "utc": "2026-11-21T04:11:31+00:00",
+   "sha256": "9198182e4fd0edf9cb39d09d98f3a0a01c2b1496c5a8bf0bfc50487637690938",
+   "hw09_device_data_exist": [
+    "20261121T0356Zh9t30 (training)"
+   ],
+   "c3f_outputs_exist": false,
+   "summary": "no obscured flags for remaining blocks; room description only"
+  },
+  {
+   "id": 4,
+   "utc": "2026-11-21T04:41:34+00:00",
+   "sha256": "8c339154019487021c8de8b0c427ad8ca413afba75667109f96db79cee535e41",
+   "hw09_device_data_exist": "all 4 blocks",
+   "c3f_outputs_exist": false,
+   "summary": "corrected setup geometry; documentation only"
+  }
+ ]
+}

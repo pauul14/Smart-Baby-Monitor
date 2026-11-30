@@ -1,0 +1,187 @@
+{
+ "results_sha256": "967237d53cce2c8b83b847c2819c4a670a98b171e9a0f86a26c035d849a63541",
+ "rule": "alert if >= 3 of 5 fold models",
+ "gating": false,
+ "snapshots": [
+  {
+   "snapshot": 1,
+   "label": "ambient",
+   "level": "control",
+   "clip": "room_before",
+   "fold_margins": [
+    -6.313151436110302,
+    -7.080798155708521,
+    -8.46971836517148,
+    -8.186459756790176,
+    -6.425248494770725
+   ],
+   "models_alerting": 0,
+   "alert": false
+  },
+  {
+   "snapshot": 2,
+   "label": "noncry",
+   "level": "control",
+   "clip": "esc50:2-109759-B-26@35dbfs",
+   "fold_margins": [
+    -7.161267990520499,
+    -8.794264297325705,
+    -8.522427743376603,
+    -7.859478172069645,
+    -7.773183025317523
+   ],
+   "models_alerting": 0,
+   "alert": false
+  },
+  {
+   "snapshot": 3,
+   "label": "cry",
+   "level": "standard",
+   "clip": "dac:03ADDCFB-354E-416D-BF32-260CF47F7060-1433658024-1.1-f-04-ti@23dbfs",
+   "fold_margins": [
+    -0.19376491340187063,
+    1.3713773751187261,
+    0.12979226530403531,
+    1.142079989344009,
+    1.6028357334059036
+   ],
+   "models_alerting": 4,
+   "alert": true
+  },
+  {
+   "snapshot": 4,
+   "label": "cry",
+   "level": "quieter",
+   "clip": "dac:2294E2B2-8E36-4DA6-A898-B947CB9446AB-1436462707-1.1-m-26-dc@35dbfs",
+   "fold_margins": [
+    0.6448294170223912,
+    1.7642386300597819,
+    0.04590895854956001,
+    0.9449516945793615,
+    1.6229865567521757
+   ],
+   "models_alerting": 5,
+   "alert": true
+  },
+  {
+   "snapshot": 5,
+   "label": "cry",
+   "level": "standard",
+   "clip": "dac:7A864194-4B6B-4850-ABBF-0C2A8170107B-1436846797-1.1-f-26-hu@23dbfs",
+   "fold_margins": [
+    -1.0961790062145538,
+    -0.024368621964245496,
+    -0.9575802741472219,
+    -0.19736684857932318,
+    0.08085708379722223
+   ],
+   "models_alerting": 1,
+   "alert": false
+  },
+  {
+   "snapshot": 6,
+   "label": "noncry",
+   "level": "control",
+   "clip": "esc50:1-34119-A-1@23dbfs",
+   "fold_margins": [
+    -6.8369528394064485,
+    -7.7765187185961775,
+    -7.462151589951024,
+    -7.1572802249154455,
+    -6.924721323581027
+   ],
+   "models_alerting": 0,
+   "alert": false
+  },
+  {
+   "snapshot": 7,
+   "label": "cry",
+   "level": "standard",
+   "clip": "dac:2EE636FB-BD76-4118-A0EF-82FAFC32301F-1436586600-1.1-f-04-hu@23dbfs",
+   "fold_margins": [
+    -0.21272785609471279,
+    1.536209641477968,
+    -0.2156224438113683,
+    0.45721232447030036,
+    -0.010242900476843397
+   ],
+   "models_alerting": 2,
+   "alert": false
+  },
+  {
+   "snapshot": 8,
+   "label": "cry",
+   "level": "standard",
+   "clip": "dac:2294E2B2-8E36-4DA6-A898-B947CB9446AB-1436462707-1.1-m-26-dc@23dbfs",
+   "fold_margins": [
+    1.3176764991044692,
+    2.5634555807343995,
+    1.6078684882456842,
+    2.563326315637779,
+    2.8127326258141414
+   ],
+   "models_alerting": 5,
+   "alert": true
+  },
+  {
+   "snapshot": 9,
+   "label": "cry",
+   "level": "quieter",
+   "clip": "dac:2EE636FB-BD76-4118-A0EF-82FAFC32301F-1436586600-1.1-f-04-hu@35dbfs",
+   "fold_margins": [
+    -1.0822563069608766,
+    -1.3239192788093184,
+    -1.6851804696273356,
+    -0.15634814180990841,
+    -0.5085872315727376
+   ],
+   "models_alerting": 0,
+   "alert": false
+  },
+  {
+   "snapshot": 10,
+   "label": "cry",
+   "level": "quieter",
+   "clip": "dac:7A864194-4B6B-4850-ABBF-0C2A8170107B-1436846797-1.1-f-26-hu@35dbfs",
+   "fold_margins": [
+    -1.7325708129605097,
+    -1.718987090892428,
+    -2.1368376494604604,
+    -0.9865095668134878,
+    -0.6076908134053502
+   ],
+   "models_alerting": 0,
+   "alert": false
+  },
+  {
+   "snapshot": 11,
+   "label": "cry",
+   "level": "quieter",
+   "clip": "dac:03ADDCFB-354E-416D-BF32-260CF47F7060-1433658024-1.1-f-04-ti@35dbfs",
+   "fold_margins": [
+    -0.7425617684985741,
+    0.13663706709806067,
+    -0.6871822643925234,
+    0.8894718762961868,
+    0.6511658427278408
+   ],
+   "models_alerting": 3,
+   "alert": true
+  },
+  {
+   "snapshot": 12,
+   "label": "ambient",
+   "level": "control",
+   "clip": "room_after",
+   "fold_margins": [
+    -6.179161105155097,
+    -6.700163785694235,
+    -6.627279293167101,
+    -5.839129015601224,
+    -6.439607251487623
+   ],
+   "models_alerting": 0,
+   "alert": false
+  }
+ ]
+}

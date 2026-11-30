@@ -1,0 +1,233 @@
+{
+  "model_id": "cry-a021629081",
+  "threshold": 0.94,
+  "note": "dataset audio (digital); not on-device evidence",
+  "window_clean": {
+    "tp": 383,
+    "fp": 8,
+    "fn": 24,
+    "tn": 1855,
+    "precision": 0.979539641943734,
+    "recall": 0.941031941031941,
+    "f1": 0.9598997493734335
+  },
+  "clip_clean": {
+    "tp": 88,
+    "fp": 1,
+    "fn": 21,
+    "tn": 439,
+    "precision": 0.9887640449438202,
+    "recall": 0.8073394495412844,
+    "f1": 0.8888888888888888
+  },
+  "clip_clean_fp_by_category": {
+    "crickets": "1/8"
+  },
+  "clip_clean_failures": [
+    {
+      "clip": "dac:10A40438-09AA-4A21-83B4-8119F03F7A11-1430925172-1.0-f-26-hu",
+      "label": 1,
+      "max_prob": 1.0,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:719bb382-a592-46b7-82d2-8b4a625263b7-1430376562788-1.7-m-48-hu",
+      "label": 1,
+      "max_prob": 1.0,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:fa8620d3-e7db-4101-aff0-28dbf0d96a5f-1434465485354-1.7-f-04-hu",
+      "label": 1,
+      "max_prob": 1.0,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:999bf14b-e417-4b44-b746-9253f81efe38-1430844940177-1.7-m-04-hu",
+      "label": 1,
+      "max_prob": 0.9999998807907104,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:719bb382-a592-46b7-82d2-8b4a625263b7-1430376501744-1.7-m-48-hu",
+      "label": 1,
+      "max_prob": 0.9999985694885254,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:79FF400A-97E2-4701-987D-C7C850D5523C-1430089487-1.0-f-48-ti",
+      "label": 1,
+      "max_prob": 0.9999945163726807,
+      "category": "infant_cry_tired"
+    },
+    {
+      "clip": "dac:999bf14b-e417-4b44-b746-9253f81efe38-1430845018393-1.7-m-26-ch",
+      "label": 1,
+      "max_prob": 0.9999943971633911,
+      "category": "infant_cry_discomfort"
+    },
+    {
+      "clip": "dac:999bf14b-e417-4b44-b746-9253f81efe38-1430844994519-1.7-m-04-ch",
+      "label": 1,
+      "max_prob": 0.9999927282333374,
+      "category": "infant_cry_discomfort"
+    },
+    {
+      "clip": "dac:376C006E-3664-4056-80D0-7661F631A062-1436930593-1.1-m-26-hu",
+      "label": 1,
+      "max_prob": 0.9999924898147583,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:999bf14b-e417-4b44-b746-9253f81efe38-1430972705879-1.7-m-26-hu",
+      "label": 1,
+      "max_prob": 0.9999492168426514,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:719bb382-a592-46b7-82d2-8b4a625263b7-1430376267895-1.7-m-48-hu",
+      "label": 1,
+      "max_prob": 0.9999278783798218,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:30c2cee4-b682-4dcb-86b9-7fa6f36f1b66-1430728411287-1.7-f-72-hu",
+      "label": 1,
+      "max_prob": 0.9997844099998474,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:22b43570-d440-475b-b2f1-e528c81081f7-1430663490095-1.7-m-04-hu",
+      "label": 1,
+      "max_prob": 0.9997398257255554,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:a40b9b8d-e4bc-457a-badf-f38bdbc0c358-1430016745385-1.7-m-04-hu",
+      "label": 1,
+      "max_prob": 0.999159574508667,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "esc50:5-198411-G-20",
+      "label": 1,
+      "max_prob": 0.9882060289382935,
+      "category": "crying_baby"
+    }
+  ],
+  "window_dev": {
+    "tp": 342,
+    "fp": 22,
+    "fn": 142,
+    "tn": 1841,
+    "precision": 0.9395604395604396,
+    "recall": 0.7066115702479339,
+    "f1": 0.8066037735849056
+  },
+  "clip_dev": {
+    "tp": 84,
+    "fp": 5,
+    "fn": 25,
+    "tn": 435,
+    "precision": 0.9438202247191011,
+    "recall": 0.7706422018348624,
+    "f1": 0.8484848484848485
+  },
+  "clip_dev_fp_by_category": {
+    "cat": "3/8",
+    "laughing": "1/8",
+    "thunderstorm": "1/8"
+  },
+  "clip_dev_failures": [
+    {
+      "clip": "esc50:5-214759-B-5",
+      "label": 0,
+      "max_prob": 0.9999603033065796,
+      "category": "cat"
+    },
+    {
+      "clip": "dac:999bf14b-e417-4b44-b746-9253f81efe38-1430972705879-1.7-m-26-hu",
+      "label": 1,
+      "max_prob": 0.9997875094413757,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:04c3386b-e6bc-4bd0-8456-d46ae21a73fc-1435305829013-1.7-f-26-hu",
+      "label": 1,
+      "max_prob": 0.9997707009315491,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:999bf14b-e417-4b44-b746-9253f81efe38-1430844979531-1.7-m-04-ch",
+      "label": 1,
+      "max_prob": 0.999752938747406,
+      "category": "infant_cry_discomfort"
+    },
+    {
+      "clip": "dac:d6cda191-4962-4308-9a36-46d5648a95ed-1431882043380-1.7-m-04-hu",
+      "label": 1,
+      "max_prob": 0.9997511506080627,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "esc50:5-195557-A-19",
+      "label": 0,
+      "max_prob": 0.9993267059326172,
+      "category": "thunderstorm"
+    },
+    {
+      "clip": "dac:d6cda191-4962-4308-9a36-46d5648a95ed-1431882032820-1.7-m-04-hu",
+      "label": 1,
+      "max_prob": 0.9993005990982056,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "dac:d6cda191-4962-4308-9a36-46d5648a95ed-1426942891562-1.4-f-48-dc",
+      "label": 1,
+      "max_prob": 0.9989472031593323,
+      "category": "infant_cry_discomfort"
+    },
+    {
+      "clip": "esc50:5-242932-B-26",
+      "label": 0,
+      "max_prob": 0.9986733198165894,
+      "category": "laughing"
+    },
+    {
+      "clip": "dac:719bb382-a592-46b7-82d2-8b4a625263b7-1430376562788-1.7-m-48-hu",
+      "label": 1,
+      "max_prob": 0.9979076385498047,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "esc50:5-172299-A-5",
+      "label": 0,
+      "max_prob": 0.9964298605918884,
+      "category": "cat"
+    },
+    {
+      "clip": "dac:d6cda191-4962-4308-9a36-46d5648a95ed-1431587899682-1.7-m-04-ti",
+      "label": 1,
+      "max_prob": 0.9877497553825378,
+      "category": "infant_cry_tired"
+    },
+    {
+      "clip": "dac:999bf14b-e417-4b44-b746-9253f81efe38-1430844940177-1.7-m-04-hu",
+      "label": 1,
+      "max_prob": 0.9816566109657288,
+      "category": "infant_cry_hungry"
+    },
+    {
+      "clip": "esc50:5-198411-F-20",
+      "label": 1,
+      "max_prob": 0.9768974781036377,
+      "category": "crying_baby"
+    },
+    {
+      "clip": "dac:10A40438-09AA-4A21-83B4-8119F03F7A11-1430848101-1.0-f-26-hu",
+      "label": 1,
+      "max_prob": 0.9746907949447632,
+      "category": "infant_cry_hungry"
+    }
+  ]
+}

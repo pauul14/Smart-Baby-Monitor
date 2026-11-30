@@ -1,0 +1,17 @@
+{
+ "declared_utc": "2026-11-29T13:42:45+00:00",
+ "file_sha256": {
+  "ml/c6/PROTOCOL.md": "9515e159fee0f21605ec96725906e14f356732ef2d7d311fa2f229f706c6c179",
+  "ml/c6/c6.py": "0b64a77fe62b1442223053f7c943c001ecdb57e938c6e51ddee02858b21c0781",
+  "ml/tests/test_c6.py": "05df885c7dc1e74ed0236a449dfc1288f6f8b5d3efa9ffb17482c30c4629acf5"
+ },
+ "benchmark_files_sha256": {
+  "benchmark.py": "3a9c5a8dfa1509fe201274946eecb07569dfeed24cdded37a5b271db152d7d24",
+  "scores.jsonl": "38853745567029700fdbdfe93a86c8a1c5fe64fd82e362f34ba71dbbd19d334e",
+  "results.json": "6c424f54be991c43e1951eae2429e16783e2bf773c027b84f3e119bac4350fd2",
+  "cat_followup.json": "04594065da025ee53d093bf847bcf0e2bf917bad4cb6868541327f302356f6b0",
+  "models/google.tflite": "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf"
+ },
+ "c6_outputs_exist": false,
+ "smoke_test": "scoring path run on 3 development groups before declaration (output shapes only, scratch folder)"
+}

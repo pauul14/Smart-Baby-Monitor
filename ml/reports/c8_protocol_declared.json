@@ -1,0 +1,16 @@
+{
+ "declared_utc": "2026-11-29T16:26:53+00:00",
+ "file_sha256": {
+  "ml/c8/PROTOCOL.md": "8d4da83140cbb44e73435f78d0d97008582930c07bcf2bbccac9813a8065bbb0",
+  "ml/c8/c8.py": "e7b524620e96979b87ec6b70a776976013e3b7c082dafba51b9dbb3b63f3933a",
+  "ml/tests/test_c8.py": "d75c845c28ef00668ed314ce1c720dc17753767a60e30bd4dea309d7039afe90",
+  "ml/c7/c7.py": "dd715b4187bf00124f251133b1cfedb6f411283ba1f7e4fc309c05de24051232",
+  "ml/c6/c6.py": "0b64a77fe62b1442223053f7c943c001ecdb57e938c6e51ddee02858b21c0781",
+  "ml/data/c6/dev_0of2.jsonl": "472025889ef85def3ef44ecd88662cd5eadc80f7764018700822a559a52770bf",
+  "ml/data/c6/dev_1of2.jsonl": "ddcd9a34d8df66dc6aeaa43d04dc4c6796d1be1e8be024f1791f83c67ac04374",
+  "ml/reports/c7_results.json": "3306d8a1a6c2794b2322a73e7421e7e1d078aecd597590d5b111048b22a1d526"
+ },
+ "codex_screen_py_sha256": "4fdebce0a259193c270baae0a724abbfae1da436685b8f81cd6179860867e144",
+ "c8_results_exist": false,
+ "run_before_declaration": "synthetic unit tests only"
+}

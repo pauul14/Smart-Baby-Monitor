@@ -1,0 +1,47 @@
+{
+ "note": "post-selection descriptive comparison, training data only; C3G failed (a): 0 feasible points",
+ "rows": {
+  "c3f 3/5@0.9": {
+   "recall": "40/56",
+   "nc_fp": "3/70",
+   "amb": 4,
+   "sim_fa": 0.0203,
+   "clean_fa": 0.0051
+  },
+  "c3f 3/5@0.95": {
+   "recall": "36/56",
+   "nc_fp": "3/70",
+   "amb": 3,
+   "sim_fa": 0.0155,
+   "clean_fa": 0.0044
+  },
+  "c3f 3/5@0.99": {
+   "recall": "31/56",
+   "nc_fp": "1/70",
+   "amb": 0,
+   "sim_fa": 0.0087,
+   "clean_fa": 0.0036
+  },
+  "c3g 3/5@0.9": {
+   "recall": "36/56",
+   "nc_fp": "3/70",
+   "amb": 7,
+   "sim_fa": 0.0216,
+   "clean_fa": 0.0102
+  },
+  "c3g 3/5@0.95": {
+   "recall": "35/56",
+   "nc_fp": "2/70",
+   "amb": 7,
+   "sim_fa": 0.0165,
+   "clean_fa": 0.0094
+  },
+  "c3g 3/5@0.99": {
+   "recall": "27/56",
+   "nc_fp": "1/70",
+   "amb": 5,
+   "sim_fa": 0.009,
+   "clean_fa": 0.0073
+  }
+ }
+}

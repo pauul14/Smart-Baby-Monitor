@@ -1,0 +1,627 @@
+{
+ "declared_sha256": "b5f0b5a7391ab995de5e6a4d020d56b4315b8082237c7ba7624ba8cd6eb1fc00",
+ "v2": {
+  "conditions": {
+   "clean": {
+    "detected": 140,
+    "cries": 148,
+    "recall_ci95": [
+     0.897,
+     0.972
+    ],
+    "false_alerts": 4,
+    "noncry": 927,
+    "fa_ci95": [
+     0.002,
+     0.011
+    ],
+    "fa_categories": {
+     "coughing": 2,
+     "rooster": 1,
+     "cat": 1
+    }
+   },
+   "quiet": {
+    "detected": 108,
+    "cries": 148,
+    "recall_ci95": [
+     0.653,
+     0.795
+    ],
+    "false_alerts": 24,
+    "noncry": 927,
+    "fa_ci95": [
+     0.017,
+     0.038
+    ],
+    "fa_categories": {
+     "cat": 6,
+     "dog": 3,
+     "car_horn": 3,
+     "siren": 3,
+     "speech": 3,
+     "laughing": 2,
+     "sheep": 1,
+     "sneezing": 1,
+     "chainsaw": 1,
+     "crow": 1
+    }
+   }
+  },
+  "gates": {
+   "clean_recall": true,
+   "clean_false_alerts": true,
+   "quiet_recall": true,
+   "quiet_false_alerts": false
+  },
+  "passes": false,
+  "by_source": {
+   "cry:dac": {
+    "groups": 135,
+    "clean": 132,
+    "quiet": 102
+   },
+   "noncry:esc50": {
+    "groups": 904,
+    "clean": 4,
+    "quiet": 21
+   },
+   "cry:esc50": {
+    "groups": 13,
+    "clean": 8,
+    "quiet": 6
+   },
+   "noncry:librosa": {
+    "groups": 4,
+    "clean": 0,
+    "quiet": 0
+   },
+   "noncry:ls": {
+    "groups": 19,
+    "clean": 0,
+    "quiet": 3
+   }
+  },
+  "max_abs_diff": 0.15504992115927863,
+  "p99_abs_diff": 0.09824764589095648,
+  "median_abs_diff": 0.024054754847741444,
+  "changed_alerts": [
+   {
+    "group": "esc50:83934",
+    "condition": "quiet",
+    "cry": false,
+    "litert": -0.02802571229720585,
+    "port": 0.011875727796139879
+   }
+  ]
+ },
+ "v3": {
+  "0": {
+   "conditions": {
+    "clean": {
+     "detected": 139,
+     "cries": 148,
+     "recall_ci95": [
+      0.888,
+      0.968
+     ],
+     "false_alerts": 6,
+     "noncry": 927,
+     "fa_ci95": [
+      0.003,
+      0.014
+     ],
+     "fa_categories": {
+      "coughing": 2,
+      "rooster": 1,
+      "sneezing": 1,
+      "cat": 1,
+      "mouse_click": 1
+     }
+    },
+    "quiet": {
+     "detected": 115,
+     "cries": 148,
+     "recall_ci95": [
+      0.703,
+      0.837
+     ],
+     "false_alerts": 28,
+     "noncry": 927,
+     "fa_ci95": [
+      0.021,
+      0.043
+     ],
+     "fa_categories": {
+      "cat": 5,
+      "siren": 5,
+      "dog": 3,
+      "crow": 2,
+      "car_horn": 2,
+      "hen": 2,
+      "rooster": 2,
+      "sneezing": 2,
+      "speech": 2,
+      "crickets": 1,
+      "cow": 1,
+      "laughing": 1
+     }
+    }
+   },
+   "gates": {
+    "clean_recall": true,
+    "clean_false_alerts": true,
+    "quiet_recall": true,
+    "quiet_false_alerts": false
+   },
+   "passes": false,
+   "by_source": {
+    "cry:dac": {
+     "groups": 135,
+     "clean": 132,
+     "quiet": 107
+    },
+    "noncry:esc50": {
+     "groups": 904,
+     "clean": 6,
+     "quiet": 26
+    },
+    "cry:esc50": {
+     "groups": 13,
+     "clean": 7,
+     "quiet": 8
+    },
+    "noncry:librosa": {
+     "groups": 4,
+     "clean": 0,
+     "quiet": 0
+    },
+    "noncry:ls": {
+     "groups": 19,
+     "clean": 0,
+     "quiet": 2
+    }
+   },
+   "too_short_cry": 0,
+   "too_short_noncry": 0,
+   "pairs_per_clip": [
+    1,
+    2,
+    3
+   ]
+  },
+  "4096": {
+   "conditions": {
+    "clean": {
+     "detected": 139,
+     "cries": 148,
+     "recall_ci95": [
+      0.888,
+      0.968
+     ],
+     "false_alerts": 4,
+     "noncry": 927,
+     "fa_ci95": [
+      0.002,
+      0.011
+     ],
+     "fa_categories": {
+      "coughing": 2,
+      "clapping": 1,
+      "rooster": 1
+     }
+    },
+    "quiet": {
+     "detected": 112,
+     "cries": 148,
+     "recall_ci95": [
+      0.682,
+      0.819
+     ],
+     "false_alerts": 28,
+     "noncry": 927,
+     "fa_ci95": [
+      0.021,
+      0.043
+     ],
+     "fa_categories": {
+      "siren": 5,
+      "dog": 4,
+      "cat": 4,
+      "car_horn": 3,
+      "sheep": 2,
+      "hen": 2,
+      "laughing": 2,
+      "speech": 2,
+      "rooster": 1,
+      "sneezing": 1,
+      "chainsaw": 1,
+      "crow": 1
+     }
+    }
+   },
+   "gates": {
+    "clean_recall": true,
+    "clean_false_alerts": true,
+    "quiet_recall": true,
+    "quiet_false_alerts": false
+   },
+   "passes": false,
+   "by_source": {
+    "cry:dac": {
+     "groups": 135,
+     "clean": 133,
+     "quiet": 104
+    },
+    "noncry:esc50": {
+     "groups": 904,
+     "clean": 4,
+     "quiet": 26
+    },
+    "cry:esc50": {
+     "groups": 13,
+     "clean": 6,
+     "quiet": 8
+    },
+    "noncry:librosa": {
+     "groups": 4,
+     "clean": 0,
+     "quiet": 0
+    },
+    "noncry:ls": {
+     "groups": 19,
+     "clean": 0,
+     "quiet": 2
+    }
+   },
+   "too_short_cry": 0,
+   "too_short_noncry": 1,
+   "pairs_per_clip": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "8192": {
+   "conditions": {
+    "clean": {
+     "detected": 144,
+     "cries": 148,
+     "recall_ci95": [
+      0.933,
+      0.989
+     ],
+     "false_alerts": 7,
+     "noncry": 927,
+     "fa_ci95": [
+      0.004,
+      0.016
+     ],
+     "fa_categories": {
+      "cat": 2,
+      "coughing": 2,
+      "clapping": 1,
+      "rooster": 1,
+      "insects": 1
+     }
+    },
+    "quiet": {
+     "detected": 114,
+     "cries": 148,
+     "recall_ci95": [
+      0.696,
+      0.831
+     ],
+     "false_alerts": 30,
+     "noncry": 927,
+     "fa_ci95": [
+      0.023,
+      0.046
+     ],
+     "fa_categories": {
+      "cat": 6,
+      "dog": 4,
+      "car_horn": 4,
+      "siren": 4,
+      "laughing": 3,
+      "sneezing": 2,
+      "crickets": 1,
+      "chirping_birds": 1,
+      "rooster": 1,
+      "sheep": 1,
+      "chainsaw": 1,
+      "crow": 1,
+      "speech": 1
+     }
+    }
+   },
+   "gates": {
+    "clean_recall": true,
+    "clean_false_alerts": true,
+    "quiet_recall": true,
+    "quiet_false_alerts": false
+   },
+   "passes": false,
+   "by_source": {
+    "cry:dac": {
+     "groups": 135,
+     "clean": 135,
+     "quiet": 105
+    },
+    "noncry:esc50": {
+     "groups": 904,
+     "clean": 7,
+     "quiet": 29
+    },
+    "cry:esc50": {
+     "groups": 13,
+     "clean": 9,
+     "quiet": 9
+    },
+    "noncry:librosa": {
+     "groups": 4,
+     "clean": 0,
+     "quiet": 0
+    },
+    "noncry:ls": {
+     "groups": 19,
+     "clean": 0,
+     "quiet": 1
+    }
+   },
+   "too_short_cry": 0,
+   "too_short_noncry": 3,
+   "pairs_per_clip": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "12288": {
+   "conditions": {
+    "clean": {
+     "detected": 143,
+     "cries": 148,
+     "recall_ci95": [
+      0.923,
+      0.985
+     ],
+     "false_alerts": 6,
+     "noncry": 927,
+     "fa_ci95": [
+      0.003,
+      0.014
+     ],
+     "fa_categories": {
+      "cat": 2,
+      "coughing": 2,
+      "chirping_birds": 1,
+      "rooster": 1
+     }
+    },
+    "quiet": {
+     "detected": 118,
+     "cries": 148,
+     "recall_ci95": [
+      0.725,
+      0.854
+     ],
+     "false_alerts": 28,
+     "noncry": 927,
+     "fa_ci95": [
+      0.021,
+      0.043
+     ],
+     "fa_categories": {
+      "cat": 8,
+      "siren": 4,
+      "laughing": 3,
+      "dog": 3,
+      "car_horn": 3,
+      "crow": 2,
+      "sneezing": 2,
+      "speech": 2,
+      "hen": 1
+     }
+    }
+   },
+   "gates": {
+    "clean_recall": true,
+    "clean_false_alerts": true,
+    "quiet_recall": true,
+    "quiet_false_alerts": false
+   },
+   "passes": false,
+   "by_source": {
+    "cry:dac": {
+     "groups": 135,
+     "clean": 134,
+     "quiet": 110
+    },
+    "noncry:esc50": {
+     "groups": 904,
+     "clean": 6,
+     "quiet": 26
+    },
+    "cry:esc50": {
+     "groups": 13,
+     "clean": 9,
+     "quiet": 8
+    },
+    "noncry:librosa": {
+     "groups": 4,
+     "clean": 0,
+     "quiet": 0
+    },
+    "noncry:ls": {
+     "groups": 19,
+     "clean": 0,
+     "quiet": 2
+    }
+   },
+   "too_short_cry": 0,
+   "too_short_noncry": 3,
+   "pairs_per_clip": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "v4": {
+  "conditions": {
+   "clean": {
+    "detected": 146,
+    "cries": 148,
+    "recall_ci95": [
+     0.952,
+     0.996
+    ],
+    "false_alerts": 402,
+    "noncry": 927,
+    "fa_ci95": [
+     0.402,
+     0.466
+    ],
+    "fa_categories": {
+     "rain": 19,
+     "laughing": 19,
+     "sneezing": 19,
+     "crow": 15,
+     "speech": 15,
+     "chirping_birds": 14,
+     "hand_saw": 14,
+     "cat": 14,
+     "sea_waves": 14,
+     "rooster": 12,
+     "car_horn": 11,
+     "footsteps": 11,
+     "insects": 11,
+     "train": 11,
+     "hen": 11,
+     "crackling_fire": 10,
+     "toilet_flush": 10,
+     "drinking_sipping": 10,
+     "cow": 9,
+     "wind": 9,
+     "dog": 9,
+     "sheep": 9,
+     "coughing": 9,
+     "siren": 9,
+     "glass_breaking": 8,
+     "chainsaw": 8,
+     "snoring": 8,
+     "brushing_teeth": 7,
+     "can_opening": 7,
+     "crickets": 7,
+     "vacuum_cleaner": 7,
+     "breathing": 7,
+     "clapping": 7,
+     "frog": 6,
+     "pig": 6,
+     "airplane": 4,
+     "pouring_water": 4,
+     "thunderstorm": 4,
+     "washing_machine": 4,
+     "fireworks": 2,
+     "mouse_click": 2,
+     "water_drops": 2,
+     "helicopter": 2,
+     "door_wood_creaks": 2,
+     "keyboard_typing": 2,
+     "clock_alarm": 1,
+     "music_trumpet": 1
+    }
+   },
+   "quiet": {
+    "detected": 114,
+    "cries": 148,
+    "recall_ci95": [
+     0.696,
+     0.831
+    ],
+    "false_alerts": 60,
+    "noncry": 927,
+    "fa_ci95": [
+     0.051,
+     0.082
+    ],
+    "fa_categories": {
+     "cat": 8,
+     "sneezing": 6,
+     "chirping_birds": 5,
+     "laughing": 4,
+     "car_horn": 4,
+     "pig": 4,
+     "dog": 3,
+     "hen": 3,
+     "siren": 3,
+     "speech": 3,
+     "sheep": 2,
+     "rain": 2,
+     "train": 1,
+     "sea_waves": 1,
+     "clapping": 1,
+     "crickets": 1,
+     "glass_breaking": 1,
+     "hand_saw": 1,
+     "snoring": 1,
+     "toilet_flush": 1,
+     "coughing": 1,
+     "chainsaw": 1,
+     "vacuum_cleaner": 1,
+     "brushing_teeth": 1,
+     "crow": 1
+    }
+   }
+  },
+  "gates": {
+   "clean_recall": true,
+   "clean_false_alerts": false,
+   "quiet_recall": true,
+   "quiet_false_alerts": false
+  },
+  "passes": false,
+  "by_source": {
+   "cry:dac": {
+    "groups": 135,
+    "clean": 133,
+    "quiet": 104
+   },
+   "noncry:esc50": {
+    "groups": 904,
+    "clean": 386,
+    "quiet": 57
+   },
+   "cry:esc50": {
+    "groups": 13,
+    "clean": 13,
+    "quiet": 10
+   },
+   "noncry:librosa": {
+    "groups": 4,
+    "clean": 1,
+    "quiet": 0
+   },
+   "noncry:ls": {
+    "groups": 19,
+    "clean": 15,
+    "quiet": 3
+   }
+  },
+  "new_false_alerts": [
+   398,
+   37
+  ],
+  "removed_false_alerts": [
+   0,
+   1
+  ],
+  "shortcut_confirmed": true
+ },
+ "v1_passes": true,
+ "all_checks_pass": false
+}

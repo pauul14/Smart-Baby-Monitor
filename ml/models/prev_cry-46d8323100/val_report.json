@@ -1,0 +1,145 @@
+{
+  "selected": "mlp_h8_a0.1",
+  "candidates": [
+    {
+      "name": "logreg_C0.03",
+      "val_ap": 0.8033290983333078
+    },
+    {
+      "name": "logreg_C0.1",
+      "val_ap": 0.806892633745376
+    },
+    {
+      "name": "logreg_C0.3",
+      "val_ap": 0.8097237199878787
+    },
+    {
+      "name": "logreg_C1.0",
+      "val_ap": 0.8103111921849915
+    },
+    {
+      "name": "mlp_h8_a0.001",
+      "val_ap": 0.8689570291826938
+    },
+    {
+      "name": "mlp_h8_a0.01",
+      "val_ap": 0.8774896894814508
+    },
+    {
+      "name": "mlp_h8_a0.1",
+      "val_ap": 0.8874163850692158
+    },
+    {
+      "name": "mlp_h16_a0.001",
+      "val_ap": 0.8658533309580866
+    },
+    {
+      "name": "mlp_h16_a0.01",
+      "val_ap": 0.8672625991425125
+    },
+    {
+      "name": "mlp_h16_a0.1",
+      "val_ap": 0.8836582198859665
+    },
+    {
+      "name": "mlp_h32_a0.001",
+      "val_ap": 0.8526469770748475
+    },
+    {
+      "name": "mlp_h32_a0.01",
+      "val_ap": 0.8548855703651373
+    },
+    {
+      "name": "mlp_h32_a0.1",
+      "val_ap": 0.8834084074253081
+    }
+  ],
+  "threshold_rule": "max F1 on validation 'dev' windows",
+  "val_all": {
+    "threshold": 0.88,
+    "tp": 428,
+    "fp": 118,
+    "tn": 3406,
+    "fn": 87,
+    "precision": 0.7838827838827839,
+    "recall": 0.8310679611650486,
+    "f1": 0.8067860508953817,
+    "ap": 0.8874163850692158
+  },
+  "val_clean": {
+    "threshold": 0.88,
+    "tp": 224,
+    "fp": 46,
+    "tn": 1716,
+    "fn": 10,
+    "precision": 0.8296296296296296,
+    "recall": 0.9572649572649573,
+    "f1": 0.8888888888888888,
+    "ap": 0.9593809143914742
+  },
+  "val_dev": {
+    "threshold": 0.88,
+    "tp": 204,
+    "fp": 72,
+    "tn": 1690,
+    "fn": 77,
+    "precision": 0.7391304347826086,
+    "recall": 0.7259786476868327,
+    "f1": 0.7324955116696589,
+    "ap": 0.8092282331827445
+  },
+  "per_category_val_dev_fp_rate": {
+    "airplane": 0.0,
+    "breathing": 0.03125,
+    "brushing_teeth": 0.0,
+    "can_opening": 0.0,
+    "car_horn": 0.21875,
+    "cat": 0.15625,
+    "chainsaw": 0.0,
+    "chirping_birds": 0.0,
+    "church_bells": 0.1875,
+    "clapping": 0.0,
+    "clock_alarm": 0.03571428571428571,
+    "clock_tick": 0.0,
+    "coughing": 0.03125,
+    "cow": 0.0625,
+    "crackling_fire": 0.0,
+    "crickets": 0.0,
+    "crow": 0.125,
+    "dog": 0.15625,
+    "door_wood_creaks": 0.03125,
+    "door_wood_knock": 0.0,
+    "drinking_sipping": 0.0,
+    "engine": 0.0,
+    "fireworks": 0.0,
+    "footsteps": 0.03125,
+    "frog": 0.125,
+    "glass_breaking": 0.0,
+    "hand_saw": 0.0,
+    "helicopter": 0.0,
+    "hen": 0.21428571428571427,
+    "insects": 0.0,
+    "keyboard_typing": 0.0,
+    "laughing": 0.25,
+    "mouse_click": 0.03125,
+    "pig": 0.0625,
+    "pouring_water": 0.0,
+    "rain": 0.0,
+    "rooster": 0.03125,
+    "sea_waves": 0.0,
+    "sheep": 0.09375,
+    "silence": 0.0,
+    "siren": 0.25,
+    "sneezing": 0.0,
+    "snoring": 0.0,
+    "speech": 0.0,
+    "thunderstorm": 0.0,
+    "toilet_flush": 0.03125,
+    "train": 0.0,
+    "vacuum_cleaner": 0.0,
+    "washing_machine": 0.0,
+    "water_drops": 0.0625,
+    "wind": 0.0625
+  },
+  "model_id": "cry-46d8323100"
+}

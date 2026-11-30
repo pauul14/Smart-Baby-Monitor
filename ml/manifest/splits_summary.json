@@ -1,0 +1,28 @@
+{
+  "sha256": "6a5963768c6a9e95c2e218be84503b8a9c1f85bcc3cdca144d7d1a8180443e3b",
+  "counts": {
+    "test/cry": 109,
+    "test/noncry": 420,
+    "train/cry": 323,
+    "train/noncry": 1296,
+    "val/cry": 65,
+    "val/noncry": 409
+  },
+  "by_source": {
+    "test/donateacry/cry": 101,
+    "test/esc50/cry": 8,
+    "test/esc50/noncry": 394,
+    "test/librosa_data/noncry": 2,
+    "test/minilibrispeech/noncry": 24,
+    "train/donateacry/cry": 299,
+    "train/esc50/cry": 24,
+    "train/esc50/noncry": 1176,
+    "train/librosa_data/noncry": 6,
+    "train/minilibrispeech/noncry": 114,
+    "val/donateacry/cry": 57,
+    "val/esc50/cry": 8,
+    "val/esc50/noncry": 390,
+    "val/librosa_data/noncry": 1,
+    "val/minilibrispeech/noncry": 18
+  }
+}

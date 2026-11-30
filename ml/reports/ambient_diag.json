@@ -1,0 +1,215 @@
+{
+ "note": "diagnostic only; reserved holdout not opened; C3D results unchanged",
+ "c3d": {
+  "ambient_train": {
+   "windows": 3511,
+   "frac_p_ge_0.9": 0.1048,
+   "episodes": 34,
+   "per_hour": 34.04
+  },
+  "ambient_dev": {
+   "windows": 1461,
+   "frac_p_ge_0.9": 0.0301,
+   "episodes": 0,
+   "per_hour": 0.0
+  },
+  "per_block_train": {
+   "hw08_ambient_train_block_00": {
+    "level_median": -14.075,
+    "harm_median": 0.58,
+    "windows": 291,
+    "frac_p_ge_0.9": 0.2509,
+    "episodes": 15,
+    "per_hour": 181.22
+   },
+   "hw08_ambient_train_block_01": {
+    "level_median": -14.143,
+    "harm_median": 0.569,
+    "windows": 293,
+    "frac_p_ge_0.9": 0.0853,
+    "episodes": 2,
+    "per_hour": 24.0
+   },
+   "hw08_ambient_train_block_02": {
+    "level_median": -14.225,
+    "harm_median": 0.56,
+    "windows": 293,
+    "frac_p_ge_0.9": 0.0785,
+    "episodes": 0,
+    "per_hour": 0.0
+   },
+   "hw08_ambient_train_block_03": {
+    "level_median": -14.26,
+    "harm_median": 0.555,
+    "windows": 293,
+    "frac_p_ge_0.9": 0.0922,
+    "episodes": 2,
+    "per_hour": 24.0
+   },
+   "hw08_ambient_train_block_04": {
+    "level_median": -14.169,
+    "harm_median": 0.557,
+    "windows": 293,
+    "frac_p_ge_0.9": 0.1092,
+    "episodes": 2,
+    "per_hour": 24.0
+   },
+   "hw08_ambient_train_block_05": {
+    "level_median": -14.008,
+    "harm_median": 0.578,
+    "windows": 292,
+    "frac_p_ge_0.9": 0.1301,
+    "episodes": 2,
+    "per_hour": 24.08
+   },
+   "hw08_ambient_train_block_06": {
+    "level_median": -14.095,
+    "harm_median": 0.546,
+    "windows": 293,
+    "frac_p_ge_0.9": 0.0956,
+    "episodes": 2,
+    "per_hour": 24.0
+   },
+   "hw08_ambient_train_block_07": {
+    "level_median": -14.062,
+    "harm_median": 0.551,
+    "windows": 293,
+    "frac_p_ge_0.9": 0.0546,
+    "episodes": 1,
+    "per_hour": 12.0
+   },
+   "hw08_ambient_train_block_08": {
+    "level_median": -13.922,
+    "harm_median": 0.57,
+    "windows": 293,
+    "frac_p_ge_0.9": 0.1195,
+    "episodes": 3,
+    "per_hour": 36.0
+   },
+   "hw08_ambient_train_block_09": {
+    "level_median": -13.805,
+    "harm_median": 0.586,
+    "windows": 293,
+    "frac_p_ge_0.9": 0.1229,
+    "episodes": 3,
+    "per_hour": 36.0
+   },
+   "hw08_ambient_train_block_10": {
+    "level_median": -13.853,
+    "harm_median": 0.567,
+    "windows": 293,
+    "frac_p_ge_0.9": 0.0512,
+    "episodes": 1,
+    "per_hour": 12.0
+   },
+   "hw08_ambient_train_block_11": {
+    "level_median": -14.245,
+    "harm_median": 0.535,
+    "windows": 291,
+    "frac_p_ge_0.9": 0.0687,
+    "episodes": 1,
+    "per_hour": 12.08
+   }
+  },
+  "replace_group_by_t30_roomtone_median": {
+   "shape_0_31": {
+    "windows": 3511,
+    "frac_p_ge_0.9": 0.0177,
+    "episodes": 6,
+    "per_hour": 6.01
+   },
+   "band_std_32_63": {
+    "windows": 3511,
+    "frac_p_ge_0.9": 0.0618,
+    "episodes": 16,
+    "per_hour": 16.02
+   },
+   "level_64": {
+    "windows": 3511,
+    "frac_p_ge_0.9": 0.0951,
+    "episodes": 29,
+    "per_hour": 29.04
+   },
+   "level_std_65": {
+    "windows": 3511,
+    "frac_p_ge_0.9": 0.0934,
+    "episodes": 28,
+    "per_hour": 28.04
+   },
+   "voiced_66_67": {
+    "windows": 3511,
+    "frac_p_ge_0.9": 0.1145,
+    "episodes": 44,
+    "per_hour": 44.06
+   },
+   "harmonicity_68": {
+    "windows": 3511,
+    "frac_p_ge_0.9": 0.0698,
+    "episodes": 18,
+    "per_hour": 18.02
+   },
+   "flux_centroid_activity_69_71": {
+    "windows": 3511,
+    "frac_p_ge_0.9": 0.1051,
+    "episodes": 30,
+    "per_hour": 30.04
+   }
+  },
+  "level_sweep_frac_p_ge_0.9": {
+   "-15.0": 0.0723,
+   "-14.5": 0.0891,
+   "-14.27": 0.0951,
+   "-14.0": 0.1085,
+   "-13.5": 0.1333,
+   "-13.0": 0.1649,
+   "-12.0": 0.2059
+  }
+ },
+ "weighting": {
+  "w0": {
+   "ambient_train": {
+    "windows": 3511,
+    "frac_p_ge_0.9": 0.0131,
+    "episodes": 1,
+    "per_hour": 1.0
+   },
+   "ambient_dev": {
+    "windows": 1461,
+    "frac_p_ge_0.9": 0.024,
+    "episodes": 0,
+    "per_hour": 0.0
+   },
+   "t30_cry_windows_frac_p_ge_0.9_in_sample": 0.481
+  },
+  "w10": {
+   "ambient_train": {
+    "windows": 3511,
+    "frac_p_ge_0.9": 0.2233,
+    "episodes": 116,
+    "per_hour": 116.15
+   },
+   "ambient_dev": {
+    "windows": 1461,
+    "frac_p_ge_0.9": 0.0903,
+    "episodes": 8,
+    "per_hour": 19.25
+   },
+   "t30_cry_windows_frac_p_ge_0.9_in_sample": 0.994
+  },
+  "w40": {
+   "ambient_train": {
+    "windows": 3511,
+    "frac_p_ge_0.9": 0.1048,
+    "episodes": 34,
+    "per_hour": 34.04
+   },
+   "ambient_dev": {
+    "windows": 1461,
+    "frac_p_ge_0.9": 0.0301,
+    "episodes": 0,
+    "per_hour": 0.0
+   },
+   "t30_cry_windows_frac_p_ge_0.9_in_sample": 1.0
+  }
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "note": "POST-HOC, after the single C3D validation; descriptive only; not part of the predeclared test",
+ "point": {
+  "w": 40,
+  "threshold": 0.9,
+  "k": 3,
+  "n": 5
+ },
+ "t30_silences_oof": [
+  {
+   "level_nats": -14.205,
+   "harmonicity": 0.516,
+   "max_p": 0.006,
+   "mean_p": 0.002,
+   "fires": false,
+   "max_p_w0": 0.0
+  },
+  {
+   "level_nats": -13.819,
+   "harmonicity": 0.543,
+   "max_p": 0.086,
+   "mean_p": 0.016,
+   "fires": false,
+   "max_p_w0": 0.558
+  },
+  {
+   "level_nats": -14.512,
+   "harmonicity": 0.517,
+   "max_p": 0.001,
+   "mean_p": 0.0,
+   "fires": false,
+   "max_p_w0": 0.0
+  },
+  {
+   "level_nats": -14.441,
+   "harmonicity": 0.503,
+   "max_p": 0.001,
+   "mean_p": 0.0,
+   "fires": false,
+   "max_p_w0": 0.0
+  },
+  {
+   "level_nats": -14.225,
+   "harmonicity": 0.519,
+   "max_p": 0.309,
+   "mean_p": 0.108,
+   "fires": false,
+   "max_p_w0": 0.0
+  },
+  {
+   "level_nats": -14.221,
+   "harmonicity": 0.533,
+   "max_p": 0.016,
+   "mean_p": 0.008,
+   "fires": false,
+   "max_p_w0": 0.0
+  },
+  {
+   "level_nats": -14.195,
+   "harmonicity": 0.538,
+   "max_p": 0.001,
+   "mean_p": 0.0,
+   "fires": false,
+   "max_p_w0": 0.0
+  },
+  {
+   "level_nats": -14.358,
+   "harmonicity": 0.536,
+   "max_p": 0.118,
+   "mean_p": 0.024,
+   "fires": false,
+   "max_p_w0": 0.0
+  },
+  {
+   "level_nats": -14.342,
+   "harmonicity": 0.53,
+   "max_p": 0.009,
+   "mean_p": 0.003,
+   "fires": false,
+   "max_p_w0": 0.0
+  },
+  {
+   "level_nats": -14.371,
+   "harmonicity": 0.545,
+   "max_p": 0.68,
+   "mean_p": 0.148,
+   "fires": false,
+   "max_p_w0": 0.0
+  }
+ ],
+ "v30f_silences_final_model": [
+  {
+   "level_nats": -13.993,
+   "harmonicity": 0.572,
+   "max_p": 0.987,
+   "mean_p": 0.928,
+   "fires": true
+  },
+  {
+   "level_nats": -14.138,
+   "harmonicity": 0.564,
+   "max_p": 0.953,
+   "mean_p": 0.587,
+   "fires": false
+  },
+  {
+   "level_nats": -14.024,
+   "harmonicity": 0.523,
+   "max_p": 0.856,
+   "mean_p": 0.222,
+   "fires": false
+  },
+  {
+   "level_nats": -14.071,
+   "harmonicity": 0.53,
+   "max_p": 0.95,
+   "mean_p": 0.368,
+   "fires": false
+  },
+  {
+   "level_nats": -14.032,
+   "harmonicity": 0.524,
+   "max_p": 0.752,
+   "mean_p": 0.214,
+   "fires": false
+  },
+  {
+   "level_nats": -13.672,
+   "harmonicity": 0.529,
+   "max_p": 0.232,
+   "mean_p": 0.081,
+   "fires": false
+  },
+  {
+   "level_nats": -14.0,
+   "harmonicity": 0.514,
+   "max_p": 0.99,
+   "mean_p": 0.237,
+   "fires": false
+  },
+  {
+   "level_nats": -14.003,
+   "harmonicity": 0.532,
+   "max_p": 0.881,
+   "mean_p": 0.255,
+   "fires": false
+  },
+  {
+   "level_nats": -14.048,
+   "harmonicity": 0.555,
+   "max_p": 0.96,
+   "mean_p": 0.638,
+   "fires": false
+  },
+  {
+   "level_nats": -13.953,
+   "harmonicity": 0.512,
+   "max_p": 0.04,
+   "mean_p": 0.016,
+   "fires": false
+  }
+ ],
+ "summary": {
+  "t30_level_mean": -14.269,
+  "v30f_level_mean": -13.993,
+  "t30_silences_max_p_ge_thr": 0,
+  "v30f_silences_max_p_ge_thr": 5,
+  "v30f_roomtone_windows": 53,
+  "v30f_roomtone_windows_p_ge_thr": 9,
+  "v30f_roomtone_seconds": 54.3,
+  "alarm_episodes_concatenated": 1,
+  "poisson95_episodes_per_hour": [
+   1.7,
+   369.6
+  ]
+ }
+}

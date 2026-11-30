@@ -1,0 +1,43 @@
+{
+ "source": "ml/reports/label_audit_device.json (class confirmed_no_cry)",
+ "audit_sha256": "2d292575c2379438df69c6ddd73ce7d3b5a94665530dd76e1cb521998826cb8f",
+ "action": "keep = False (excluded, like the simulation's -1 pause label); NOT relabelled negative; original features.npz untouched",
+ "excluded": [
+  {
+   "session": "20261121T0356Zh9t36",
+   "block": "h9t36",
+   "clip": "dac:D4665929-8695-4655-927F-63F09B2D4CB8-1430726940-1.0-f-26-ti",
+   "window": 1291,
+   "union_s": [
+    1.777,
+    3.278
+   ],
+   "cry_frames_in_union": 0,
+   "upper_energy_rel_peak_nats": -5.67
+  },
+  {
+   "session": "20261121T0356Zh9t36",
+   "block": "h9t36",
+   "clip": "dac:D4665929-8695-4655-927F-63F09B2D4CB8-1430726940-1.0-f-26-ti",
+   "window": 1292,
+   "union_s": [
+    2.788,
+    4.289
+   ],
+   "cry_frames_in_union": 0,
+   "upper_energy_rel_peak_nats": -5.97
+  },
+  {
+   "session": "20261120T0708Zt30",
+   "block": "t30",
+   "clip": "dac:8f4dbf5a-b504-4452-b6ac-94e646a6a052-1430729451597-1.7-f-72-hu",
+   "window": 513,
+   "union_s": [
+    2.843,
+    5.387
+   ],
+   "cry_frames_in_union": 0,
+   "upper_energy_rel_peak_nats": -3.313
+  }
+ ]
+}

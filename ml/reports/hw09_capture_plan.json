@@ -1,0 +1,106 @@
+{
+ "rule": "(declared in ml/c2/BENCHMARK.md 'Candidate C3F'):\n  train: all free ESC-50 crying_baby groups (the weakest source out of fold, ml/reports/c3f_miss_analysis.json),\n         one free group per non-hungry Donate-a-cry category, then hungry groups by hash rank, up to N_TRAIN.\n  val:   free val groups (all Donate-a-cry 'hungry'; no free val ESC-50 group exists) by hash rank, up to N_VAL.\n  one clip per group (lowest hash); distance alternates along that ordered list (29.7, 36.4, 29.7, ...).\n  ambient trials: AMB_PER_VAL_BLOCK no-playback AMBIENT NON-CRY trials (6 s, operator-described room conditions) at the end of each validation block (none in training blocks).\nTotal trials = N_TRAIN + N_VAL + 2 * AMB_PER_VAL_BLOCK <= 40.",
+ "free_cry_groups_before_selection": {
+  "train": 112,
+  "val": 25
+ },
+ "trials_total": 40,
+ "cap": 40,
+ "blocks": {
+  "t30": {
+   "clips": 8,
+   "ambient_trials": 0,
+   "audio_s": 47.9,
+   "playback_block_s": 63.2,
+   "sources": {
+    "dac": 4,
+    "esc50": 4
+   }
+  },
+  "v30": {
+   "clips": 10,
+   "ambient_trials": 2,
+   "audio_s": 69.3,
+   "playback_block_s": 100.5,
+   "sources": {
+    "dac": 10,
+    "esc50": 0
+   }
+  },
+  "t36": {
+   "clips": 8,
+   "ambient_trials": 0,
+   "audio_s": 49.6,
+   "playback_block_s": 65.0,
+   "sources": {
+    "dac": 5,
+    "esc50": 3
+   }
+  },
+  "v36": {
+   "clips": 10,
+   "ambient_trials": 2,
+   "audio_s": 69.5,
+   "playback_block_s": 100.7,
+   "sources": {
+    "dac": 10,
+    "esc50": 0
+   }
+  }
+ },
+ "playback_total_s": 329.4,
+ "overhead_per_clip_s": 1.92,
+ "ambient_trial_s": 6.0,
+ "manifest_sha256": {
+  "t30": "ced2d662b86ef84999c3c83cea7b15150c9260923d00ac25abdf54444302d6d9",
+  "v30": "1ac2d9511d00a7070e05ab46b74929d8dfa087d7280a53e16a2bccde16539f9d",
+  "t36": "d0c470d1dfcdeb59e19f8ac46c6ce72284fea31ee5e8da4ed4969513d3f9866d",
+  "v36": "b1071a5d611eae34b4df34733c2a3b2c188942314e5a1a2379749efeabffb8bc"
+ },
+ "groups": {
+  "t30": [
+   "dac:1f40790f-68f2-4e7e-845e-715bd97c82d0",
+   "dac:6639c63c-f634-489c-91b3-e3db5930efd5",
+   "dac:743e7cca-d32b-40b6-9541-9808122d3f6b",
+   "dac:d1cb71f9-ef76-49b3-a703-41d557444d21",
+   "esc50:152007",
+   "esc50:50665",
+   "esc50:60997",
+   "esc50:80482"
+  ],
+  "v30": [
+   "dac:03abcb8f-400a-47d8-ad82-7e4586cc06be",
+   "dac:2602b7c2-e96d-42f6-9767-f1ae74925ef8",
+   "dac:3bf71daf-2a9e-4355-89d3-41ac37e94083",
+   "dac:8f5c01dc-6826-4076-a831-027ad61afdaf",
+   "dac:a56e2494-d2b2-480e-af0b-de9ea8f33572",
+   "dac:bb2bdafb-0477-4be4-8c41-1a6192e8c6d4",
+   "dac:cde108d0-62c3-47f8-82c4-233c9fba5cdd",
+   "dac:d833237f-1f7c-4338-bede-84c0cf5f4145",
+   "dac:dba77edc-d457-4b3a-83b8-b7afbf272d4e",
+   "dac:dcb33551-f9ba-4b4a-8da1-a3107e1ad859"
+  ],
+  "t36": [
+   "dac:20e2b5a0-40a4-4fd8-8935-afd1db833510",
+   "dac:5728ddd6-149b-412f-a14b-c29b9b5e415f",
+   "dac:c42e76b9-a4c1-48f6-a91d-27ab83015874",
+   "dac:d4665929-8695-4655-927f-63f09b2d4cb8",
+   "dac:f24de44b-762c-4149-ac92-96a5e57ed118",
+   "esc50:151080",
+   "esc50:50666",
+   "esc50:66637"
+  ],
+  "v36": [
+   "dac:0776b33b-c41a-4a2e-8b9c-f1c184be00c8",
+   "dac:101c6709-39fb-44dc-b905-7cbeed5714a2",
+   "dac:24f2a4e1-7161-42a3-a2a2-a29a2422c0b8",
+   "dac:2f1c0515-ec8e-44c1-abea-e04eb475543a",
+   "dac:3df341fa-e90b-4335-a51a-a9b0769150ce",
+   "dac:80f5ab0a-16c1-4738-9209-fbdae52ff769",
+   "dac:89964233-cbdb-4f34-a819-5f4b5ce3f5f5",
+   "dac:9090c7a3-bebc-4485-aafc-64e4298da3ac",
+   "dac:b5044f9a-6f2e-44fc-8e04-9076a988acf2",
+   "dac:e37c323c-0edb-4942-be47-3cc0b2de00a1"
+  ]
+ }
+}

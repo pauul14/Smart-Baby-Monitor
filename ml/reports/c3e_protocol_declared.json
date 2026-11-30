@@ -1,0 +1,40 @@
+{
+ "declared_utc": "2026-11-20T13:33:10+00:00",
+ "section_sha256": "7f4a9be506bb4c363b8b9f40127311c4d9cbc9aa47bb9660c3988c13b5b94a75",
+ "c3e_outputs_exist": false,
+ "ambient_package_sha256": {
+  "train": {
+   "file": "C:\\Users\\John Paul\\Documents\\ChatGPT\\JP\\output\\hw08_ambient_reuse\\train.npz",
+   "sha256": "81d489b3b1cd734f6ae96b231f87f9e0c47725d8d6e406ee843ba315e13cead1",
+   "windows": 3511,
+   "nominal_window_minutes": 59.92,
+   "host_interval_utc": [
+    "2026-11-20T08:00:00+00:00",
+    "2026-11-20T09:00:00+00:00"
+   ]
+  },
+  "development_validation": {
+   "file": "C:\\Users\\John Paul\\Documents\\ChatGPT\\JP\\output\\hw08_ambient_reuse\\development_validation.npz",
+   "sha256": "b1c3c11739a5c77e1e3165e1259de325daebba351793901c3700f1bd94bd47bf",
+   "windows": 1461,
+   "nominal_window_minutes": 24.93,
+   "host_interval_utc": [
+    "2026-11-20T09:10:00+00:00",
+    "2026-11-20T09:35:00+00:00"
+   ]
+  },
+  "reserved_ambient_holdout": {
+   "file": "C:\\Users\\John Paul\\Documents\\ChatGPT\\JP\\output\\hw08_ambient_reuse\\reserved_ambient_holdout.npz",
+   "sha256": "47387c1f3d7e3eeebae94b75d632e8a324977528f03615682b0369fe7d8eaa8a",
+   "windows": 1139,
+   "nominal_window_minutes": 19.44,
+   "host_interval_utc": [
+    "2026-11-20T09:45:00+00:00",
+    "2026-11-20T10:04:30+00:00"
+   ]
+  }
+ },
+ "selection_frozen_utc": "2026-11-20T13:53:21+00:00",
+ "selection_sha256": "1acb47034a256b3b67a241f59fb30900075516c426b1b139f856de8b38762214",
+ "devval_existed_before": false
+}

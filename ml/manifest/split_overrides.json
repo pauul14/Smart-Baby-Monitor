@@ -1,0 +1,8 @@
+{
+  "reason": "2026-11-18: all 7 librosa music groups hashed into train, leaving no unseen music for the independent test (E1). Overrides fixed BEFORE any model used these recordings; never changed after a model sees test results.",
+  "groups": {
+    "librosa:karissa_hobbs": "test",
+    "librosa:brahms_us_army_strings": "test",
+    "librosa:setuniman": "val"
+  }
+}

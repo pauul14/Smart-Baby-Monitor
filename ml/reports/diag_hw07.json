@@ -1,0 +1,5051 @@
+{
+ "note": "DIAGNOSIS on a USED evaluation; no fitting",
+ "summary": {
+  "cry": {
+   "n": 24,
+   "digital_rule_positive": 24,
+   "device_positive": 6,
+   "both": 6,
+   "digital_only": 18,
+   "device_only": 0
+  },
+  "noncry": {
+   "n": 32,
+   "digital_rule_positive": 0,
+   "device_positive": 0,
+   "both": 0,
+   "digital_only": 0,
+   "device_only": 0
+  },
+  "levels": {
+   "device_cry_window_level_median": -12.54,
+   "device_cry_window_level_p90": -10.936,
+   "digital_cry_window_level_median": -7.9384999999999994,
+   "digital_cry_window_level_p90": -4.816899999999999,
+   "device_quiet_in_ac_median": 86.26
+  }
+ },
+ "trials": [
+  {
+   "trial": 1,
+   "clip_id": "dac:21c07aff-0a8d-4e74-ad5e-e3c7f7bcb11b-1430105653796-1.7-m-04-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.112,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 79.77
+    },
+    {
+     "prob": 0.039,
+     "level": -13.01,
+     "valid": true,
+     "in_ac": 81.25
+    },
+    {
+     "prob": 0.055,
+     "level": -12.77,
+     "valid": true,
+     "in_ac": 91.46
+    },
+    {
+     "prob": 0.095,
+     "level": -11.9,
+     "valid": true,
+     "in_ac": 286.27
+    },
+    {
+     "prob": 0.04,
+     "level": -11.39,
+     "valid": true,
+     "in_ac": 562.31
+    },
+    {
+     "prob": 0.008,
+     "level": -11.33,
+     "valid": true,
+     "in_ac": 529.12
+    },
+    {
+     "prob": 0.038,
+     "level": -12.04,
+     "valid": true,
+     "in_ac": 227.94
+    },
+    {
+     "prob": 0.19,
+     "level": -11.56,
+     "valid": true,
+     "in_ac": 498.58
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.9991,
+     1.0,
+     0.9999,
+     0.9894,
+     0.9999,
+     1.0
+    ],
+    "level": [
+     -9.385,
+     -6.627,
+     -7.425,
+     -6.414,
+     -8.407,
+     -7.734
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -15.4
+   }
+  },
+  {
+   "trial": 2,
+   "clip_id": "dac:8c66887c-8251-49fa-903b-c02d56405f58-1436856137837-1.7-m-26-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": true,
+   "device": [
+    {
+     "prob": 1.0,
+     "level": -12.23,
+     "valid": true,
+     "in_ac": 134.47
+    },
+    {
+     "prob": 0.455,
+     "level": -12.41,
+     "valid": true,
+     "in_ac": 141.39
+    },
+    {
+     "prob": 0.949,
+     "level": -11.91,
+     "valid": true,
+     "in_ac": 158.32
+    },
+    {
+     "prob": 0.987,
+     "level": -12.36,
+     "valid": true,
+     "in_ac": 120.62
+    },
+    {
+     "prob": 0.606,
+     "level": -12.58,
+     "valid": true,
+     "in_ac": 103.36
+    },
+    {
+     "prob": 0.898,
+     "level": -12.49,
+     "valid": true,
+     "in_ac": 108.27
+    },
+    {
+     "prob": 0.949,
+     "level": -12.3,
+     "valid": true,
+     "in_ac": 120.54
+    },
+    {
+     "prob": 0.683,
+     "level": -12.81,
+     "valid": true,
+     "in_ac": 91.64
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     1.0,
+     0.9996,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level": [
+     -7.656,
+     -10.47,
+     -13.02,
+     -8.586,
+     -11.699,
+     -9.627
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -24.0
+   }
+  },
+  {
+   "trial": 3,
+   "clip_id": "dac:2a0e6a88-b049-4f46-a3d6-d73ffae470d5-1430770161530-1.7-m-04-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.058,
+     "level": -12.93,
+     "valid": true,
+     "in_ac": 83.9
+    },
+    {
+     "prob": 0.875,
+     "level": -11.66,
+     "valid": true,
+     "in_ac": 205.56
+    },
+    {
+     "prob": 0.969,
+     "level": -11.83,
+     "valid": true,
+     "in_ac": 190.96
+    },
+    {
+     "prob": 0.182,
+     "level": -11.65,
+     "valid": true,
+     "in_ac": 176.25
+    },
+    {
+     "prob": 0.935,
+     "level": -12.02,
+     "valid": true,
+     "in_ac": 168.44
+    },
+    {
+     "prob": 0.804,
+     "level": -12.54,
+     "valid": true,
+     "in_ac": 134.79
+    },
+    {
+     "prob": 0.969,
+     "level": -11.02,
+     "valid": true,
+     "in_ac": 313.8
+    },
+    {
+     "prob": 0.054,
+     "level": -12.92,
+     "valid": true,
+     "in_ac": 85.0
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.9766,
+     1.0,
+     1.0,
+     1.0,
+     0.9994,
+     1.0
+    ],
+    "level": [
+     -12.037,
+     -6.291,
+     -6.132,
+     -6.563,
+     -11.491,
+     -4.861
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -18.2
+   }
+  },
+  {
+   "trial": 4,
+   "clip_id": "dac:50DC5FBC-AC95-44F2-B55F-E4E5FB03AC96-1430007656-1.0-m-26-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.882,
+     "level": -12.65,
+     "valid": true,
+     "in_ac": 100.18
+    },
+    {
+     "prob": 0.832,
+     "level": -12.3,
+     "valid": true,
+     "in_ac": 130.27
+    },
+    {
+     "prob": 0.853,
+     "level": -12.65,
+     "valid": true,
+     "in_ac": 99.61
+    },
+    {
+     "prob": 0.078,
+     "level": -12.87,
+     "valid": true,
+     "in_ac": 86.64
+    },
+    {
+     "prob": 0.634,
+     "level": -12.36,
+     "valid": true,
+     "in_ac": 120.64
+    },
+    {
+     "prob": 0.929,
+     "level": -11.95,
+     "valid": true,
+     "in_ac": 167.75
+    },
+    {
+     "prob": 0.745,
+     "level": -12.61,
+     "valid": true,
+     "in_ac": 102.57
+    },
+    {
+     "prob": 0.069,
+     "level": -12.95,
+     "valid": true,
+     "in_ac": 83.59
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.9998,
+     0.9998
+    ],
+    "level": [
+     -9.13,
+     -9.086,
+     -8.082,
+     -9.105,
+     -6.816,
+     -6.874
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -25.9
+   }
+  },
+  {
+   "trial": 5,
+   "clip_id": "dac:5f651112-d2a3-4911-b3a5-f37bfc092494-1430734658837-1.7-m-72-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.04,
+     "level": -12.97,
+     "valid": true,
+     "in_ac": 82.48
+    },
+    {
+     "prob": 0.123,
+     "level": -11.56,
+     "valid": true,
+     "in_ac": 246.2
+    },
+    {
+     "prob": 0.331,
+     "level": -10.85,
+     "valid": true,
+     "in_ac": 269.52
+    },
+    {
+     "prob": 0.349,
+     "level": -11.82,
+     "valid": true,
+     "in_ac": 203.6
+    },
+    {
+     "prob": 0.032,
+     "level": -11.63,
+     "valid": true,
+     "in_ac": 296.26
+    },
+    {
+     "prob": 0.936,
+     "level": -12.14,
+     "valid": true,
+     "in_ac": 136.2
+    },
+    {
+     "prob": 0.046,
+     "level": -11.43,
+     "valid": true,
+     "in_ac": 263.67
+    },
+    {
+     "prob": 0.002,
+     "level": -12.35,
+     "valid": true,
+     "in_ac": 269.13
+    },
+    {
+     "prob": 0.079,
+     "level": -12.94,
+     "valid": true,
+     "in_ac": 83.83
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.835,
+     1.0,
+     1.0,
+     0.9999,
+     1.0,
+     0.9999
+    ],
+    "level": [
+     -12.943,
+     -4.798,
+     -5.69,
+     -5.196,
+     -5.76,
+     -5.535
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -14.6
+   }
+  },
+  {
+   "trial": 6,
+   "clip_id": "dac:323cab80-2551-4a46-8c3d-62c7a5264afa-1430382588301-1.7-m-22-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": true,
+   "device": [
+    {
+     "prob": 0.394,
+     "level": -12.95,
+     "valid": true,
+     "in_ac": 83.88
+    },
+    {
+     "prob": 0.1,
+     "level": -10.29,
+     "valid": true,
+     "in_ac": 347.67
+    },
+    {
+     "prob": 0.882,
+     "level": -10.04,
+     "valid": true,
+     "in_ac": 373.69
+    },
+    {
+     "prob": 0.866,
+     "level": -11.99,
+     "valid": true,
+     "in_ac": 158.79
+    },
+    {
+     "prob": 0.991,
+     "level": -11.64,
+     "valid": true,
+     "in_ac": 198.41
+    },
+    {
+     "prob": 0.998,
+     "level": -10.26,
+     "valid": true,
+     "in_ac": 338.3
+    },
+    {
+     "prob": 0.517,
+     "level": -11.71,
+     "valid": true,
+     "in_ac": 185.96
+    },
+    {
+     "prob": 0.446,
+     "level": -12.41,
+     "valid": true,
+     "in_ac": 123.95
+    },
+    {
+     "prob": 0.092,
+     "level": -12.91,
+     "valid": true,
+     "in_ac": 85.3
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     0.9994,
+     1.0,
+     1.0,
+     0.9999,
+     1.0
+    ],
+    "level": [
+     -5.489,
+     -3.845,
+     -6.574,
+     -6.56,
+     -4.406,
+     -5.709
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -15.4
+   }
+  },
+  {
+   "trial": 7,
+   "clip_id": "dac:459c3f85-5710-4efa-bcc9-8012aa1af55e-1430034895673-1.7-f-48-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": true,
+   "device": [
+    {
+     "prob": 0.081,
+     "level": -12.74,
+     "valid": true,
+     "in_ac": 92.71
+    },
+    {
+     "prob": 0.998,
+     "level": -12.02,
+     "valid": true,
+     "in_ac": 158.12
+    },
+    {
+     "prob": 0.944,
+     "level": -11.97,
+     "valid": true,
+     "in_ac": 162.74
+    },
+    {
+     "prob": 0.986,
+     "level": -12.21,
+     "valid": true,
+     "in_ac": 131.32
+    },
+    {
+     "prob": 0.022,
+     "level": -12.51,
+     "valid": true,
+     "in_ac": 106.89
+    },
+    {
+     "prob": 0.972,
+     "level": -12.35,
+     "valid": true,
+     "in_ac": 117.52
+    },
+    {
+     "prob": 0.99,
+     "level": -12.32,
+     "valid": true,
+     "in_ac": 121.38
+    },
+    {
+     "prob": 0.99,
+     "level": -12.57,
+     "valid": true,
+     "in_ac": 107.62
+    },
+    {
+     "prob": 0.039,
+     "level": -12.92,
+     "valid": true,
+     "in_ac": 84.79
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level": [
+     -7.786,
+     -6.136,
+     -8.4,
+     -8.814,
+     -8.095,
+     -7.214
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -22.9
+   }
+  },
+  {
+   "trial": 8,
+   "clip_id": "dac:10A40438-09AA-4A21-83B4-8119F03F7A11-1430925142-1.0-f-26-dc",
+   "label": "cry",
+   "family": "cry",
+   "device_event": true,
+   "device": [
+    {
+     "prob": 0.048,
+     "level": -12.62,
+     "valid": true,
+     "in_ac": 112.36
+    },
+    {
+     "prob": 0.1,
+     "level": -11.98,
+     "valid": true,
+     "in_ac": 173.85
+    },
+    {
+     "prob": 0.067,
+     "level": -11.79,
+     "valid": true,
+     "in_ac": 207.05
+    },
+    {
+     "prob": 0.948,
+     "level": -11.12,
+     "valid": true,
+     "in_ac": 350.9
+    },
+    {
+     "prob": 0.022,
+     "level": -10.96,
+     "valid": true,
+     "in_ac": 432.69
+    },
+    {
+     "prob": 0.96,
+     "level": -10.13,
+     "valid": true,
+     "in_ac": 405.75
+    },
+    {
+     "prob": 0.881,
+     "level": -11.31,
+     "valid": true,
+     "in_ac": 297.16
+    },
+    {
+     "prob": 0.967,
+     "level": -11.87,
+     "valid": true,
+     "in_ac": 254.12
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level": [
+     -9.536,
+     -7.293,
+     -6.014,
+     -6.725,
+     -5.871,
+     -6.181
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -14.2
+   }
+  },
+  {
+   "trial": 9,
+   "clip_id": "dac:92d08bbe-553f-4844-85b1-15d572f06ea2-1436873183951-1.7-m-04-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.046,
+     "level": -12.87,
+     "valid": true,
+     "in_ac": 86.91
+    },
+    {
+     "prob": 0.948,
+     "level": -11.07,
+     "valid": true,
+     "in_ac": 327.69
+    },
+    {
+     "prob": 0.231,
+     "level": -10.93,
+     "valid": true,
+     "in_ac": 397.85
+    },
+    {
+     "prob": 0.0,
+     "level": -11.25,
+     "valid": true,
+     "in_ac": 391.55
+    },
+    {
+     "prob": 0.0,
+     "level": -10.74,
+     "valid": true,
+     "in_ac": 484.03
+    },
+    {
+     "prob": 0.694,
+     "level": -10.51,
+     "valid": true,
+     "in_ac": 357.87
+    },
+    {
+     "prob": 0.087,
+     "level": -12.85,
+     "valid": true,
+     "in_ac": 87.84
+    },
+    {
+     "prob": 0.072,
+     "level": -12.86,
+     "valid": true,
+     "in_ac": 86.82
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level": [
+     -7.949,
+     -5.651,
+     -7.028,
+     -5.176,
+     -4.582,
+     -9.953
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -14.3
+   }
+  },
+  {
+   "trial": 10,
+   "clip_id": "dac:CC8771B1-C84E-4223-A010-029A7629A975-1434107299-1.1-f-04-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.24,
+     "level": -12.55,
+     "valid": true,
+     "in_ac": 103.09
+    },
+    {
+     "prob": 0.077,
+     "level": -12.66,
+     "valid": true,
+     "in_ac": 96.4
+    },
+    {
+     "prob": 0.89,
+     "level": -12.66,
+     "valid": true,
+     "in_ac": 96.57
+    },
+    {
+     "prob": 0.389,
+     "level": -12.85,
+     "valid": true,
+     "in_ac": 87.99
+    },
+    {
+     "prob": 0.156,
+     "level": -12.9,
+     "valid": true,
+     "in_ac": 84.87
+    },
+    {
+     "prob": 0.055,
+     "level": -12.86,
+     "valid": true,
+     "in_ac": 86.96
+    },
+    {
+     "prob": 0.355,
+     "level": -12.82,
+     "valid": true,
+     "in_ac": 89.09
+    },
+    {
+     "prob": 0.041,
+     "level": -12.9,
+     "valid": true,
+     "in_ac": 84.98
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.9999,
+     1.0
+    ],
+    "level": [
+     -8.238,
+     -8.725,
+     -8.681,
+     -12.476,
+     -12.415,
+     -14.365
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -32.6
+   }
+  },
+  {
+   "trial": 11,
+   "clip_id": "dac:a40b9b8d-e4bc-457a-badf-f38bdbc0c358-1430016981469-1.7-m-26-dc",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.049,
+     "level": -12.69,
+     "valid": true,
+     "in_ac": 108.23
+    },
+    {
+     "prob": 0.116,
+     "level": -9.98,
+     "valid": true,
+     "in_ac": 434.24
+    },
+    {
+     "prob": 0.881,
+     "level": -10.64,
+     "valid": true,
+     "in_ac": 380.77
+    },
+    {
+     "prob": 0.776,
+     "level": -10.55,
+     "valid": true,
+     "in_ac": 415.19
+    },
+    {
+     "prob": 0.924,
+     "level": -10.07,
+     "valid": true,
+     "in_ac": 376.48
+    },
+    {
+     "prob": 0.237,
+     "level": -10.55,
+     "valid": true,
+     "in_ac": 395.4
+    },
+    {
+     "prob": 0.122,
+     "level": -8.95,
+     "valid": true,
+     "in_ac": 646.58
+    },
+    {
+     "prob": 0.96,
+     "level": -12.19,
+     "valid": true,
+     "in_ac": 193.8
+    },
+    {
+     "prob": 0.066,
+     "level": -12.92,
+     "valid": true,
+     "in_ac": 84.36
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.9998,
+     0.9999
+    ],
+    "level": [
+     -6.985,
+     -4.59,
+     -2.597,
+     -5.196,
+     -3.146,
+     -3.765
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -9.9
+   }
+  },
+  {
+   "trial": 12,
+   "clip_id": "dac:d6cda191-4962-4308-9a36-46d5648a95ed-1431616581736-1.7-m-04-ti",
+   "label": "cry",
+   "family": "cry",
+   "device_event": true,
+   "device": [
+    {
+     "prob": 0.109,
+     "level": -12.85,
+     "valid": true,
+     "in_ac": 87.38
+    },
+    {
+     "prob": 0.998,
+     "level": -11.85,
+     "valid": true,
+     "in_ac": 150.81
+    },
+    {
+     "prob": 1.0,
+     "level": -11.74,
+     "valid": true,
+     "in_ac": 155.82
+    },
+    {
+     "prob": 0.949,
+     "level": -12.81,
+     "valid": true,
+     "in_ac": 89.46
+    },
+    {
+     "prob": 0.943,
+     "level": -12.65,
+     "valid": true,
+     "in_ac": 101.27
+    },
+    {
+     "prob": 1.0,
+     "level": -11.57,
+     "valid": true,
+     "in_ac": 171.79
+    },
+    {
+     "prob": 0.999,
+     "level": -12.57,
+     "valid": true,
+     "in_ac": 103.71
+    },
+    {
+     "prob": 0.996,
+     "level": -12.54,
+     "valid": true,
+     "in_ac": 112.41
+    },
+    {
+     "prob": 0.064,
+     "level": -12.88,
+     "valid": true,
+     "in_ac": 85.99
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.9999
+    ],
+    "level": [
+     -7.667,
+     -5.544,
+     -10.172,
+     -11.782,
+     -5.692,
+     -8.305
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -22.4
+   }
+  },
+  {
+   "trial": 13,
+   "clip_id": "dac:79FF400A-97E2-4701-987D-C7C850D5523C-1430089487-1.0-f-48-ti",
+   "label": "cry",
+   "family": "cry",
+   "device_event": true,
+   "device": [
+    {
+     "prob": 0.03,
+     "level": -12.85,
+     "valid": true,
+     "in_ac": 87.74
+    },
+    {
+     "prob": 0.255,
+     "level": -12.72,
+     "valid": true,
+     "in_ac": 94.61
+    },
+    {
+     "prob": 0.096,
+     "level": -12.61,
+     "valid": true,
+     "in_ac": 102.4
+    },
+    {
+     "prob": 0.988,
+     "level": -12.51,
+     "valid": true,
+     "in_ac": 122.37
+    },
+    {
+     "prob": 0.979,
+     "level": -12.06,
+     "valid": true,
+     "in_ac": 167.48
+    },
+    {
+     "prob": 1.0,
+     "level": -11.66,
+     "valid": true,
+     "in_ac": 208.9
+    },
+    {
+     "prob": 0.824,
+     "level": -12.64,
+     "valid": true,
+     "in_ac": 98.24
+    },
+    {
+     "prob": 1.0,
+     "level": -11.83,
+     "valid": true,
+     "in_ac": 164.94
+    },
+    {
+     "prob": 0.074,
+     "level": -12.74,
+     "valid": true,
+     "in_ac": 92.99
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     1.0,
+     0.9999,
+     0.9706,
+     1.0,
+     0.9596
+    ],
+    "level": [
+     -12.584,
+     -10.826,
+     -10.333,
+     -11.162,
+     -6.502,
+     -12.169
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -21.8
+   }
+  },
+  {
+   "trial": 14,
+   "clip_id": "dac:04c3386b-e6bc-4bd0-8456-d46ae21a73fc-1435305829013-1.7-f-26-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.194,
+     "level": -12.73,
+     "valid": true,
+     "in_ac": 92.66
+    },
+    {
+     "prob": 0.108,
+     "level": -12.69,
+     "valid": true,
+     "in_ac": 94.85
+    },
+    {
+     "prob": 0.545,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 92.33
+    },
+    {
+     "prob": 0.149,
+     "level": -12.76,
+     "valid": true,
+     "in_ac": 91.46
+    },
+    {
+     "prob": 0.044,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 91.67
+    },
+    {
+     "prob": 0.046,
+     "level": -12.71,
+     "valid": true,
+     "in_ac": 94.1
+    },
+    {
+     "prob": 0.047,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 92.25
+    },
+    {
+     "prob": 0.054,
+     "level": -12.67,
+     "valid": true,
+     "in_ac": 95.69
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.9994,
+     1.0,
+     1.0,
+     0.9999,
+     0.9998,
+     0.9998
+    ],
+    "level": [
+     -9.598,
+     -12.553,
+     -13.453,
+     -17.027,
+     -17.454,
+     -17.336
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -42.4
+   }
+  },
+  {
+   "trial": 15,
+   "clip_id": "dac:69374818-7b73-48ac-8200-e6a225e293fb-1430746091424-1.7-m-04-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.021,
+     "level": -12.68,
+     "valid": true,
+     "in_ac": 95.47
+    },
+    {
+     "prob": 0.148,
+     "level": -12.42,
+     "valid": true,
+     "in_ac": 146.39
+    },
+    {
+     "prob": 0.996,
+     "level": -10.25,
+     "valid": true,
+     "in_ac": 453.02
+    },
+    {
+     "prob": 0.703,
+     "level": -11.37,
+     "valid": true,
+     "in_ac": 278.62
+    },
+    {
+     "prob": 0.018,
+     "level": -12.67,
+     "valid": true,
+     "in_ac": 96.73
+    },
+    {
+     "prob": 0.001,
+     "level": -12.6,
+     "valid": true,
+     "in_ac": 99.18
+    },
+    {
+     "prob": 0.003,
+     "level": -12.68,
+     "valid": true,
+     "in_ac": 95.38
+    },
+    {
+     "prob": 0.094,
+     "level": -12.72,
+     "valid": true,
+     "in_ac": 93.68
+    },
+    {
+     "prob": 0.022,
+     "level": -12.72,
+     "valid": true,
+     "in_ac": 93.54
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.9581,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level": [
+     -14.351,
+     -4.411,
+     -5.095,
+     -9.447,
+     -9.919,
+     -9.864
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -17.4
+   }
+  },
+  {
+   "trial": 16,
+   "clip_id": "dac:6bd76f21-f279-4c46-9453-58c95e7b2475-1430767927715-1.7-m-72-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.052,
+     "level": -12.71,
+     "valid": true,
+     "in_ac": 93.7
+    },
+    {
+     "prob": 0.166,
+     "level": -12.71,
+     "valid": true,
+     "in_ac": 94.17
+    },
+    {
+     "prob": 0.071,
+     "level": -12.69,
+     "valid": true,
+     "in_ac": 95.05
+    },
+    {
+     "prob": 0.685,
+     "level": -12.29,
+     "valid": true,
+     "in_ac": 120.4
+    },
+    {
+     "prob": 0.886,
+     "level": -12.16,
+     "valid": true,
+     "in_ac": 135.53
+    },
+    {
+     "prob": 0.209,
+     "level": -12.54,
+     "valid": true,
+     "in_ac": 102.66
+    },
+    {
+     "prob": 0.064,
+     "level": -12.57,
+     "valid": true,
+     "in_ac": 100.81
+    },
+    {
+     "prob": 0.719,
+     "level": -12.62,
+     "valid": true,
+     "in_ac": 98.3
+    },
+    {
+     "prob": 0.092,
+     "level": -12.7,
+     "valid": true,
+     "in_ac": 94.39
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.017,
+     0.9998,
+     1.0,
+     1.0,
+     1.0,
+     0.993
+    ],
+    "level": [
+     -18.618,
+     -15.029,
+     -6.822,
+     -6.737,
+     -7.994,
+     -7.268
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -26.4
+   }
+  },
+  {
+   "trial": 17,
+   "clip_id": "dac:FF482278-24C9-4FB0-A7BE-FD92D1FE17B4-1430028319-1.0-m-26-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.986,
+     "level": -11.82,
+     "valid": true,
+     "in_ac": 173.17
+    },
+    {
+     "prob": 0.881,
+     "level": -12.12,
+     "valid": true,
+     "in_ac": 139.84
+    },
+    {
+     "prob": 0.638,
+     "level": -11.5,
+     "valid": true,
+     "in_ac": 244.19
+    },
+    {
+     "prob": 0.014,
+     "level": -12.74,
+     "valid": true,
+     "in_ac": 92.72
+    },
+    {
+     "prob": 0.162,
+     "level": -12.45,
+     "valid": true,
+     "in_ac": 137.95
+    },
+    {
+     "prob": 0.072,
+     "level": -10.32,
+     "valid": true,
+     "in_ac": 532.04
+    },
+    {
+     "prob": 0.004,
+     "level": -11.41,
+     "valid": true,
+     "in_ac": 359.24
+    },
+    {
+     "prob": 0.039,
+     "level": -12.8,
+     "valid": true,
+     "in_ac": 89.55
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level": [
+     -9.06,
+     -7.846,
+     -6.916,
+     -10.459,
+     -9.686,
+     -6.24
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -17.4
+   }
+  },
+  {
+   "trial": 18,
+   "clip_id": "dac:7b0e160e-0505-459e-8ecb-304d7afae9d2-1437486941311-1.7-m-04-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.62,
+     "level": -12.77,
+     "valid": true,
+     "in_ac": 91.73
+    },
+    {
+     "prob": 0.143,
+     "level": -12.69,
+     "valid": true,
+     "in_ac": 95.47
+    },
+    {
+     "prob": 0.083,
+     "level": -12.6,
+     "valid": true,
+     "in_ac": 99.34
+    },
+    {
+     "prob": 0.024,
+     "level": -12.59,
+     "valid": true,
+     "in_ac": 105.38
+    },
+    {
+     "prob": 0.01,
+     "level": -12.33,
+     "valid": true,
+     "in_ac": 115.21
+    },
+    {
+     "prob": 0.413,
+     "level": -11.82,
+     "valid": true,
+     "in_ac": 200.32
+    },
+    {
+     "prob": 0.033,
+     "level": -12.22,
+     "valid": true,
+     "in_ac": 168.67
+    },
+    {
+     "prob": 0.045,
+     "level": -12.81,
+     "valid": true,
+     "in_ac": 89.55
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.9714,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level": [
+     -13.632,
+     -7.321,
+     -7.82,
+     -7.28,
+     -6.633,
+     -5.42
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -23.0
+   }
+  },
+  {
+   "trial": 19,
+   "clip_id": "dac:999bf14b-e417-4b44-b746-9253f81efe38-1430844979531-1.7-m-04-ch",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.074,
+     "level": -12.8,
+     "valid": true,
+     "in_ac": 90.05
+    },
+    {
+     "prob": 0.051,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 93.04
+    },
+    {
+     "prob": 0.001,
+     "level": -12.71,
+     "valid": true,
+     "in_ac": 94.16
+    },
+    {
+     "prob": 0.044,
+     "level": -12.35,
+     "valid": true,
+     "in_ac": 135.2
+    },
+    {
+     "prob": 0.048,
+     "level": -12.8,
+     "valid": true,
+     "in_ac": 90.48
+    },
+    {
+     "prob": 0.024,
+     "level": -12.81,
+     "valid": true,
+     "in_ac": 89.61
+    },
+    {
+     "prob": 0.064,
+     "level": -12.76,
+     "valid": true,
+     "in_ac": 91.27
+    },
+    {
+     "prob": 0.006,
+     "level": -12.42,
+     "valid": true,
+     "in_ac": 112.54
+    },
+    {
+     "prob": 0.226,
+     "level": -12.58,
+     "valid": true,
+     "in_ac": 100.56
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.6627,
+     0.9992,
+     1.0,
+     0.984,
+     0.9802,
+     0.9992
+    ],
+    "level": [
+     -15.703,
+     -9.275,
+     -8.16,
+     -12.757,
+     -16.078,
+     -11.715
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -31.2
+   }
+  },
+  {
+   "trial": 20,
+   "clip_id": "dac:63CA92F7-973A-4DCA-A410-7B19811A2478-1430041902-1.0-f-26-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.327,
+     "level": -12.76,
+     "valid": true,
+     "in_ac": 91.69
+    },
+    {
+     "prob": 0.054,
+     "level": -12.84,
+     "valid": true,
+     "in_ac": 88.01
+    },
+    {
+     "prob": 0.394,
+     "level": -12.77,
+     "valid": true,
+     "in_ac": 91.12
+    },
+    {
+     "prob": 0.04,
+     "level": -12.82,
+     "valid": true,
+     "in_ac": 88.87
+    },
+    {
+     "prob": 0.271,
+     "level": -12.74,
+     "valid": true,
+     "in_ac": 92.6
+    },
+    {
+     "prob": 0.079,
+     "level": -12.69,
+     "valid": true,
+     "in_ac": 95.24
+    },
+    {
+     "prob": 0.174,
+     "level": -12.63,
+     "valid": true,
+     "in_ac": 97.97
+    },
+    {
+     "prob": 0.933,
+     "level": -12.54,
+     "valid": true,
+     "in_ac": 106.7
+    },
+    {
+     "prob": 0.083,
+     "level": -12.84,
+     "valid": true,
+     "in_ac": 87.75
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.9997,
+     1.0,
+     0.9999,
+     1.0,
+     1.0,
+     0.9945
+    ],
+    "level": [
+     -14.644,
+     -13.411,
+     -15.929,
+     -13.857,
+     -15.234,
+     -15.35
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -35.0
+   }
+  },
+  {
+   "trial": 21,
+   "clip_id": "dac:a7b13b65-da2c-48ec-8aed-46adcaba705f-1430823489236-1.7-f-26-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.551,
+     "level": -12.37,
+     "valid": true,
+     "in_ac": 132.45
+    },
+    {
+     "prob": 0.858,
+     "level": -11.73,
+     "valid": true,
+     "in_ac": 185.81
+    },
+    {
+     "prob": 0.418,
+     "level": -11.33,
+     "valid": true,
+     "in_ac": 213.28
+    },
+    {
+     "prob": 0.521,
+     "level": -10.83,
+     "valid": true,
+     "in_ac": 317.87
+    },
+    {
+     "prob": 0.998,
+     "level": -9.87,
+     "valid": true,
+     "in_ac": 445.67
+    },
+    {
+     "prob": 0.721,
+     "level": -10.34,
+     "valid": true,
+     "in_ac": 429.74
+    },
+    {
+     "prob": 0.384,
+     "level": -11.08,
+     "valid": true,
+     "in_ac": 459.31
+    },
+    {
+     "prob": 0.445,
+     "level": -12.79,
+     "valid": true,
+     "in_ac": 89.04
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0004,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level": [
+     -13.573,
+     -5.923,
+     -4.53,
+     -4.062,
+     -4.551,
+     -3.921
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -13.3
+   }
+  },
+  {
+   "trial": 22,
+   "clip_id": "dac:602b06a7-31f0-4370-b35a-9cc81d205958-1430739585531-1.7-m-04-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.14,
+     "level": -12.77,
+     "valid": true,
+     "in_ac": 93.58
+    },
+    {
+     "prob": 0.002,
+     "level": -12.28,
+     "valid": true,
+     "in_ac": 124.96
+    },
+    {
+     "prob": 0.0,
+     "level": -11.02,
+     "valid": true,
+     "in_ac": 266.51
+    },
+    {
+     "prob": 0.263,
+     "level": -10.19,
+     "valid": true,
+     "in_ac": 532.49
+    },
+    {
+     "prob": 0.093,
+     "level": -10.55,
+     "valid": true,
+     "in_ac": 506.86
+    },
+    {
+     "prob": 0.013,
+     "level": -12.34,
+     "valid": true,
+     "in_ac": 172.28
+    },
+    {
+     "prob": 0.062,
+     "level": -12.77,
+     "valid": true,
+     "in_ac": 91.12
+    },
+    {
+     "prob": 0.143,
+     "level": -12.82,
+     "valid": true,
+     "in_ac": 88.6
+    },
+    {
+     "prob": 0.031,
+     "level": -12.84,
+     "valid": true,
+     "in_ac": 87.81
+    }
+   ],
+   "digital": {
+    "prob": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level": [
+     -11.179,
+     -6.412,
+     -4.776,
+     -4.158,
+     -7.257,
+     -8.763
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -14.9
+   }
+  },
+  {
+   "trial": 23,
+   "clip_id": "dac:3c0b4e07-33ec-4d68-a6b2-5f5dcb8cff8e-1430070829977-1.7-m-26-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.159,
+     "level": -12.54,
+     "valid": true,
+     "in_ac": 110.41
+    },
+    {
+     "prob": 0.996,
+     "level": -11.0,
+     "valid": true,
+     "in_ac": 237.15
+    },
+    {
+     "prob": 0.168,
+     "level": -12.4,
+     "valid": true,
+     "in_ac": 124.25
+    },
+    {
+     "prob": 0.9,
+     "level": -12.31,
+     "valid": true,
+     "in_ac": 129.42
+    },
+    {
+     "prob": 0.804,
+     "level": -11.5,
+     "valid": true,
+     "in_ac": 196.81
+    },
+    {
+     "prob": 0.0,
+     "level": -12.12,
+     "valid": true,
+     "in_ac": 132.97
+    },
+    {
+     "prob": 0.024,
+     "level": -12.65,
+     "valid": true,
+     "in_ac": 101.23
+    },
+    {
+     "prob": 0.104,
+     "level": -12.82,
+     "valid": true,
+     "in_ac": 88.98
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0232,
+     1.0,
+     0.9999,
+     1.0,
+     1.0,
+     0.9999
+    ],
+    "level": [
+     -13.137,
+     -5.027,
+     -7.799,
+     -7.813,
+     -5.888,
+     -6.927
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -20.6
+   }
+  },
+  {
+   "trial": 24,
+   "clip_id": "dac:3030d0e9-0c9b-4616-9b83-f10dc2dedbfd-1430053464739-1.7-m-26-hu",
+   "label": "cry",
+   "family": "cry",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.045,
+     "level": -12.41,
+     "valid": true,
+     "in_ac": 109.9
+    },
+    {
+     "prob": 0.123,
+     "level": -12.68,
+     "valid": true,
+     "in_ac": 94.88
+    },
+    {
+     "prob": 0.08,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 92.09
+    },
+    {
+     "prob": 0.088,
+     "level": -12.79,
+     "valid": true,
+     "in_ac": 90.25
+    },
+    {
+     "prob": 0.287,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 92.0
+    },
+    {
+     "prob": 0.12,
+     "level": -12.68,
+     "valid": true,
+     "in_ac": 95.57
+    },
+    {
+     "prob": 0.019,
+     "level": -12.72,
+     "valid": true,
+     "in_ac": 93.58
+    },
+    {
+     "prob": 0.031,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 91.78
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0668,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.9999
+    ],
+    "level": [
+     -14.632,
+     -9.599,
+     -8.987,
+     -11.339,
+     -9.911,
+     -7.928
+    ],
+    "rule": true,
+    "clip_rms_dbfs": -30.9
+   }
+  },
+  {
+   "trial": 25,
+   "clip_id": "ls:1272-135031-0000",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.107,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 92.36
+    },
+    {
+     "prob": 0.016,
+     "level": -12.65,
+     "valid": true,
+     "in_ac": 98.16
+    },
+    {
+     "prob": 0.003,
+     "level": -12.67,
+     "valid": true,
+     "in_ac": 96.14
+    },
+    {
+     "prob": 0.075,
+     "level": -12.67,
+     "valid": true,
+     "in_ac": 96.84
+    },
+    {
+     "prob": 0.001,
+     "level": -12.63,
+     "valid": true,
+     "in_ac": 97.62
+    },
+    {
+     "prob": 0.004,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 92.51
+    },
+    {
+     "prob": 0.001,
+     "level": -12.1,
+     "valid": true,
+     "in_ac": 198.42
+    },
+    {
+     "prob": 0.006,
+     "level": -12.54,
+     "valid": true,
+     "in_ac": 103.39
+    },
+    {
+     "prob": 0.031,
+     "level": -12.41,
+     "valid": true,
+     "in_ac": 130.35
+    },
+    {
+     "prob": 0.0,
+     "level": -12.63,
+     "valid": true,
+     "in_ac": 98.29
+    },
+    {
+     "prob": 0.002,
+     "level": -12.39,
+     "valid": true,
+     "in_ac": 148.95
+    },
+    {
+     "prob": 0.061,
+     "level": -12.83,
+     "valid": true,
+     "in_ac": 88.64
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -9.885,
+     -7.645,
+     -9.328,
+     -7.743,
+     -7.803,
+     -7.132,
+     -8.64,
+     -8.33,
+     -7.264,
+     -7.371
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -23.4
+   }
+  },
+  {
+   "trial": 26,
+   "clip_id": "librosa:brahms",
+   "label": "noncry",
+   "family": "music",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.077,
+     "level": -12.82,
+     "valid": true,
+     "in_ac": 88.55
+    },
+    {
+     "prob": 0.002,
+     "level": -12.04,
+     "valid": true,
+     "in_ac": 137.91
+    },
+    {
+     "prob": 0.002,
+     "level": -11.93,
+     "valid": true,
+     "in_ac": 144.26
+    },
+    {
+     "prob": 0.017,
+     "level": -11.99,
+     "valid": true,
+     "in_ac": 134.75
+    },
+    {
+     "prob": 0.007,
+     "level": -12.4,
+     "valid": true,
+     "in_ac": 109.36
+    },
+    {
+     "prob": 0.001,
+     "level": -12.19,
+     "valid": true,
+     "in_ac": 125.59
+    },
+    {
+     "prob": 0.001,
+     "level": -12.26,
+     "valid": true,
+     "in_ac": 117.6
+    },
+    {
+     "prob": 0.0,
+     "level": -12.08,
+     "valid": true,
+     "in_ac": 140.4
+    },
+    {
+     "prob": 0.0,
+     "level": -11.75,
+     "valid": true,
+     "in_ac": 164.71
+    },
+    {
+     "prob": 0.011,
+     "level": -12.09,
+     "valid": true,
+     "in_ac": 130.41
+    },
+    {
+     "prob": 0.0,
+     "level": -12.47,
+     "valid": true,
+     "in_ac": 106.79
+    },
+    {
+     "prob": 0.003,
+     "level": -12.42,
+     "valid": true,
+     "in_ac": 109.33
+    },
+    {
+     "prob": 0.112,
+     "level": -12.1,
+     "valid": true,
+     "in_ac": 143.3
+    },
+    {
+     "prob": 0.0,
+     "level": -12.21,
+     "valid": true,
+     "in_ac": 138.25
+    },
+    {
+     "prob": 0.003,
+     "level": -12.46,
+     "valid": true,
+     "in_ac": 112.26
+    },
+    {
+     "prob": 0.001,
+     "level": -11.69,
+     "valid": true,
+     "in_ac": 159.98
+    },
+    {
+     "prob": 0.003,
+     "level": -12.09,
+     "valid": true,
+     "in_ac": 129.12
+    },
+    {
+     "prob": 0.0,
+     "level": -12.13,
+     "valid": true,
+     "in_ac": 133.45
+    },
+    {
+     "prob": 0.007,
+     "level": -12.02,
+     "valid": true,
+     "in_ac": 135.84
+    },
+    {
+     "prob": 0.0,
+     "level": -12.16,
+     "valid": true,
+     "in_ac": 127.61
+    },
+    {
+     "prob": 0.002,
+     "level": -12.33,
+     "valid": true,
+     "in_ac": 116.32
+    },
+    {
+     "prob": 0.005,
+     "level": -12.02,
+     "valid": true,
+     "in_ac": 135.49
+    },
+    {
+     "prob": 0.001,
+     "level": -12.39,
+     "valid": true,
+     "in_ac": 115.22
+    },
+    {
+     "prob": 0.0,
+     "level": -12.04,
+     "valid": true,
+     "in_ac": 135.41
+    },
+    {
+     "prob": 0.025,
+     "level": -12.27,
+     "valid": true,
+     "in_ac": 118.57
+    },
+    {
+     "prob": 0.039,
+     "level": -12.72,
+     "valid": true,
+     "in_ac": 93.77
+    },
+    {
+     "prob": 0.117,
+     "level": -12.33,
+     "valid": true,
+     "in_ac": 123.54
+    },
+    {
+     "prob": 0.016,
+     "level": -12.37,
+     "valid": true,
+     "in_ac": 115.45
+    },
+    {
+     "prob": 0.002,
+     "level": -12.33,
+     "valid": true,
+     "in_ac": 121.61
+    },
+    {
+     "prob": 0.001,
+     "level": -12.3,
+     "valid": true,
+     "in_ac": 117.27
+    },
+    {
+     "prob": 0.034,
+     "level": -12.84,
+     "valid": true,
+     "in_ac": 87.67
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0203,
+     0.0469,
+     0.1038,
+     0.0276,
+     0.1256,
+     0.0017,
+     0.05,
+     0.2346,
+     0.3902,
+     0.0642,
+     0.833,
+     0.0694,
+     0.0002,
+     0.2934,
+     0.0024,
+     0.0657,
+     0.3421,
+     0.2147,
+     0.0044,
+     0.155,
+     0.4335,
+     0.7317,
+     0.3161,
+     0.0055,
+     0.0051,
+     0.0074,
+     0.1692,
+     0.3499
+    ],
+    "level": [
+     -8.556,
+     -5.974,
+     -5.69,
+     -6.144,
+     -6.081,
+     -6.172,
+     -6.121,
+     -5.791,
+     -5.812,
+     -6.655,
+     -6.822,
+     -6.108,
+     -6.102,
+     -9.472,
+     -5.91,
+     -6.074,
+     -6.095,
+     -6.107,
+     -6.022,
+     -6.676,
+     -6.097,
+     -6.341,
+     -6.512,
+     -6.546,
+     -8.513,
+     -8.584,
+     -6.989,
+     -6.793,
+     -6.682
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -22.1
+   }
+  },
+  {
+   "trial": 27,
+   "clip_id": "esc50:5-209992-B-44",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.0,
+     "level": -12.22,
+     "valid": true,
+     "in_ac": 139.43
+    },
+    {
+     "prob": 0.0,
+     "level": -11.33,
+     "valid": true,
+     "in_ac": 187.34
+    },
+    {
+     "prob": 0.0,
+     "level": -11.42,
+     "valid": true,
+     "in_ac": 177.99
+    },
+    {
+     "prob": 0.0,
+     "level": -11.44,
+     "valid": true,
+     "in_ac": 177.18
+    },
+    {
+     "prob": 0.0,
+     "level": -11.32,
+     "valid": true,
+     "in_ac": 188.84
+    },
+    {
+     "prob": 0.0,
+     "level": -12.22,
+     "valid": true,
+     "in_ac": 133.29
+    },
+    {
+     "prob": 0.064,
+     "level": -12.86,
+     "valid": true,
+     "in_ac": 87.39
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0001,
+     0.0001,
+     0.0001,
+     0.0001
+    ],
+    "level": [
+     -3.493,
+     -3.522,
+     -3.567,
+     -3.572
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -10.9
+   }
+  },
+  {
+   "trial": 28,
+   "clip_id": "ls:1988-147956-0003",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.002,
+     "level": -12.01,
+     "valid": true,
+     "in_ac": 143.91
+    },
+    {
+     "prob": 0.003,
+     "level": -11.78,
+     "valid": true,
+     "in_ac": 187.11
+    },
+    {
+     "prob": 0.264,
+     "level": -12.76,
+     "valid": true,
+     "in_ac": 92.3
+    },
+    {
+     "prob": 0.09,
+     "level": -12.81,
+     "valid": true,
+     "in_ac": 89.5
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0016
+    ],
+    "level": [
+     -10.732,
+     -6.943
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -22.8
+   }
+  },
+  {
+   "trial": 29,
+   "clip_id": "librosa:fishin",
+   "label": "noncry",
+   "family": "music",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.001,
+     "level": -12.61,
+     "valid": true,
+     "in_ac": 99.66
+    },
+    {
+     "prob": 0.005,
+     "level": -12.52,
+     "valid": true,
+     "in_ac": 107.22
+    },
+    {
+     "prob": 0.004,
+     "level": -12.53,
+     "valid": true,
+     "in_ac": 107.51
+    },
+    {
+     "prob": 0.002,
+     "level": -12.64,
+     "valid": true,
+     "in_ac": 97.78
+    },
+    {
+     "prob": 0.0,
+     "level": -12.63,
+     "valid": true,
+     "in_ac": 98.72
+    },
+    {
+     "prob": 0.001,
+     "level": -12.55,
+     "valid": true,
+     "in_ac": 102.8
+    },
+    {
+     "prob": 0.001,
+     "level": -12.56,
+     "valid": true,
+     "in_ac": 101.73
+    },
+    {
+     "prob": 0.001,
+     "level": -12.6,
+     "valid": true,
+     "in_ac": 99.53
+    },
+    {
+     "prob": 0.002,
+     "level": -12.67,
+     "valid": true,
+     "in_ac": 96.05
+    },
+    {
+     "prob": 0.001,
+     "level": -12.7,
+     "valid": true,
+     "in_ac": 94.72
+    },
+    {
+     "prob": 0.038,
+     "level": -12.59,
+     "valid": true,
+     "in_ac": 102.63
+    },
+    {
+     "prob": 0.655,
+     "level": -11.64,
+     "valid": true,
+     "in_ac": 177.31
+    },
+    {
+     "prob": 0.985,
+     "level": -11.67,
+     "valid": true,
+     "in_ac": 270.89
+    },
+    {
+     "prob": 0.0,
+     "level": -12.12,
+     "valid": true,
+     "in_ac": 133.25
+    },
+    {
+     "prob": 0.002,
+     "level": -11.86,
+     "valid": true,
+     "in_ac": 171.91
+    },
+    {
+     "prob": 0.045,
+     "level": -11.12,
+     "valid": true,
+     "in_ac": 273.09
+    },
+    {
+     "prob": 0.004,
+     "level": -12.1,
+     "valid": true,
+     "in_ac": 157.05
+    },
+    {
+     "prob": 0.004,
+     "level": -12.51,
+     "valid": true,
+     "in_ac": 108.69
+    },
+    {
+     "prob": 0.002,
+     "level": -12.59,
+     "valid": true,
+     "in_ac": 100.03
+    },
+    {
+     "prob": 0.002,
+     "level": -12.67,
+     "valid": true,
+     "in_ac": 96.19
+    },
+    {
+     "prob": 0.0,
+     "level": -12.56,
+     "valid": true,
+     "in_ac": 102.04
+    },
+    {
+     "prob": 0.024,
+     "level": -11.79,
+     "valid": true,
+     "in_ac": 187.87
+    },
+    {
+     "prob": 0.022,
+     "level": -11.16,
+     "valid": true,
+     "in_ac": 261.06
+    },
+    {
+     "prob": 0.366,
+     "level": -11.56,
+     "valid": true,
+     "in_ac": 177.16
+    },
+    {
+     "prob": 0.001,
+     "level": -12.37,
+     "valid": true,
+     "in_ac": 115.29
+    },
+    {
+     "prob": 0.001,
+     "level": -11.63,
+     "valid": true,
+     "in_ac": 193.56
+    },
+    {
+     "prob": 0.148,
+     "level": -11.42,
+     "valid": true,
+     "in_ac": 220.63
+    },
+    {
+     "prob": 0.006,
+     "level": -12.3,
+     "valid": true,
+     "in_ac": 126.22
+    },
+    {
+     "prob": 0.001,
+     "level": -12.47,
+     "valid": true,
+     "in_ac": 108.12
+    },
+    {
+     "prob": 0.003,
+     "level": -12.68,
+     "valid": true,
+     "in_ac": 95.92
+    },
+    {
+     "prob": 0.077,
+     "level": -12.81,
+     "valid": true,
+     "in_ac": 89.78
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.2015,
+     0.3225,
+     0.0632,
+     0.0673,
+     0.0158,
+     0.0422,
+     0.0288,
+     0.0587,
+     0.0174,
+     0.167,
+     0.0586,
+     0.8425,
+     0.0346,
+     0.0553,
+     0.4487,
+     0.4227,
+     0.4416,
+     0.0329,
+     0.0077,
+     0.0614,
+     0.2552,
+     0.1844,
+     0.0163,
+     0.0288,
+     0.0307,
+     0.2606,
+     0.064,
+     0.138
+    ],
+    "level": [
+     -8.449,
+     -5.637,
+     -5.843,
+     -5.96,
+     -5.992,
+     -5.552,
+     -5.525,
+     -5.42,
+     -5.789,
+     -5.951,
+     -5.609,
+     -4.727,
+     -5.26,
+     -5.075,
+     -5.15,
+     -5.02,
+     -5.327,
+     -5.45,
+     -5.74,
+     -5.795,
+     -5.546,
+     -4.843,
+     -4.646,
+     -4.787,
+     -5.17,
+     -4.864,
+     -4.963,
+     -5.467,
+     -5.463
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -17.4
+   }
+  },
+  {
+   "trial": 30,
+   "clip_id": "esc50:5-211408-A-37",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.003,
+     "level": -12.41,
+     "valid": true,
+     "in_ac": 109.72
+    },
+    {
+     "prob": 0.001,
+     "level": -12.51,
+     "valid": true,
+     "in_ac": 104.67
+    },
+    {
+     "prob": 0.005,
+     "level": -12.5,
+     "valid": true,
+     "in_ac": 104.88
+    },
+    {
+     "prob": 0.001,
+     "level": -12.5,
+     "valid": true,
+     "in_ac": 104.84
+    },
+    {
+     "prob": 0.001,
+     "level": -12.54,
+     "valid": true,
+     "in_ac": 103.1
+    },
+    {
+     "prob": 0.259,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 92.54
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.057,
+     0.0396,
+     0.084,
+     0.0641
+    ],
+    "level": [
+     -6.701,
+     -7.033,
+     -7.083,
+     -7.058
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -25.4
+   }
+  },
+  {
+   "trial": 31,
+   "clip_id": "ls:3536-23268-0003",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.035,
+     "level": -12.64,
+     "valid": true,
+     "in_ac": 103.17
+    },
+    {
+     "prob": 0.004,
+     "level": -12.52,
+     "valid": true,
+     "in_ac": 114.98
+    },
+    {
+     "prob": 0.001,
+     "level": -12.42,
+     "valid": true,
+     "in_ac": 113.27
+    },
+    {
+     "prob": 0.0,
+     "level": -12.25,
+     "valid": true,
+     "in_ac": 124.58
+    },
+    {
+     "prob": 0.002,
+     "level": -12.32,
+     "valid": true,
+     "in_ac": 125.89
+    },
+    {
+     "prob": 0.002,
+     "level": -12.51,
+     "valid": true,
+     "in_ac": 110.0
+    },
+    {
+     "prob": 0.002,
+     "level": -12.53,
+     "valid": true,
+     "in_ac": 107.33
+    },
+    {
+     "prob": 0.0,
+     "level": -12.69,
+     "valid": true,
+     "in_ac": 96.8
+    },
+    {
+     "prob": 0.087,
+     "level": -13.02,
+     "valid": true,
+     "in_ac": 80.64
+    },
+    {
+     "prob": 0.056,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 79.96
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -8.924,
+     -8.935,
+     -8.963,
+     -8.485,
+     -8.405,
+     -7.858,
+     -8.447
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -26.0
+   }
+  },
+  {
+   "trial": 32,
+   "clip_id": "esc50:5-117120-A-42",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.043,
+     "level": -13.0,
+     "valid": true,
+     "in_ac": 81.55
+    },
+    {
+     "prob": 0.024,
+     "level": -10.62,
+     "valid": true,
+     "in_ac": 346.1
+    },
+    {
+     "prob": 0.0,
+     "level": -9.77,
+     "valid": true,
+     "in_ac": 452.6
+    },
+    {
+     "prob": 0.0,
+     "level": -10.76,
+     "valid": true,
+     "in_ac": 266.29
+    },
+    {
+     "prob": 0.0,
+     "level": -9.99,
+     "valid": true,
+     "in_ac": 366.13
+    },
+    {
+     "prob": 0.129,
+     "level": -10.96,
+     "valid": true,
+     "in_ac": 286.0
+    },
+    {
+     "prob": 0.031,
+     "level": -13.01,
+     "valid": true,
+     "in_ac": 81.12
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.9949,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -5.609,
+     -3.45,
+     -3.76,
+     -3.721
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -11.3
+   }
+  },
+  {
+   "trial": 33,
+   "clip_id": "ls:174-168635-0001",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.067,
+     "level": -12.96,
+     "valid": true,
+     "in_ac": 93.11
+    },
+    {
+     "prob": 0.002,
+     "level": -12.72,
+     "valid": true,
+     "in_ac": 110.2
+    },
+    {
+     "prob": 0.001,
+     "level": -12.4,
+     "valid": true,
+     "in_ac": 124.99
+    },
+    {
+     "prob": 0.006,
+     "level": -12.69,
+     "valid": true,
+     "in_ac": 97.77
+    },
+    {
+     "prob": 0.138,
+     "level": -13.11,
+     "valid": true,
+     "in_ac": 76.9
+    },
+    {
+     "prob": 0.132,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 79.93
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -11.671,
+     -9.044,
+     -10.742,
+     -8.552
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -27.8
+   }
+  },
+  {
+   "trial": 34,
+   "clip_id": "esc50:5-213836-C-9",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.029,
+     "level": -12.5,
+     "valid": true,
+     "in_ac": 112.43
+    },
+    {
+     "prob": 0.004,
+     "level": -12.42,
+     "valid": true,
+     "in_ac": 112.77
+    },
+    {
+     "prob": 0.004,
+     "level": -12.32,
+     "valid": true,
+     "in_ac": 119.2
+    },
+    {
+     "prob": 0.046,
+     "level": -11.9,
+     "valid": true,
+     "in_ac": 148.54
+    },
+    {
+     "prob": 0.033,
+     "level": -12.42,
+     "valid": true,
+     "in_ac": 115.42
+    },
+    {
+     "prob": 0.097,
+     "level": -12.99,
+     "valid": true,
+     "in_ac": 81.85
+    },
+    {
+     "prob": 0.03,
+     "level": -13.08,
+     "valid": true,
+     "in_ac": 77.79
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0086,
+     0.0123,
+     0.0003,
+     0.0621
+    ],
+    "level": [
+     -6.462,
+     -6.526,
+     -6.272,
+     -6.012
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -22.3
+   }
+  },
+  {
+   "trial": 35,
+   "clip_id": "ls:1272-135031-0003",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.003,
+     "level": -12.87,
+     "valid": true,
+     "in_ac": 89.21
+    },
+    {
+     "prob": 0.01,
+     "level": -12.91,
+     "valid": true,
+     "in_ac": 84.65
+    },
+    {
+     "prob": 0.0,
+     "level": -12.71,
+     "valid": true,
+     "in_ac": 99.98
+    },
+    {
+     "prob": 0.001,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 80.1
+    },
+    {
+     "prob": 0.142,
+     "level": -13.13,
+     "valid": true,
+     "in_ac": 76.26
+    },
+    {
+     "prob": 0.169,
+     "level": -13.09,
+     "valid": true,
+     "in_ac": 77.8
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0001,
+     0.0001,
+     0.0,
+     0.0002
+    ],
+    "level": [
+     -8.544,
+     -8.762,
+     -7.914,
+     -7.983
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -25.8
+   }
+  },
+  {
+   "trial": 36,
+   "clip_id": "esc50:5-223099-A-32",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.012,
+     "level": -12.89,
+     "valid": true,
+     "in_ac": 101.57
+    },
+    {
+     "prob": 0.024,
+     "level": -12.68,
+     "valid": true,
+     "in_ac": 121.53
+    },
+    {
+     "prob": 0.044,
+     "level": -13.06,
+     "valid": true,
+     "in_ac": 80.72
+    },
+    {
+     "prob": 0.026,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 80.59
+    },
+    {
+     "prob": 0.002,
+     "level": -13.01,
+     "valid": true,
+     "in_ac": 81.82
+    },
+    {
+     "prob": 0.048,
+     "level": -13.12,
+     "valid": true,
+     "in_ac": 76.8
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0153,
+     0.0781,
+     0.0018,
+     0.0093
+    ],
+    "level": [
+     -9.771,
+     -8.547,
+     -10.528,
+     -10.203
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -26.3
+   }
+  },
+  {
+   "trial": 37,
+   "clip_id": "ls:1988-147956-0002",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.023,
+     "level": -12.97,
+     "valid": true,
+     "in_ac": 84.03
+    },
+    {
+     "prob": 0.014,
+     "level": -12.69,
+     "valid": true,
+     "in_ac": 110.43
+    },
+    {
+     "prob": 0.012,
+     "level": -12.85,
+     "valid": true,
+     "in_ac": 90.48
+    },
+    {
+     "prob": 0.002,
+     "level": -12.69,
+     "valid": true,
+     "in_ac": 104.41
+    },
+    {
+     "prob": 0.029,
+     "level": -12.44,
+     "valid": true,
+     "in_ac": 146.35
+    },
+    {
+     "prob": 0.129,
+     "level": -13.02,
+     "valid": true,
+     "in_ac": 80.99
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0013,
+     0.0003
+    ],
+    "level": [
+     -9.083,
+     -7.711,
+     -9.391,
+     -7.706
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -24.7
+   }
+  },
+  {
+   "trial": 38,
+   "clip_id": "esc50:5-182007-A-36",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.0,
+     "level": -11.56,
+     "valid": true,
+     "in_ac": 204.88
+    },
+    {
+     "prob": 0.011,
+     "level": -10.6,
+     "valid": true,
+     "in_ac": 273.25
+    },
+    {
+     "prob": 0.034,
+     "level": -10.58,
+     "valid": true,
+     "in_ac": 276.42
+    },
+    {
+     "prob": 0.058,
+     "level": -10.55,
+     "valid": true,
+     "in_ac": 278.08
+    },
+    {
+     "prob": 0.101,
+     "level": -10.55,
+     "valid": true,
+     "in_ac": 279.14
+    },
+    {
+     "prob": 0.0,
+     "level": -12.44,
+     "valid": true,
+     "in_ac": 145.65
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0168,
+     0.0452,
+     0.0355,
+     0.0361
+    ],
+    "level": [
+     -4.213,
+     -4.222,
+     -4.136,
+     -4.212
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -13.9
+   }
+  },
+  {
+   "trial": 39,
+   "clip_id": "ls:174-168635-0004",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.029,
+     "level": -13.03,
+     "valid": true,
+     "in_ac": 80.25
+    },
+    {
+     "prob": 0.003,
+     "level": -12.8,
+     "valid": true,
+     "in_ac": 98.67
+    },
+    {
+     "prob": 0.006,
+     "level": -12.79,
+     "valid": true,
+     "in_ac": 100.49
+    },
+    {
+     "prob": 0.011,
+     "level": -13.09,
+     "valid": true,
+     "in_ac": 77.51
+    },
+    {
+     "prob": 0.003,
+     "level": -12.84,
+     "valid": true,
+     "in_ac": 96.72
+    },
+    {
+     "prob": 0.003,
+     "level": -12.9,
+     "valid": true,
+     "in_ac": 86.67
+    },
+    {
+     "prob": 0.001,
+     "level": -12.63,
+     "valid": true,
+     "in_ac": 120.22
+    },
+    {
+     "prob": 0.0,
+     "level": -12.74,
+     "valid": true,
+     "in_ac": 96.87
+    },
+    {
+     "prob": 0.001,
+     "level": -12.59,
+     "valid": true,
+     "in_ac": 103.79
+    },
+    {
+     "prob": 0.019,
+     "level": -12.79,
+     "valid": true,
+     "in_ac": 100.2
+    },
+    {
+     "prob": 0.013,
+     "level": -12.89,
+     "valid": true,
+     "in_ac": 90.42
+    },
+    {
+     "prob": 0.002,
+     "level": -12.94,
+     "valid": true,
+     "in_ac": 86.6
+    },
+    {
+     "prob": 0.061,
+     "level": -12.92,
+     "valid": true,
+     "in_ac": 84.99
+    },
+    {
+     "prob": 0.033,
+     "level": -13.01,
+     "valid": true,
+     "in_ac": 80.6
+    },
+    {
+     "prob": 0.09,
+     "level": -12.96,
+     "valid": true,
+     "in_ac": 83.0
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -11.522,
+     -8.485,
+     -10.396,
+     -8.984,
+     -9.194,
+     -13.958,
+     -8.43,
+     -9.494,
+     -11.05,
+     -8.925,
+     -9.671,
+     -9.102
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -27.3
+   }
+  },
+  {
+   "trial": 40,
+   "clip_id": "esc50:5-234879-B-1",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.002,
+     "level": -12.39,
+     "valid": true,
+     "in_ac": 238.81
+    },
+    {
+     "prob": 0.0,
+     "level": -9.82,
+     "valid": true,
+     "in_ac": 506.23
+    },
+    {
+     "prob": 0.0,
+     "level": -10.4,
+     "valid": true,
+     "in_ac": 433.68
+    },
+    {
+     "prob": 0.043,
+     "level": -13.02,
+     "valid": true,
+     "in_ac": 80.56
+    },
+    {
+     "prob": 0.094,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 79.4
+    },
+    {
+     "prob": 0.098,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 79.06
+    },
+    {
+     "prob": 0.025,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 79.2
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0024,
+     0.0004,
+     0.0,
+     0.0001
+    ],
+    "level": [
+     -5.002,
+     -4.433,
+     -18.062,
+     -23.026
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -17.7
+   }
+  },
+  {
+   "trial": 41,
+   "clip_id": "ls:174-168635-0000",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.231,
+     "level": -12.98,
+     "valid": true,
+     "in_ac": 81.84
+    },
+    {
+     "prob": 0.001,
+     "level": -12.51,
+     "valid": true,
+     "in_ac": 118.18
+    },
+    {
+     "prob": 0.024,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 99.23
+    },
+    {
+     "prob": 0.002,
+     "level": -12.98,
+     "valid": true,
+     "in_ac": 82.73
+    },
+    {
+     "prob": 0.186,
+     "level": -13.07,
+     "valid": true,
+     "in_ac": 78.61
+    },
+    {
+     "prob": 0.086,
+     "level": -13.06,
+     "valid": true,
+     "in_ac": 78.93
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -11.704,
+     -9.484,
+     -9.847,
+     -11.965
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -28.2
+   }
+  },
+  {
+   "trial": 42,
+   "clip_id": "esc50:5-243459-B-14",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.002,
+     "level": -12.87,
+     "valid": true,
+     "in_ac": 88.51
+    },
+    {
+     "prob": 0.017,
+     "level": -13.07,
+     "valid": true,
+     "in_ac": 78.5
+    },
+    {
+     "prob": 0.0,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 80.3
+    },
+    {
+     "prob": 0.023,
+     "level": -12.88,
+     "valid": true,
+     "in_ac": 89.8
+    },
+    {
+     "prob": 0.019,
+     "level": -12.54,
+     "valid": true,
+     "in_ac": 108.04
+    },
+    {
+     "prob": 0.042,
+     "level": -13.06,
+     "valid": true,
+     "in_ac": 78.92
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0004,
+     0.1328,
+     0.0005,
+     0.0368
+    ],
+    "level": [
+     -7.969,
+     -10.686,
+     -9.668,
+     -8.636
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -27.5
+   }
+  },
+  {
+   "trial": 43,
+   "clip_id": "ls:3536-23268-0004",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.032,
+     "level": -13.1,
+     "valid": true,
+     "in_ac": 77.23
+    },
+    {
+     "prob": 0.001,
+     "level": -12.68,
+     "valid": true,
+     "in_ac": 120.85
+    },
+    {
+     "prob": 0.008,
+     "level": -12.95,
+     "valid": true,
+     "in_ac": 90.27
+    },
+    {
+     "prob": 0.025,
+     "level": -13.07,
+     "valid": true,
+     "in_ac": 79.25
+    },
+    {
+     "prob": 0.027,
+     "level": -13.1,
+     "valid": true,
+     "in_ac": 77.47
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -9.718,
+     -8.203,
+     -9.744
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -25.8
+   }
+  },
+  {
+   "trial": 44,
+   "clip_id": "esc50:5-188365-A-36",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.0,
+     "level": -11.47,
+     "valid": true,
+     "in_ac": 241.63
+    },
+    {
+     "prob": 0.002,
+     "level": -10.28,
+     "valid": true,
+     "in_ac": 316.62
+    },
+    {
+     "prob": 0.002,
+     "level": -10.3,
+     "valid": true,
+     "in_ac": 310.16
+    },
+    {
+     "prob": 0.002,
+     "level": -10.3,
+     "valid": true,
+     "in_ac": 314.4
+    },
+    {
+     "prob": 0.001,
+     "level": -10.32,
+     "valid": true,
+     "in_ac": 309.75
+    },
+    {
+     "prob": 0.0,
+     "level": -12.36,
+     "valid": true,
+     "in_ac": 167.31
+    },
+    {
+     "prob": 0.113,
+     "level": -13.02,
+     "valid": true,
+     "in_ac": 80.61
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0001,
+     0.0001
+    ],
+    "level": [
+     -3.333,
+     -3.321,
+     -3.341,
+     -3.364
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -10.3
+   }
+  },
+  {
+   "trial": 45,
+   "clip_id": "ls:174-168635-0005",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.025,
+     "level": -13.02,
+     "valid": true,
+     "in_ac": 80.42
+    },
+    {
+     "prob": 0.0,
+     "level": -12.63,
+     "valid": true,
+     "in_ac": 119.21
+    },
+    {
+     "prob": 0.0,
+     "level": -12.57,
+     "valid": true,
+     "in_ac": 113.5
+    },
+    {
+     "prob": 0.0,
+     "level": -12.67,
+     "valid": true,
+     "in_ac": 101.28
+    },
+    {
+     "prob": 0.008,
+     "level": -12.9,
+     "valid": true,
+     "in_ac": 87.49
+    },
+    {
+     "prob": 0.008,
+     "level": -12.64,
+     "valid": true,
+     "in_ac": 110.38
+    },
+    {
+     "prob": 0.361,
+     "level": -12.94,
+     "valid": true,
+     "in_ac": 84.14
+    },
+    {
+     "prob": 0.008,
+     "level": -12.89,
+     "valid": true,
+     "in_ac": 87.0
+    },
+    {
+     "prob": 0.028,
+     "level": -13.11,
+     "valid": true,
+     "in_ac": 76.81
+    },
+    {
+     "prob": 0.037,
+     "level": -13.08,
+     "valid": true,
+     "in_ac": 78.0
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -11.425,
+     -8.435,
+     -9.103,
+     -8.269,
+     -10.015,
+     -10.54,
+     -10.139
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -26.7
+   }
+  },
+  {
+   "trial": 46,
+   "clip_id": "esc50:5-216370-A-41",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.001,
+     "level": -12.43,
+     "valid": true,
+     "in_ac": 117.38
+    },
+    {
+     "prob": 0.0,
+     "level": -11.77,
+     "valid": true,
+     "in_ac": 155.07
+    },
+    {
+     "prob": 0.0,
+     "level": -12.6,
+     "valid": true,
+     "in_ac": 99.24
+    },
+    {
+     "prob": 0.0,
+     "level": -12.75,
+     "valid": true,
+     "in_ac": 92.43
+    },
+    {
+     "prob": 0.0,
+     "level": -12.46,
+     "valid": true,
+     "in_ac": 109.7
+    },
+    {
+     "prob": 0.02,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 79.82
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0002,
+     0.0004
+    ],
+    "level": [
+     -7.44,
+     -4.901,
+     -6.59,
+     -6.92
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -19.7
+   }
+  },
+  {
+   "trial": 47,
+   "clip_id": "ls:3536-23268-0005",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.016,
+     "level": -13.12,
+     "valid": true,
+     "in_ac": 76.85
+    },
+    {
+     "prob": 0.001,
+     "level": -12.46,
+     "valid": true,
+     "in_ac": 169.24
+    },
+    {
+     "prob": 0.001,
+     "level": -12.77,
+     "valid": true,
+     "in_ac": 99.62
+    },
+    {
+     "prob": 0.001,
+     "level": -12.58,
+     "valid": true,
+     "in_ac": 136.53
+    },
+    {
+     "prob": 0.005,
+     "level": -12.84,
+     "valid": true,
+     "in_ac": 90.42
+    },
+    {
+     "prob": 0.161,
+     "level": -12.93,
+     "valid": true,
+     "in_ac": 84.42
+    },
+    {
+     "prob": 0.104,
+     "level": -12.84,
+     "valid": true,
+     "in_ac": 95.56
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -10.511,
+     -9.333,
+     -7.12,
+     -8.479
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -24.1
+   }
+  },
+  {
+   "trial": 48,
+   "clip_id": "esc50:5-157204-B-16",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.0,
+     "level": -12.98,
+     "valid": true,
+     "in_ac": 82.07
+    },
+    {
+     "prob": 0.0,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 79.6
+    },
+    {
+     "prob": 0.0,
+     "level": -13.06,
+     "valid": true,
+     "in_ac": 78.94
+    },
+    {
+     "prob": 0.0,
+     "level": -13.0,
+     "valid": true,
+     "in_ac": 81.21
+    },
+    {
+     "prob": 0.0,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 79.24
+    },
+    {
+     "prob": 0.064,
+     "level": -13.2,
+     "valid": true,
+     "in_ac": 73.79
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0001,
+     0.0,
+     0.0,
+     0.0001
+    ],
+    "level": [
+     -6.318,
+     -6.186,
+     -6.483,
+     -6.579
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -21.5
+   }
+  },
+  {
+   "trial": 49,
+   "clip_id": "ls:174-168635-0003",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.046,
+     "level": -13.2,
+     "valid": true,
+     "in_ac": 74.04
+    },
+    {
+     "prob": 0.0,
+     "level": -12.77,
+     "valid": true,
+     "in_ac": 107.9
+    },
+    {
+     "prob": 0.0,
+     "level": -12.81,
+     "valid": true,
+     "in_ac": 106.12
+    },
+    {
+     "prob": 0.068,
+     "level": -13.22,
+     "valid": true,
+     "in_ac": 72.84
+    },
+    {
+     "prob": 0.001,
+     "level": -12.86,
+     "valid": true,
+     "in_ac": 96.16
+    },
+    {
+     "prob": 0.116,
+     "level": -13.22,
+     "valid": true,
+     "in_ac": 76.21
+    },
+    {
+     "prob": 0.0,
+     "level": -12.91,
+     "valid": true,
+     "in_ac": 107.67
+    },
+    {
+     "prob": 0.042,
+     "level": -13.11,
+     "valid": true,
+     "in_ac": 77.84
+    },
+    {
+     "prob": 0.005,
+     "level": -13.02,
+     "valid": true,
+     "in_ac": 89.29
+    },
+    {
+     "prob": 0.003,
+     "level": -13.01,
+     "valid": true,
+     "in_ac": 87.59
+    },
+    {
+     "prob": 0.001,
+     "level": -12.88,
+     "valid": true,
+     "in_ac": 92.87
+    },
+    {
+     "prob": 0.005,
+     "level": -12.88,
+     "valid": true,
+     "in_ac": 92.48
+    },
+    {
+     "prob": 0.014,
+     "level": -13.12,
+     "valid": true,
+     "in_ac": 77.24
+    },
+    {
+     "prob": 0.033,
+     "level": -13.12,
+     "valid": true,
+     "in_ac": 76.96
+    },
+    {
+     "prob": 0.095,
+     "level": -13.11,
+     "valid": true,
+     "in_ac": 76.78
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0001,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0003,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -12.527,
+     -8.002,
+     -10.329,
+     -8.534,
+     -12.799,
+     -11.246,
+     -8.447,
+     -9.367,
+     -9.051,
+     -11.334,
+     -10.357,
+     -8.951
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -27.6
+   }
+  },
+  {
+   "trial": 50,
+   "clip_id": "esc50:5-156026-A-4",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.159,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 80.7
+    },
+    {
+     "prob": 0.039,
+     "level": -12.63,
+     "valid": true,
+     "in_ac": 133.43
+    },
+    {
+     "prob": 0.053,
+     "level": -12.46,
+     "valid": true,
+     "in_ac": 156.27
+    },
+    {
+     "prob": 0.248,
+     "level": -13.09,
+     "valid": true,
+     "in_ac": 78.38
+    },
+    {
+     "prob": 0.055,
+     "level": -13.11,
+     "valid": true,
+     "in_ac": 77.24
+    },
+    {
+     "prob": 0.076,
+     "level": -12.82,
+     "valid": true,
+     "in_ac": 112.01
+    },
+    {
+     "prob": 0.016,
+     "level": -13.2,
+     "valid": true,
+     "in_ac": 73.57
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0229,
+     0.0115,
+     0.0203,
+     0.0051
+    ],
+    "level": [
+     -10.337,
+     -9.756,
+     -11.935,
+     -11.525
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -26.7
+   }
+  },
+  {
+   "trial": 51,
+   "clip_id": "ls:1272-135031-0002",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.005,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 81.11
+    },
+    {
+     "prob": 0.001,
+     "level": -13.0,
+     "valid": true,
+     "in_ac": 81.92
+    },
+    {
+     "prob": 0.0,
+     "level": -12.91,
+     "valid": true,
+     "in_ac": 86.45
+    },
+    {
+     "prob": 0.001,
+     "level": -12.9,
+     "valid": true,
+     "in_ac": 86.71
+    },
+    {
+     "prob": 0.086,
+     "level": -12.92,
+     "valid": true,
+     "in_ac": 84.89
+    },
+    {
+     "prob": 0.092,
+     "level": -13.01,
+     "valid": true,
+     "in_ac": 80.95
+    },
+    {
+     "prob": 0.007,
+     "level": -12.87,
+     "valid": true,
+     "in_ac": 88.5
+    },
+    {
+     "prob": 0.001,
+     "level": -12.84,
+     "valid": true,
+     "in_ac": 90.04
+    },
+    {
+     "prob": 0.002,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 79.78
+    },
+    {
+     "prob": 0.007,
+     "level": -13.01,
+     "valid": true,
+     "in_ac": 81.49
+    },
+    {
+     "prob": 0.004,
+     "level": -13.02,
+     "valid": true,
+     "in_ac": 82.54
+    },
+    {
+     "prob": 0.053,
+     "level": -13.19,
+     "valid": true,
+     "in_ac": 74.09
+    },
+    {
+     "prob": 0.028,
+     "level": -13.11,
+     "valid": true,
+     "in_ac": 77.03
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0001,
+     0.0009,
+     0.0,
+     0.0616,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -8.367,
+     -7.109,
+     -7.123,
+     -8.43,
+     -11.222,
+     -11.008,
+     -7.196,
+     -8.581,
+     -7.73,
+     -6.664,
+     -9.287
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -25.0
+   }
+  },
+  {
+   "trial": 52,
+   "clip_id": "esc50:5-103415-A-2",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.002,
+     "level": -12.32,
+     "valid": true,
+     "in_ac": 152.58
+    },
+    {
+     "prob": 0.001,
+     "level": -11.51,
+     "valid": true,
+     "in_ac": 293.34
+    },
+    {
+     "prob": 0.0,
+     "level": -11.77,
+     "valid": true,
+     "in_ac": 241.92
+    },
+    {
+     "prob": 0.0,
+     "level": -12.3,
+     "valid": true,
+     "in_ac": 181.56
+    },
+    {
+     "prob": 0.0,
+     "level": -10.53,
+     "valid": true,
+     "in_ac": 397.68
+    },
+    {
+     "prob": 0.059,
+     "level": -13.11,
+     "valid": true,
+     "in_ac": 77.88
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.1244,
+     0.1985,
+     0.0401,
+     0.0611
+    ],
+    "level": [
+     -7.07,
+     -5.925,
+     -6.009,
+     -7.658
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -15.0
+   }
+  },
+  {
+   "trial": 53,
+   "clip_id": "ls:1272-135031-0005",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.006,
+     "level": -13.16,
+     "valid": true,
+     "in_ac": 79.49
+    },
+    {
+     "prob": 0.0,
+     "level": -12.7,
+     "valid": true,
+     "in_ac": 105.48
+    },
+    {
+     "prob": 0.0,
+     "level": -12.63,
+     "valid": true,
+     "in_ac": 117.58
+    },
+    {
+     "prob": 0.01,
+     "level": -13.08,
+     "valid": true,
+     "in_ac": 78.72
+    },
+    {
+     "prob": 0.001,
+     "level": -13.09,
+     "valid": true,
+     "in_ac": 78.13
+    },
+    {
+     "prob": 0.013,
+     "level": -13.23,
+     "valid": true,
+     "in_ac": 72.91
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "level": [
+     -7.648,
+     -5.683,
+     -6.4,
+     -6.681
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -20.7
+   }
+  },
+  {
+   "trial": 54,
+   "clip_id": "esc50:5-204604-A-24",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.0,
+     "level": -12.29,
+     "valid": true,
+     "in_ac": 255.32
+    },
+    {
+     "prob": 0.005,
+     "level": -12.37,
+     "valid": true,
+     "in_ac": 172.11
+    },
+    {
+     "prob": 0.021,
+     "level": -13.16,
+     "valid": true,
+     "in_ac": 75.31
+    },
+    {
+     "prob": 0.003,
+     "level": -13.19,
+     "valid": true,
+     "in_ac": 74.5
+    },
+    {
+     "prob": 0.018,
+     "level": -13.21,
+     "valid": true,
+     "in_ac": 75.74
+    },
+    {
+     "prob": 0.002,
+     "level": -13.11,
+     "valid": true,
+     "in_ac": 79.31
+    },
+    {
+     "prob": 0.009,
+     "level": -13.25,
+     "valid": true,
+     "in_ac": 72.08
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0001,
+     0.0001
+    ],
+    "level": [
+     -7.749,
+     -19.692,
+     -23.026,
+     -23.026
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -16.8
+   }
+  },
+  {
+   "trial": 55,
+   "clip_id": "ls:174-168635-0002",
+   "label": "noncry",
+   "family": "speech",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.003,
+     "level": -13.17,
+     "valid": true,
+     "in_ac": 75.06
+    },
+    {
+     "prob": 0.002,
+     "level": -12.96,
+     "valid": true,
+     "in_ac": 86.1
+    },
+    {
+     "prob": 0.003,
+     "level": -12.96,
+     "valid": true,
+     "in_ac": 95.85
+    },
+    {
+     "prob": 0.006,
+     "level": -12.91,
+     "valid": true,
+     "in_ac": 92.89
+    },
+    {
+     "prob": 0.092,
+     "level": -12.59,
+     "valid": true,
+     "in_ac": 126.16
+    },
+    {
+     "prob": 0.013,
+     "level": -12.96,
+     "valid": true,
+     "in_ac": 85.71
+    },
+    {
+     "prob": 0.005,
+     "level": -12.76,
+     "valid": true,
+     "in_ac": 98.33
+    },
+    {
+     "prob": 0.028,
+     "level": -13.02,
+     "valid": true,
+     "in_ac": 81.27
+    },
+    {
+     "prob": 0.027,
+     "level": -13.03,
+     "valid": true,
+     "in_ac": 80.11
+    },
+    {
+     "prob": 0.129,
+     "level": -12.93,
+     "valid": true,
+     "in_ac": 87.24
+    },
+    {
+     "prob": 0.001,
+     "level": -12.78,
+     "valid": true,
+     "in_ac": 102.38
+    },
+    {
+     "prob": 0.086,
+     "level": -12.93,
+     "valid": true,
+     "in_ac": 87.85
+    },
+    {
+     "prob": 0.011,
+     "level": -12.51,
+     "valid": true,
+     "in_ac": 130.5
+    },
+    {
+     "prob": 0.006,
+     "level": -12.81,
+     "valid": true,
+     "in_ac": 102.72
+    },
+    {
+     "prob": 0.005,
+     "level": -12.64,
+     "valid": true,
+     "in_ac": 113.37
+    },
+    {
+     "prob": 0.044,
+     "level": -13.03,
+     "valid": true,
+     "in_ac": 79.99
+    },
+    {
+     "prob": 0.034,
+     "level": -13.06,
+     "valid": true,
+     "in_ac": 79.7
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0001,
+     0.0,
+     0.0001,
+     0.0,
+     0.0005,
+     0.0,
+     0.0004,
+     0.0,
+     0.0013,
+     0.0,
+     0.0001
+    ],
+    "level": [
+     -11.945,
+     -8.417,
+     -10.148,
+     -8.04,
+     -8.08,
+     -10.471,
+     -8.245,
+     -9.221,
+     -14.768,
+     -10.335,
+     -8.775,
+     -12.974,
+     -7.282,
+     -10.559,
+     -8.478
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -26.8
+   }
+  },
+  {
+   "trial": 56,
+   "clip_id": "esc50:5-160614-C-48",
+   "label": "noncry",
+   "family": "household_env",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.005,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 80.28
+    },
+    {
+     "prob": 0.008,
+     "level": -13.06,
+     "valid": true,
+     "in_ac": 79.16
+    },
+    {
+     "prob": 0.36,
+     "level": -13.12,
+     "valid": true,
+     "in_ac": 78.17
+    },
+    {
+     "prob": 0.022,
+     "level": -13.11,
+     "valid": true,
+     "in_ac": 77.16
+    },
+    {
+     "prob": 0.02,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 80.19
+    },
+    {
+     "prob": 0.031,
+     "level": -13.08,
+     "valid": true,
+     "in_ac": 78.76
+    }
+   ],
+   "digital": {
+    "prob": [
+     0.0276,
+     0.0003,
+     0.0276,
+     0.2007
+    ],
+    "level": [
+     -11.263,
+     -9.936,
+     -10.854,
+     -8.488
+    ],
+    "rule": false,
+    "clip_rms_dbfs": -34.4
+   }
+  },
+  {
+   "trial": 57,
+   "clip_id": "silence:20261119T1713Ze:0",
+   "label": "noncry",
+   "family": "silence",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.042,
+     "level": -13.1,
+     "valid": true,
+     "in_ac": 77.35
+    },
+    {
+     "prob": 0.032,
+     "level": -13.09,
+     "valid": true,
+     "in_ac": 78.22
+    },
+    {
+     "prob": 0.033,
+     "level": -13.12,
+     "valid": true,
+     "in_ac": 77.21
+    },
+    {
+     "prob": 0.012,
+     "level": -13.09,
+     "valid": true,
+     "in_ac": 78.21
+    },
+    {
+     "prob": 0.017,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 79.56
+    },
+    {
+     "prob": 0.022,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 79.59
+    },
+    {
+     "prob": 0.031,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 79.71
+    },
+    {
+     "prob": 0.029,
+     "level": -13.08,
+     "valid": true,
+     "in_ac": 78.39
+    },
+    {
+     "prob": 0.034,
+     "level": -13.06,
+     "valid": true,
+     "in_ac": 79.01
+    },
+    {
+     "prob": 0.023,
+     "level": -13.08,
+     "valid": true,
+     "in_ac": 78.49
+    }
+   ]
+  },
+  {
+   "trial": 58,
+   "clip_id": "silence:20261119T1713Ze:1",
+   "label": "noncry",
+   "family": "silence",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.015,
+     "level": -13.1,
+     "valid": true,
+     "in_ac": 77.57
+    },
+    {
+     "prob": 0.041,
+     "level": -13.06,
+     "valid": true,
+     "in_ac": 79.21
+    },
+    {
+     "prob": 0.017,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 79.41
+    },
+    {
+     "prob": 0.02,
+     "level": -13.08,
+     "valid": true,
+     "in_ac": 78.09
+    },
+    {
+     "prob": 0.03,
+     "level": -13.07,
+     "valid": true,
+     "in_ac": 78.51
+    },
+    {
+     "prob": 0.063,
+     "level": -13.02,
+     "valid": true,
+     "in_ac": 80.45
+    },
+    {
+     "prob": 0.029,
+     "level": -13.09,
+     "valid": true,
+     "in_ac": 77.53
+    },
+    {
+     "prob": 0.027,
+     "level": -13.08,
+     "valid": true,
+     "in_ac": 78.01
+    },
+    {
+     "prob": 0.029,
+     "level": -13.1,
+     "valid": true,
+     "in_ac": 77.53
+    },
+    {
+     "prob": 0.066,
+     "level": -13.07,
+     "valid": true,
+     "in_ac": 78.99
+    }
+   ]
+  },
+  {
+   "trial": 59,
+   "clip_id": "silence:20261119T1713Ze:2",
+   "label": "noncry",
+   "family": "silence",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.026,
+     "level": -13.09,
+     "valid": true,
+     "in_ac": 77.98
+    },
+    {
+     "prob": 0.034,
+     "level": -13.06,
+     "valid": true,
+     "in_ac": 79.09
+    },
+    {
+     "prob": 0.014,
+     "level": -13.06,
+     "valid": true,
+     "in_ac": 79.83
+    },
+    {
+     "prob": 0.024,
+     "level": -13.07,
+     "valid": true,
+     "in_ac": 78.76
+    },
+    {
+     "prob": 0.013,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 79.46
+    },
+    {
+     "prob": 0.013,
+     "level": -13.11,
+     "valid": true,
+     "in_ac": 77.01
+    },
+    {
+     "prob": 0.026,
+     "level": -13.14,
+     "valid": true,
+     "in_ac": 75.94
+    },
+    {
+     "prob": 0.028,
+     "level": -13.15,
+     "valid": true,
+     "in_ac": 75.67
+    },
+    {
+     "prob": 0.018,
+     "level": -13.06,
+     "valid": true,
+     "in_ac": 78.99
+    }
+   ]
+  },
+  {
+   "trial": 60,
+   "clip_id": "silence:20261119T1713Ze:3",
+   "label": "noncry",
+   "family": "silence",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.029,
+     "level": -13.12,
+     "valid": true,
+     "in_ac": 76.87
+    },
+    {
+     "prob": 0.023,
+     "level": -13.07,
+     "valid": true,
+     "in_ac": 78.45
+    },
+    {
+     "prob": 0.035,
+     "level": -13.02,
+     "valid": true,
+     "in_ac": 80.93
+    },
+    {
+     "prob": 0.022,
+     "level": -13.07,
+     "valid": true,
+     "in_ac": 79.18
+    },
+    {
+     "prob": 0.021,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 79.92
+    },
+    {
+     "prob": 0.004,
+     "level": -12.94,
+     "valid": true,
+     "in_ac": 84.32
+    },
+    {
+     "prob": 0.005,
+     "level": -12.85,
+     "valid": true,
+     "in_ac": 89.7
+    },
+    {
+     "prob": 0.005,
+     "level": -12.67,
+     "valid": true,
+     "in_ac": 97.43
+    },
+    {
+     "prob": 0.02,
+     "level": -12.68,
+     "valid": true,
+     "in_ac": 96.37
+    },
+    {
+     "prob": 0.008,
+     "level": -12.87,
+     "valid": true,
+     "in_ac": 87.42
+    }
+   ]
+  },
+  {
+   "trial": 61,
+   "clip_id": "silence:20261119T1713Ze:4",
+   "label": "noncry",
+   "family": "silence",
+   "device_event": false,
+   "device": [
+    {
+     "prob": 0.001,
+     "level": -13.01,
+     "valid": true,
+     "in_ac": 80.84
+    },
+    {
+     "prob": 0.005,
+     "level": -12.94,
+     "valid": true,
+     "in_ac": 83.88
+    },
+    {
+     "prob": 0.015,
+     "level": -12.91,
+     "valid": true,
+     "in_ac": 85.13
+    },
+    {
+     "prob": 0.014,
+     "level": -12.96,
+     "valid": true,
+     "in_ac": 83.55
+    },
+    {
+     "prob": 0.018,
+     "level": -13.05,
+     "valid": true,
+     "in_ac": 79.37
+    },
+    {
+     "prob": 0.036,
+     "level": -13.08,
+     "valid": true,
+     "in_ac": 78.07
+    },
+    {
+     "prob": 0.041,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 80.28
+    },
+    {
+     "prob": 0.038,
+     "level": -13.04,
+     "valid": true,
+     "in_ac": 80.35
+    },
+    {
+     "prob": 0.075,
+     "level": -13.08,
+     "valid": true,
+     "in_ac": 78.67
+    },
+    {
+     "prob": 0.054,
+     "level": -13.11,
+     "valid": true,
+     "in_ac": 77.04
+    }
+   ]
+  }
+ ]
+}

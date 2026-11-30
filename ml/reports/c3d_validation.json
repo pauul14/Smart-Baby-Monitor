@@ -1,0 +1,207 @@
+{
+ "note": "C3D scored ONCE (protocol ml/c2/BENCHMARK.md 'Candidate C3D'); test split, final playlist and HW-07 outcomes not used; no firmware source written",
+ "model_id": "cry-c3d-c1c2138607",
+ "device_weight": 40,
+ "device_v30f": {
+  "session": "20261120T0708Zv30f",
+  "distance_cm": 29.7,
+  "volume_pct": 100,
+  "microphone": "onboard M1 (PROVISIONAL)",
+  "cry_trials": 15,
+  "noncry_trials": 25
+ },
+ "baseline_ondevice_reference": {
+  "source": "HW-07 (USED evaluation; different clips; baseline image; non-matched)",
+  "cry_recall": "6/24 = 0.25",
+  "false_alarms": "0/37"
+ },
+ "sim_validation_baseline": {
+  "model_id": "cry-a021629081",
+  "threshold": 0.94,
+  "k": 2,
+  "n": 3,
+  "metrics": {
+   "B0": {
+    "tp": 60,
+    "fn": 5,
+    "fp": 8,
+    "tn": 421,
+    "recall": 0.9230769230769231,
+    "precision": 0.8823529411764706,
+    "fa_rate": 0.018648018648018648,
+    "fa_per_hour": 13.063179523466134
+   },
+   "B1": {
+    "tp": 56,
+    "fn": 9,
+    "fp": 25,
+    "tn": 404,
+    "recall": 0.8615384615384616,
+    "precision": 0.691358024691358,
+    "fa_rate": 0.05827505827505827,
+    "fa_per_hour": 24.27014287024104
+   },
+   "B2": {
+    "tp": 30,
+    "fn": 35,
+    "fp": 9,
+    "tn": 420,
+    "recall": 0.46153846153846156,
+    "precision": 0.7692307692307693,
+    "fa_rate": 0.02097902097902098,
+    "fa_per_hour": 8.74156533375782
+   },
+   "B3": {
+    "tp": 34,
+    "fn": 31,
+    "fp": 16,
+    "tn": 413,
+    "recall": 0.5230769230769231,
+    "precision": 0.68,
+    "fa_rate": 0.037296037296037296,
+    "fa_per_hour": 15.546390862176933
+   },
+   "playback_B1_B3": {
+    "tp": 120,
+    "fn": 75,
+    "fp": 50,
+    "tn": 1237,
+    "recall": 0.6153846153846154,
+    "precision": 0.7058823529411765,
+    "fa_rate": 0.03885003885003885,
+    "fa_per_hour": 16.187443400154514
+   }
+  }
+ },
+ "points": {
+  "R": {
+   "threshold": 0.9,
+   "k": 3,
+   "n": 5,
+   "cv": {
+    "D30": {
+     "tp": 30,
+     "fn": 10,
+     "fp": 2,
+     "tn": 68,
+     "recall": 0.75,
+     "precision": 0.9375,
+     "fa_rate": 0.02857142857142857,
+     "fa_per_hour": 11.699251247920127,
+     "noncry_seconds": 615.4
+    },
+    "playback": {
+     "tp": 583,
+     "fn": 386,
+     "fp": 86,
+     "tn": 4042,
+     "recall": 0.6016511867905057,
+     "precision": 0.8714499252615845,
+     "fa_rate": 0.020833333333333332,
+     "fa_per_hour": 8.614944535729387
+    },
+    "clean": {
+     "tp": 300,
+     "fn": 23,
+     "fp": 12,
+     "tn": 1364,
+     "recall": 0.9287925696594427,
+     "precision": 0.9615384615384616,
+     "fa_rate": 0.00872093023255814,
+     "fa_per_hour": 6.033477419850436
+    }
+   },
+   "device_v30f": {
+    "tp": 8,
+    "fn": 7,
+    "fp": 1,
+    "tn": 24,
+    "recall": 0.5333333333333333,
+    "precision": 0.8888888888888888,
+    "fa_rate": 0.04,
+    "fa_per_hour": 18.700132978723396,
+    "noncry_seconds": 192.5,
+    "recall_ci95": [
+     0.301,
+     0.752
+    ],
+    "fa_rate_ci95": [
+     0.007,
+     0.195
+    ],
+    "by_category_missed": [
+     "esc50:4-185575-C-20",
+     "dac:ae5f103b-5fee-442f-bb1b-d9d0570c46ab-1431533857965-1.7-m-26-bp",
+     "dac:88da3fbd-926b-4ee7-ae8f-85f92f2783b0-1430114329442-1.7-m-04-hu",
+     "dac:5B416CE8-2591-4531-9ADC-86D085B5D48B-1430144827-1.0-m-48-ti",
+     "esc50:4-59579-A-20",
+     "dac:adb53808-8b13-4c08-b055-6653c75298be-1430133962749-1.7-m-72-hu",
+     "esc50:4-167077-A-20"
+    ],
+    "false_alarm_trials": [
+     "silence:20261120T0708Zv30f:0"
+    ]
+   },
+   "sim_validation": {
+    "B0": {
+     "tp": 59,
+     "fn": 6,
+     "fp": 6,
+     "tn": 423,
+     "recall": 0.9076923076923077,
+     "precision": 0.9076923076923077,
+     "fa_rate": 0.013986013986013986,
+     "fa_per_hour": 9.797384642599601
+    },
+    "B1": {
+     "tp": 50,
+     "fn": 15,
+     "fp": 15,
+     "tn": 414,
+     "recall": 0.7692307692307693,
+     "precision": 0.7692307692307693,
+     "fa_rate": 0.03496503496503497,
+     "fa_per_hour": 14.562085722144623
+    },
+    "B2": {
+     "tp": 25,
+     "fn": 40,
+     "fp": 7,
+     "tn": 422,
+     "recall": 0.38461538461538464,
+     "precision": 0.78125,
+     "fa_rate": 0.016317016317016316,
+     "fa_per_hour": 6.7989952595894145
+    },
+    "B3": {
+     "tp": 39,
+     "fn": 26,
+     "fp": 21,
+     "tn": 408,
+     "recall": 0.6,
+     "precision": 0.65,
+     "fa_rate": 0.04895104895104895,
+     "fa_per_hour": 20.404638006607225
+    },
+    "playback_B1_B3": {
+     "tp": 114,
+     "fn": 81,
+     "fp": 43,
+     "tn": 1244,
+     "recall": 0.5846153846153846,
+     "precision": 0.7261146496815286,
+     "fa_rate": 0.03341103341103341,
+     "fa_per_hour": 13.921201324132882
+    }
+   }
+  }
+ },
+ "credibility_R": {
+  "a_recall_lower95_gt_0.25": true,
+  "b_device_fa_le_2_of_25": true,
+  "c_sim_fa_and_clean_precision_vs_baseline": true,
+  "credible": true,
+  "meaning": "merits a preregistered hardware evaluation; NOT a performance claim"
+ },
+ "device_v30f_window_ap_info": 0.6278746085606127
+}

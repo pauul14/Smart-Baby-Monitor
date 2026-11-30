@@ -1,0 +1,40 @@
+{
+  "proof": {
+    "lma_start": "0x8000000",
+    "lma_end_excl": "0x80048e8",
+    "bytes": 18664,
+    "sectors": [
+      0,
+      1
+    ],
+    "erase_span": "0x8000000-0x8007fff",
+    "elf_sha256": "d652881ef000714d1d2b4d705611d29ac3655b191ad0be0c64c99d27acf78c1a"
+  },
+  "main": {
+    "lma_start": "0x8000000",
+    "lma_end_excl": "0x800edbc",
+    "bytes": 60860,
+    "sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "erase_span": "0x8000000-0x800ffff",
+    "elf_sha256": "7c740200e8bd8bb44527a945961fbeef85d822eab893d2d4c8b36f356afc7e8b",
+    "note": "HW-02 candidate (384 B logger, LED test)"
+  },
+  "wifidiag": {
+    "lma_start": "0x8000000",
+    "lma_end_excl": "0x800fccc",
+    "bytes": 64716,
+    "sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "erase_span": "0x8000000-0x800ffff",
+    "elf_sha256": "fcf58d810619ef8a32506a438e83a6991c019a5a71c3bf1b87dc992d0f318aa3"
+  }
+}

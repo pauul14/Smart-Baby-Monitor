@@ -1,0 +1,16 @@
+{
+  "esc50": {
+    "file": "ESC-50-master.zip",
+    "sha256": "805afc618aff80eff0641d51311647871fead5807da68bb18e43a27db47a79ce",
+    "url": "https://github.com/karoldvl/ESC-50/archive/master.zip"
+  },
+  "donateacry": {
+    "git": "https://github.com/gveres/donateacry-corpus",
+    "head_file": "ref: refs/heads/master"
+  },
+  "minilibrispeech": {
+    "file": "dev-clean-2.tar.gz",
+    "sha256": "176ec501490eced2d6c1f89f4f0ddc7dfe799e649e5322f8ba49fe3ff50c8012",
+    "url": "https://www.openslr.org/resources/31/dev-clean-2.tar.gz"
+  }
+}

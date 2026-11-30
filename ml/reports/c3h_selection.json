@@ -1,0 +1,134 @@
+{
+ "protocol": "ml/c2/BENCHMARK.md 'Candidate C3H'",
+ "config": {
+  "w_dev": 40,
+  "ambient_repeat": 1,
+  "inputs": "no64"
+ },
+ "caps": {
+  "amb_per_hour": 2.0,
+  "dev_fa_max": 2,
+  "playback_fa": 0.025,
+  "clean_fa": 0.015
+ },
+ "R3": {
+  "k": 3,
+  "n": 5,
+  "thr": 0.97,
+  "D": {
+   "tp": 36,
+   "fn": 20,
+   "fp": 2,
+   "tn": 68,
+   "recall": 0.6428571428571429,
+   "precision": 0.9473684210526315,
+   "fa_rate": 0.02857142857142857,
+   "fa_per_hour": 11.699251247920127,
+   "noncry_seconds": 615.4
+  },
+  "amb": {
+   "episodes": 1,
+   "hours": 0.9987,
+   "per_hour": 1.0013172885217887,
+   "per_hour_ci95": [
+    0.03,
+    5.58
+   ]
+  },
+  "playback": {
+   "tp": 510,
+   "fn": 459,
+   "fp": 59,
+   "tn": 4069,
+   "recall": 0.5263157894736842,
+   "precision": 0.8963093145869947,
+   "fa_rate": 0.014292635658914728,
+   "fa_per_hour": 5.910252646605045
+  },
+  "clean": {
+   "tp": 300,
+   "fn": 23,
+   "fp": 7,
+   "tn": 1369,
+   "recall": 0.9287925696594427,
+   "precision": 0.9771986970684039,
+   "fa_rate": 0.005087209302325582,
+   "fa_per_hour": 3.519528494912754
+  },
+  "D_by_session": {
+   "20261120T0708Zt30": {
+    "tp": 27,
+    "fn": 13,
+    "fp": 2,
+    "tn": 68,
+    "recall": 0.675,
+    "precision": 0.9310344827586207,
+    "fa_rate": 0.02857142857142857,
+    "fa_per_hour": 11.699251247920127,
+    "noncry_seconds": 615.4
+   },
+   "20261121T0356Zh9t30": {
+    "tp": 5,
+    "fn": 3,
+    "fp": 0,
+    "tn": 0,
+    "recall": 0.625,
+    "precision": 1.0,
+    "fa_rate": 0.0,
+    "fa_per_hour": 0.0,
+    "noncry_seconds": 0.0
+   },
+   "20261121T0356Zh9t36": {
+    "tp": 4,
+    "fn": 4,
+    "fp": 0,
+    "tn": 0,
+    "recall": 0.5,
+    "precision": 1.0,
+    "fa_rate": 0.0,
+    "fa_per_hour": 0.0,
+    "noncry_seconds": 0.0
+   }
+  },
+  "D_by_condition": {
+   "unflagged": {
+    "tp": 27,
+    "n": 40
+   },
+   "audible": {
+    "tp": 5,
+    "n": 8
+   },
+   "not_flagged": {
+    "tp": 4,
+    "n": 8
+   }
+  },
+  "D_by_source": {
+   "dac": {
+    "tp": 33,
+    "fn": 10,
+    "fp": 0,
+    "tn": 0,
+    "recall": 0.7674418604651163,
+    "precision": 1.0,
+    "fa_rate": 0.0,
+    "fa_per_hour": 0.0,
+    "noncry_seconds": 0.0
+   },
+   "esc50": {
+    "tp": 3,
+    "fn": 10,
+    "fp": 0,
+    "tn": 27,
+    "recall": 0.23076923076923078,
+    "precision": 1.0,
+    "fa_rate": 0.0,
+    "fa_per_hour": 0.0,
+    "noncry_seconds": 160.8
+   }
+  }
+ },
+ "n_feasible": 3,
+ "cv_ok": false
+}

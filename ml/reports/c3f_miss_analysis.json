@@ -1,0 +1,182 @@
+{
+ "note": "PRE-CAPTURE planning diagnostic; C3E out-of-fold on t30 (training data); selects nothing",
+ "room_tone_level_median_nats": -14.33,
+ "summary": {
+  "cry_trials": 40,
+  "missed": 9,
+  "median_level_above_room_hit": 1.335,
+  "median_level_above_room_miss": 1.262,
+  "median_hits_ge_0.9_miss": 1.0,
+  "median_max_p_miss": 0.972,
+  "missed_with_max_p_ge_0.9": 5,
+  "median_seconds_hit": 8.2,
+  "median_seconds_miss": 7.2
+ },
+ "recall_by_level_tercile": [
+  {
+   "tercile": "lowest third",
+   "level_range_nats": [
+    0.315,
+    1.001
+   ],
+   "trials": 14,
+   "recall_3of5_0.9": 0.714
+  },
+  {
+   "tercile": "middle third",
+   "level_range_nats": [
+    1.041,
+    1.548
+   ],
+   "trials": 13,
+   "recall_3of5_0.9": 0.923
+  },
+  {
+   "tercile": "highest third",
+   "level_range_nats": [
+    1.575,
+    3.02
+   ],
+   "trials": 13,
+   "recall_3of5_0.9": 0.692
+  }
+ ],
+ "oof_rule_tradeoff": {
+  "3/5@0.9": {
+   "t30_cry_recall": 0.775,
+   "t30_noncry_fp_of_70": 1,
+   "ambient_train_episodes_60min": 0
+  },
+  "2/4@0.9": {
+   "t30_cry_recall": 0.85,
+   "t30_noncry_fp_of_70": 5,
+   "ambient_train_episodes_60min": 5
+  },
+  "2/3@0.9": {
+   "t30_cry_recall": 0.825,
+   "t30_noncry_fp_of_70": 4,
+   "ambient_train_episodes_60min": 5
+  },
+  "3/5@0.8": {
+   "t30_cry_recall": 0.8,
+   "t30_noncry_fp_of_70": 4,
+   "ambient_train_episodes_60min": 3
+  },
+  "2/4@0.8": {
+   "t30_cry_recall": 0.875,
+   "t30_noncry_fp_of_70": 6,
+   "ambient_train_episodes_60min": 5
+  },
+  "2/3@0.8": {
+   "t30_cry_recall": 0.875,
+   "t30_noncry_fp_of_70": 6,
+   "ambient_train_episodes_60min": 5
+  },
+  "3/5@0.7": {
+   "t30_cry_recall": 0.825,
+   "t30_noncry_fp_of_70": 5,
+   "ambient_train_episodes_60min": 4
+  }
+ },
+ "missed_trials": [
+  {
+   "clip": "esc50:1-187207-A-20",
+   "category": "esc50:esc50",
+   "seconds": 6.1,
+   "windows": 6,
+   "cry_windows": 6,
+   "hits_ge_0.9": 0,
+   "max_p": 0.761,
+   "fired_3of5_0.9": false,
+   "level_above_room_nats": 1.838
+  },
+  {
+   "clip": "esc50:1-22694-B-20",
+   "category": "esc50:esc50",
+   "seconds": 5.1,
+   "windows": 5,
+   "cry_windows": 5,
+   "hits_ge_0.9": 0,
+   "max_p": 0.658,
+   "fired_3of5_0.9": false,
+   "level_above_room_nats": 1.001
+  },
+  {
+   "clip": "dac:3d3e244d-20b1-4ec3-9732-92dcd14ff35a-1436961241219-1.7-m-72-hu",
+   "category": "dac:hu",
+   "seconds": 7.2,
+   "windows": 7,
+   "cry_windows": 7,
+   "hits_ge_0.9": 1,
+   "max_p": 0.997,
+   "fired_3of5_0.9": false,
+   "level_above_room_nats": 1.637
+  },
+  {
+   "clip": "dac:218e6fd7-f9c5-4490-afd7-c4fba174e7d2-1430209252819-1.7-m-72-hu",
+   "category": "dac:hu",
+   "seconds": 7.2,
+   "windows": 7,
+   "cry_windows": 7,
+   "hits_ge_0.9": 2,
+   "max_p": 1.0,
+   "fired_3of5_0.9": false,
+   "level_above_room_nats": 0.851
+  },
+  {
+   "clip": "dac:AE02C934-F4E5-4C73-818D-56AA6887EC18-1430279454-1.0-m-26-hu",
+   "category": "dac:hu",
+   "seconds": 7.2,
+   "windows": 7,
+   "cry_windows": 7,
+   "hits_ge_0.9": 0,
+   "max_p": 0.328,
+   "fired_3of5_0.9": false,
+   "level_above_room_nats": 0.315
+  },
+  {
+   "clip": "dac:42ec6f14-6ba6-457f-8a80-101ee201195c-1431345009828-1.7-m-22-hu",
+   "category": "dac:hu",
+   "seconds": 8.2,
+   "windows": 8,
+   "cry_windows": 8,
+   "hits_ge_0.9": 0,
+   "max_p": 0.873,
+   "fired_3of5_0.9": false,
+   "level_above_room_nats": 0.42
+  },
+  {
+   "clip": "esc50:2-151079-A-20",
+   "category": "esc50:esc50",
+   "seconds": 5.1,
+   "windows": 5,
+   "cry_windows": 5,
+   "hits_ge_0.9": 2,
+   "max_p": 0.972,
+   "fired_3of5_0.9": false,
+   "level_above_room_nats": 1.575
+  },
+  {
+   "clip": "dac:80130d3a-ceb9-4460-8464-e956bac5c40d-1436850034856-1.7-m-72-hu",
+   "category": "dac:hu",
+   "seconds": 8.2,
+   "windows": 8,
+   "cry_windows": 8,
+   "hits_ge_0.9": 2,
+   "max_p": 1.0,
+   "fired_3of5_0.9": false,
+   "level_above_room_nats": 1.607
+  },
+  {
+   "clip": "esc50:1-211527-B-20",
+   "category": "esc50:esc50",
+   "seconds": 6.1,
+   "windows": 6,
+   "cry_windows": 6,
+   "hits_ge_0.9": 2,
+   "max_p": 1.0,
+   "fired_3of5_0.9": false,
+   "level_above_room_nats": 1.262
+  }
+ ]
+}

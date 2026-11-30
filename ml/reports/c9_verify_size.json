@@ -1,0 +1,31 @@
+{
+ "declared_sha256": "b5f0b5a7391ab995de5e6a4d020d56b4315b8082237c7ba7624ba8cd6eb1fc00",
+ "port_flash_bytes_with_head": 571868,
+ "port_static_ram_bytes": 65044,
+ "caller_ram_bytes": 11840,
+ "dsp_instructions_compiled": true,
+ "firmware": "netmute",
+ "firmware_sections": {
+  ".isr_vector": 392,
+  ".text": 139376,
+  ".rodata": 32152,
+  ".ARM": 8,
+  ".init_array": 4,
+  ".fini_array": 4,
+  ".data": 516,
+  ".bss": 66600,
+  ".noinit": 0,
+  "._user_heap_stack": 4096,
+  ".ccmram": 49152,
+  ".ARM.attributes": 48,
+  ".comment": 126,
+  ".debug_frame": 3540,
+  "Total": 296014
+ },
+ "firmware_flash_bytes": 172452,
+ "flash_total_after": 744320,
+ "flash_limit": 1048576,
+ "main_ram_free_before": 59860,
+ "ccm_free_before": 16384,
+ "macs_per_window": 33503232
+}

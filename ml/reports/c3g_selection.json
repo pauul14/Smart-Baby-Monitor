@@ -1,0 +1,17 @@
+{
+ "protocol": "ml/c2/BENCHMARK.md 'Candidate C3G'",
+ "config": {
+  "w_dev": 40,
+  "ambient_repeat": 1,
+  "inputs": "no64"
+ },
+ "caps": {
+  "amb_per_hour": 2.0,
+  "dev_fa_max": 2,
+  "playback_fa": 0.025,
+  "clean_fa": 0.015
+ },
+ "R3": null,
+ "n_feasible": 0,
+ "cv_ok": false
+}

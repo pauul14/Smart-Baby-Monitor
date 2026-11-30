@@ -1,0 +1,134 @@
+{
+ "note": "POST-SELECTION diagnostic, training out-of-fold only; C4 FAILED selection (no point within caps); nothing frozen; sim val and the 12 HW-10 snapshots NOT scored",
+ "strictest_point_3of5_0.99": {
+  "playback": {
+   "tp": 860,
+   "cries": 948,
+   "fp": 441,
+   "noncry": 4116,
+   "recall": 0.907,
+   "fa_rate": 0.1071
+  },
+  "clean": {
+   "tp": 306,
+   "cries": 316,
+   "fp": 98,
+   "noncry": 1372,
+   "recall": 0.968,
+   "fa_rate": 0.0714
+  },
+  "B1": {
+   "tp": 306,
+   "cries": 316,
+   "fp": 162,
+   "noncry": 1372,
+   "recall": 0.968,
+   "fa_rate": 0.1181
+  },
+  "B2": {
+   "tp": 283,
+   "cries": 316,
+   "fp": 155,
+   "noncry": 1372,
+   "recall": 0.896,
+   "fa_rate": 0.113
+  },
+  "B3": {
+   "tp": 271,
+   "cries": 316,
+   "fp": 124,
+   "noncry": 1372,
+   "recall": 0.858,
+   "fa_rate": 0.0904
+  },
+  "BQ": {
+   "tp": 184,
+   "cries": 316,
+   "fp": 71,
+   "noncry": 1372,
+   "recall": 0.582,
+   "fa_rate": 0.0517
+  },
+  "silence": {
+   "tp": 0,
+   "cries": 0,
+   "fp": 0,
+   "noncry": 320,
+   "recall": 0.0,
+   "fa_rate": 0.0
+  }
+ },
+ "patch_auc_all": 0.9242,
+ "patch_ap_all": 0.7921,
+ "noncry_patches_ge_0.99": {
+  "B0": 0.0529,
+  "B1": 0.0438,
+  "B2": 0.0417,
+  "B3": 0.0379,
+  "BQ": 0.0212
+ },
+ "cry_positive_patches_ge_0.99": {
+  "B0": 0.907,
+  "B1": 0.773,
+  "B2": 0.638,
+  "B3": 0.577,
+  "BQ": 0.419
+ },
+ "top_firing_noncry_categories_3of5_0.99_B0toB3": [
+  [
+   77,
+   456,
+   "speech"
+  ],
+  [
+   48,
+   96,
+   "cat"
+  ],
+  [
+   40,
+   96,
+   "siren"
+  ],
+  [
+   35,
+   96,
+   "hen"
+  ],
+  [
+   31,
+   96,
+   "sheep"
+  ],
+  [
+   30,
+   96,
+   "church_bells"
+  ],
+  [
+   28,
+   96,
+   "dog"
+  ],
+  [
+   26,
+   96,
+   "car_horn"
+  ],
+  [
+   25,
+   96,
+   "cow"
+  ],
+  [
+   23,
+   88,
+   "laughing"
+  ]
+ ],
+ "minimum_over_grid": {
+  "playback_fa": 0.1071,
+  "clean_fa": 0.0714,
+  "BQ_fa": 0.0517
+ }
+}

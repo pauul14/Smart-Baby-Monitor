@@ -1,0 +1,31 @@
+{
+ "utc": "2026-11-21T05:38:53+00:00",
+ "scope": "training data + code only; no validation/holdout read",
+ "class_balance": {
+  "sim_pos": 13065,
+  "sim_neg": 67698,
+  "board_cry_x40": 9240,
+  "board_noncry_x40": 24040,
+  "ambient_x1": 3511,
+  "global_oversampling_added_positives": 72944,
+  "board_effective_pos_vs_neg_after_global_balance": "~39.5k : 27.6k (1.43 : 1)",
+  "finding": "global oversampling inflates the already x40 board cry windows, so inside the board domain cry outweighs non-cry; candidate cause of room-noise alarms"
+ },
+ "host_vs_board": {
+  "finding": "host extractor resets per clip (tools/host/feat_cli.c), board resets once at boot; only the noise-floor tracker (rise 0.004 nats/frame ~0.25 nats/s) and first-frame flux carry state; the sim's 1-2 s lead-in re-converges the floor -> no material inconsistency found"
+ },
+ "ambient_alarm_timing": {
+  "c3f_oof_episodes_utc_at_0.9": [
+   "08:04:06",
+   "08:04:53",
+   "08:16:23",
+   "08:18:16"
+  ],
+  "board_baseline_cry_events": [
+   "08:35:44",
+   "08:50:48"
+  ],
+  "finding": "alarms are on ordinary room sound, not on the disclosed board cry events"
+ },
+ "weighting_ambient_vs_device": "ambient x1 vs device non-cry x40 is uneven, but ambient x4 was already tried in C3E (not selected)"
+}

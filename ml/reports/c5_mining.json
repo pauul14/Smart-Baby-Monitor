@@ -1,0 +1,107 @@
+{
+ "fold0": {
+  "n_scored": 251987,
+  "n_ge_0.5": 21123,
+  "n_added": 15000,
+  "top_categories": {
+   "speech": 2465,
+   "siren": 1435,
+   "cat": 986,
+   "hen": 774,
+   "dog": 640,
+   "frog": 565,
+   "laughing": 490,
+   "church_bells": 451,
+   "cow": 438,
+   "car_horn": 405,
+   "music_trumpet": 377,
+   "sheep": 374
+  },
+  "rows": 67449,
+  "iters": 100
+ },
+ "fold1": {
+  "n_scored": 264820,
+  "n_ge_0.5": 21225,
+  "n_added": 15000,
+  "top_categories": {
+   "speech": 3142,
+   "siren": 1075,
+   "frog": 894,
+   "cat": 720,
+   "church_bells": 645,
+   "sheep": 630,
+   "hen": 572,
+   "dog": 512,
+   "laughing": 411,
+   "pig": 380,
+   "cow": 379,
+   "music_trumpet": 366
+  },
+  "rows": 67543,
+  "iters": 119
+ },
+ "fold2": {
+  "n_scored": 254090,
+  "n_ge_0.5": 19865,
+  "n_added": 15000,
+  "top_categories": {
+   "speech": 2365,
+   "siren": 1128,
+   "cat": 863,
+   "dog": 645,
+   "frog": 628,
+   "sheep": 611,
+   "church_bells": 604,
+   "laughing": 501,
+   "hen": 496,
+   "car_horn": 480,
+   "rooster": 416,
+   "crow": 414
+  },
+  "rows": 68840,
+  "iters": 111
+ },
+ "fold3": {
+  "n_scored": 249029,
+  "n_ge_0.5": 21837,
+  "n_added": 15000,
+  "top_categories": {
+   "speech": 3606,
+   "siren": 1043,
+   "hen": 708,
+   "cat": 671,
+   "church_bells": 634,
+   "laughing": 592,
+   "sheep": 568,
+   "car_horn": 440,
+   "clock_alarm": 407,
+   "cow": 384,
+   "pig": 384,
+   "rooster": 365
+  },
+  "rows": 68216,
+  "iters": 140
+ },
+ "fold4": {
+  "n_scored": 241650,
+  "n_ge_0.5": 21519,
+  "n_added": 15000,
+  "top_categories": {
+   "speech": 3250,
+   "siren": 1301,
+   "hen": 680,
+   "frog": 653,
+   "sheep": 633,
+   "cat": 607,
+   "cow": 557,
+   "church_bells": 556,
+   "dog": 548,
+   "laughing": 449,
+   "car_horn": 389,
+   "music_trumpet": 372
+  },
+  "rows": 67956,
+  "iters": 116
+ }
+}

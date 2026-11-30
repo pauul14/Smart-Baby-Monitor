@@ -1,0 +1,103 @@
+# Build outputs and caches
+.pio/
+.pioenvs/
+.piolibdeps/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+backend/.venv/
+/build/
+*.o
+*.elf.map
+
+# Local reference material (third-party downloads, course PDF, prior repo clone)
+.ref/
+*.pdf
+
+# Claude/agent local files (never commit)
+CLAUDE.md
+claude.md
+.claude/
+
+# Secrets and local configuration (use the *.example files)
+secrets/
+config/local/
+*.local.json
+*.local.ini
+*.env
+.env
+backend/config.local.toml
+include/bm_secrets.h
+*.key
+*.pem
+!**/*.example.pem
+android/local.properties
+# Project CA written by tools/provision.py (generated per installation)
+android/app/src/main/res/raw/
+android/keystore*/
+*.jks
+*.keystore
+
+# Runtime databases and private audio
+backend/data/
+*.sqlite
+*.sqlite3
+*.db
+ml/data/
+*.wav
+*.flac
+*.ogg
+*.mp3
+!ml/test_audio_manifest/**
+
+# Android build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+android/captures/
+*.apk
+*.aab
+
+# IDE
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Local development tools (Android Studio, SDK) - never committed
+.tools/
+
+# Archived firmware images and raw board dumps (kept locally, not published)
+evidence/hardware/images/
+evidence/hardware/**/flash_*.bin
+android/dist/
+
+# SYNTHETIC UI fixture mode switch (local only)
+tools/ui/fixture_mode.txt
+
+# Local evidence and generated artifacts
+evidence/**
+!evidence/**/
+!evidence/hardware/**/SESSION.md
+!evidence/hardware/**/FINDING_*.md
+!evidence/hardware/**/DEVIATION_*.md
+!evidence/offline/backend_tls_selftest.json
+!evidence/offline/offline_checks_latest.json
+!evidence/offline/flash_sector_map.json
+evidence/phone/
+evidence/hardware/images/
+ml/reports/*.log
+*.pcm
+*.m4a
+*.exe
+*.elf
+*.bin
+*.npz
+*.npy

@@ -1,0 +1,13 @@
+{
+  "name": "mbedtls",
+  "version": "3.6.8",
+  "description": "Mbed TLS 3.6.8 LTS (Apache-2.0 OR GPL-2.0-or-later), vendored unmodified from the official release archive mbedtls-3.6.8.tar.bz2 (SHA-256 bc54b818e87f49c0b3281dd85d24adaede0e63b4e822e3fbd49c005a38b9595b). Only library/ and include/ are kept. Configuration: src/net/bm_mbedtls_config.h.",
+  "license": "Apache-2.0",
+  "frameworks": "stm32cube",
+  "platforms": "ststm32",
+  "build": {
+    "includeDir": "include",
+    "srcDir": "library",
+    "srcFilter": ["+<*.c>"]
+  }
+}

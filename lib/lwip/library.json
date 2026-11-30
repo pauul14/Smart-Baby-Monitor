@@ -1,0 +1,13 @@
+{
+  "name": "lwip",
+  "version": "2.2.1",
+  "description": "lwIP 2.2.1 (BSD-3-Clause), vendored unmodified from the official tag STABLE-2_2_1_RELEASE archive (SHA-256 ce0b7461c0ad9602c376f0bf07c5eb7253b48c7bf66f011c6bf3e2a96731c539). Core, IPv4, Ethernet only. Port/config: src/net/lwipopts.h, src/net/arch/cc.h, src/net/net_port.c.",
+  "license": "BSD-3-Clause",
+  "frameworks": "stm32cube",
+  "platforms": "ststm32",
+  "build": {
+    "includeDir": "src/include",
+    "srcDir": "src",
+    "srcFilter": ["+<core/*.c>", "+<core/ipv4/*.c>", "+<netif/ethernet.c>"]
+  }
+}

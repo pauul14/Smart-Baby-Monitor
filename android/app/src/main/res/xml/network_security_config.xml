@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- No cleartext HTTP anywhere. Server trust is pinned in code (ApiClient: only res/raw/bm_ca.pem). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

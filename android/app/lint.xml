@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- Single-language (English) classroom prototype: status lines are composed from live data. -->
+    <issue id="SetTextI18n" severity="ignore" />
+    <!-- compileSdk/targetSdk 36 is the SDK the user approved installing (2026-11-18); 37 not installed. -->
+    <issue id="OldTargetApi" severity="informational" />
+    <!-- android:allowBackup="false" already disables backup and device transfer on API 26-30
+         (incl. the Android 10 test phone); dataExtractionRules covers API 31+. -->
+    <issue id="DataExtractionRules" severity="ignore" />
+    <!-- compileSdk 37 / androidx.core 1.19.x need Android 37, which was NOT approved for install;
+         core-ktx is pinned to 1.18.0, the newest release with minCompileSdk 36. -->
+    <issue id="GradleDependency" severity="informational" />
+</lint>

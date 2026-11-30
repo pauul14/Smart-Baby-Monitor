@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Floating dock capsule: opaque (no blur available cheaply on Android 10, and see-through text looks messy),
+     a shade lighter than the cards with a light rim + elevation shadow so it reads as cut out above the page. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/dock_bg" />
+    <corners android:radius="30dp" />
+    <stroke android:width="1dp" android:color="@color/dock_stroke" />
+</shape>

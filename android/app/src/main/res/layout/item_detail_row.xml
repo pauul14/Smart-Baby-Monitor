@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Room sensor row: icon, label + status + threshold, value + unit. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/ListRow"
+    android:paddingTop="14dp" android:paddingBottom="14dp" android:gravity="top" android:focusable="true">
+    <ImageView android:id="@+id/dr_icon" android:layout_width="20dp" android:layout_height="20dp"
+        android:layout_marginTop="2dp" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:layout_marginStart="12dp" android:layout_marginEnd="10dp" android:orientation="vertical"
+        android:importantForAccessibility="no">
+        <TextView android:id="@+id/dr_label" style="@style/Text.BodyStrong" />
+        <TextView android:id="@+id/dr_status" style="@style/Text.Footnote" android:layout_marginTop="2dp" />
+        <TextView android:id="@+id/dr_threshold" style="@style/Text.Footnote" android:textSize="12sp"
+            android:layout_marginTop="2dp" />
+    </LinearLayout>
+    <TextView android:id="@+id/dr_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textSize="22sp" android:fontFamily="sans-serif-medium" android:textColor="@color/text_primary"
+        android:importantForAccessibility="no" />
+    <TextView android:id="@+id/dr_unit" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginStart="3dp" android:textSize="14sp" android:textColor="@color/text_secondary"
+        android:importantForAccessibility="no" />
+</LinearLayout>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DARK mode (default): minimal charcoal / mint palette (user tokens 2026-11-19). Contrast checked: text 13:1,
+     secondary 6.9:1, mint 9.8:1, warn/danger >= 6.5:1 on cards; dark text on mint buttons 11.4:1; tertiary only for
+     the large "—" placeholder (>= 3:1). Notification accents stay dark: Android 10 draws them on a light shade. -->
+<resources>
+    <color name="bg">#171C20</color>
+    <color name="card">#232B30</color>
+    <color name="card_stroke">#2E383E</color>
+    <color name="hairline">#313B41</color>
+    <color name="field">#1A2125</color>
+    <color name="text_primary">#F1F4F2</color>
+    <color name="text_secondary">#AAB6B5</color>
+    <color name="text_tertiary">#7F8C8B</color>
+    <color name="accent">#B7DDCF</color>
+    <color name="on_accent">#10211B</color>
+    <color name="accent_tint">#26352F</color>
+    <color name="ok">#8FD3A9</color>
+    <color name="ok_tint">#26352F</color>
+    <color name="warn">#F2B66D</color>
+    <color name="warn_tint">#3A3123</color>
+    <color name="danger">#FF8F87</color>
+    <color name="danger_tint">#3D2629</color>
+    <color name="wait">#9DBDF5</color>
+    <color name="neutral_tint">#2C353A</color>
+    <color name="disabled_bg">#333E43</color>
+    <color name="disabled_text">#7F8C8B</color>
+    <color name="pressed_overlay">#33000000</color>
+    <color name="notif_accent">#2E6B58</color>
+    <color name="notif_alert">#B3261E</color>
+    <color name="dock_indicator">#3E6053</color>
+    <color name="dock_bg">#2A343A</color>
+    <color name="dock_stroke">#3E4A51</color>
+    <!-- Home card gradients: start colour breathes between base and _hi (fades into the card colour) -->
+    <color name="grad_ok">#2E4A41</color>
+    <color name="grad_ok_hi">#3A5F52</color>
+    <color name="grad_warn">#4E3D24</color>
+    <color name="grad_warn_hi">#664F2C</color>
+    <color name="grad_danger">#5A2B30</color>
+    <color name="grad_danger_hi">#7D3239</color>
+    <color name="grad_wait">#2A3F62</color>
+    <color name="grad_wait_hi">#35507E</color>
+    <color name="grad_neutral">#2D373C</color>
+    <color name="grad_neutral_hi">#36424A</color>
+</resources>

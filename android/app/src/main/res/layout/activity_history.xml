@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    tools:ignore="MergeRootFrame">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:paddingBottom="82dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:layout_marginTop="12dp"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageButton android:id="@+id/btn_back" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="@drawable/bg_chip" android:src="@drawable/ic_arrow_back"
+            app:tint="@color/text_primary" android:contentDescription="@string/back" />
+        <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        <!-- Reset history on THIS phone (server records are kept) -->
+        <Button android:id="@+id/btn_reset" style="@style/Button.Reset" android:text="@string/reset_history" />
+    </LinearLayout>
+    <TextView style="@style/Text.LargeTitle" android:accessibilityHeading="true" tools:targetApi="28"
+        android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:layout_marginTop="10dp"
+        android:minHeight="48dp" android:gravity="center_vertical" android:text="@string/title_history" />
+    <EditText android:id="@+id/history_filter" style="@style/Field" android:background="@drawable/bg_search"
+        android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:layout_marginTop="12dp"
+        android:drawableStart="@drawable/ic_search" android:drawablePadding="10dp" app:drawableTint="@color/text_secondary"
+        android:hint="@string/history_filter_hint" android:inputType="text" android:importantForAutofill="no"
+        android:imeOptions="actionSearch" />
+    <TextView android:id="@+id/history_status" style="@style/Text.Footnote" android:minHeight="32dp"
+        android:gravity="center_vertical" android:background="?attr/selectableItemBackground" android:layout_marginStart="24dp"
+        android:layout_marginEnd="20dp" android:layout_marginTop="12dp" android:layout_marginBottom="8dp"
+        android:accessibilityLiveRegion="polite" />
+    <LinearLayout android:id="@+id/history_empty" style="@style/Card" android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp" android:gravity="center_horizontal" android:paddingTop="28dp"
+        android:paddingBottom="28dp" android:visibility="gone">
+        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_nav_history"
+            app:tint="@color/text_secondary" android:importantForAccessibility="no" />
+        <TextView android:id="@+id/empty_title" style="@style/Text.BodyStrong" android:textSize="18sp"
+            android:layout_marginTop="10dp" android:gravity="center" />
+        <TextView android:id="@+id/empty_body" style="@style/Text.Footnote" android:gravity="center"
+            android:layout_marginTop="6dp" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/history_card" style="@style/Card.List" android:layout_height="0dp"
+        android:layout_weight="1" android:layout_marginStart="20dp" android:layout_marginEnd="20dp"
+        android:layout_marginBottom="12dp">
+        <ListView android:id="@+id/history_list" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:divider="@drawable/divider_inset"
+            android:dividerHeight="1dp" android:clipToPadding="false" android:listSelector="@android:color/transparent" />
+    </LinearLayout>
+    <Space android:id="@+id/history_spacer" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:visibility="gone" />
+    </LinearLayout>
+    <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@+id/bottom_nav"
+        style="@style/TabBar" app:menu="@menu/nav_main" />
+</FrameLayout>

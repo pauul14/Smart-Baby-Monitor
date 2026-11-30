@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LIGHT mode (toggle in the Home header): soft grey-green background (not white), white cards, deep-green accent.
+     Contrast checked 2026-11-19: text >= 12:1, secondary >= 4.6:1 (also on the card gradients), warn/danger/wait
+     >= 4.2:1 (large headlines), white on the accent button 5.5:1; tertiary only for the large "—" (>= 3:1). -->
+<resources>
+    <color name="bg">#EDF1EF</color>
+    <color name="card">#FFFFFF</color>
+    <color name="card_stroke">#DCE3E0</color>
+    <color name="hairline">#E2E8E5</color>
+    <color name="field">#F3F6F5</color>
+    <color name="text_primary">#15201C</color>
+    <color name="text_secondary">#56625F</color>
+    <color name="text_tertiary">#7E8A87</color>
+    <color name="accent">#276A57</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="accent_tint">#DCEFE7</color>
+    <color name="ok">#2B7A4B</color>
+    <color name="ok_tint">#DCEFE7</color>
+    <color name="warn">#985300</color>
+    <color name="warn_tint">#FBEBD3</color>
+    <color name="danger">#BA2129</color>
+    <color name="danger_tint">#FBE1E1</color>
+    <color name="wait">#2F5BA8</color>
+    <color name="neutral_tint">#E6EBE9</color>
+    <color name="disabled_bg">#E1E6E4</color>
+    <color name="disabled_text">#7E8A87</color>
+    <color name="pressed_overlay">#22000000</color>
+    <color name="notif_accent">#2E6B58</color>
+    <color name="notif_alert">#B3261E</color>
+    <color name="dock_indicator">#D3ECE1</color>
+    <color name="dock_bg">#FFFFFF</color>
+    <color name="dock_stroke">#D6DEDA</color>
+    <color name="grad_ok">#CFEBDF</color>
+    <color name="grad_ok_hi">#BCE3D2</color>
+    <color name="grad_warn">#F7E1BF</color>
+    <color name="grad_warn_hi">#F2D19F</color>
+    <color name="grad_danger">#F8D2D2</color>
+    <color name="grad_danger_hi">#F3BABA</color>
+    <color name="grad_wait">#D6E2F5</color>
+    <color name="grad_wait_hi">#C3D5F1</color>
+    <color name="grad_neutral">#E3E8E6</color>
+    <color name="grad_neutral_hi">#D8DFDC</color>
+</resources>

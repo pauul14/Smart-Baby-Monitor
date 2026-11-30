@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home: quiet overview under a floating dock. Header = baby mark + alerts bell (count badge). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    tools:ignore="MergeRootFrame">
+    <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp"
+            android:paddingTop="14dp" android:paddingBottom="96dp">
+
+            <!-- Header: logo (left), alerts (right) -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false">
+                <FrameLayout android:id="@+id/logo" android:layout_width="48dp" android:layout_height="48dp"
+                    android:background="@drawable/bg_dot" android:backgroundTint="@color/accent_tint"
+                    android:contentDescription="@string/title_main" android:focusable="true"
+                    android:importantForAccessibility="yes">
+                    <ImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center"
+                        android:src="@drawable/ic_baby" app:tint="@color/accent" android:importantForAccessibility="no" />
+                </FrameLayout>
+                <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+                <FrameLayout android:id="@+id/btn_theme" android:layout_width="48dp" android:layout_height="48dp"
+                    android:layout_marginTop="4dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_chip"
+                    android:foreground="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+                    <ImageView android:id="@+id/theme_icon" android:layout_width="22dp" android:layout_height="22dp"
+                        android:layout_gravity="center" app:tint="@color/text_primary" android:importantForAccessibility="no" />
+                </FrameLayout>
+                <FrameLayout android:id="@+id/btn_alerts" android:layout_width="52dp" android:layout_height="52dp"
+                    android:clickable="true" android:focusable="true" android:accessibilityLiveRegion="polite">
+                    <FrameLayout android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="bottom|start"
+                        android:background="@drawable/bg_chip" android:foreground="?attr/selectableItemBackground"
+                        android:duplicateParentState="true" android:importantForAccessibility="no">
+                        <ImageView android:id="@+id/alerts_icon" android:layout_width="24dp" android:layout_height="24dp"
+                            android:layout_gravity="center" android:src="@drawable/ic_bell" app:tint="@color/text_primary"
+                            android:importantForAccessibility="no" />
+                    </FrameLayout>
+                    <TextView android:id="@+id/alerts_badge" android:layout_width="wrap_content" android:layout_height="20dp"
+                        android:layout_gravity="top|end" android:minWidth="20dp" android:gravity="center"
+                        android:paddingStart="5dp" android:paddingEnd="5dp" android:background="@drawable/bg_badge"
+                        android:textSize="11sp" android:fontFamily="sans-serif-medium" android:textColor="@color/bg"
+                        android:visibility="gone" android:importantForAccessibility="no" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- One tappable connection summary -> Connection details -->
+            <LinearLayout android:id="@+id/row_connection" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="14dp" android:minHeight="48dp"
+                android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_chip"
+                android:foreground="?attr/selectableItemBackground" android:paddingStart="14dp" android:paddingEnd="10dp"
+                android:paddingTop="8dp" android:paddingBottom="8dp" android:clickable="true" android:focusable="true">
+                <View android:id="@+id/conn_dot" android:layout_width="8dp" android:layout_height="8dp"
+                    android:background="@drawable/bg_dot" android:importantForAccessibility="no" />
+                <TextView android:id="@+id/conn_text" style="@style/Text.Subhead" android:layout_width="0dp"
+                    android:layout_weight="1" android:layout_marginStart="10dp" android:textSize="15sp"
+                    android:importantForAccessibility="no" />
+                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_right"
+                    app:tint="@color/text_secondary" android:importantForAccessibility="no" />
+            </LinearLayout>
+
+            <!-- Two main cards -->
+            <include android:id="@+id/card_sound" layout="@layout/view_main_card" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="16dp" />
+            <include android:id="@+id/card_room" layout="@layout/view_main_card" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+
+            <!-- Monitoring control -->
+            <LinearLayout android:id="@+id/monitor_card" style="@style/Card" android:layout_marginTop="12dp"
+                android:paddingTop="8dp" android:paddingBottom="14dp">
+                <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/sw_monitor"
+                    style="@style/Switch" android:text="@string/monitoring_switch" />
+                <TextView android:id="@+id/tv_monitor_note" style="@style/Text.Footnote" />
+            </LinearLayout>
+
+            <!-- About (disclaimer, requirement R35) stays one tap away here and in Settings -> About -->
+            <TextView android:id="@+id/tv_footer" style="@style/Text.Footnote" android:layout_marginTop="16dp"
+                android:gravity="center" android:minHeight="48dp" android:text="@string/footer_disclaimer"
+                android:background="?attr/selectableItemBackground" android:focusable="true" android:clickable="true" />
+        </LinearLayout>
+    </ScrollView>
+    <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@+id/bottom_nav"
+        style="@style/TabBar" app:menu="@menu/nav_main" />
+</FrameLayout>

@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Baby Monitor (class)</string>
+    <string name="title_main">Baby Monitor</string>
+    <string name="title_history">History</string>
+    <string name="title_settings">Settings</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Disclaimer (requirement R35): full text in About, one-line reminder on the dashboard -->
+    <string name="about">About this prototype</string>
+    <string name="about_body">Classroom prototype (BCA182 Project 1). It is NOT a medical or safety device and cannot replace direct adult supervision.\n\nReadings come from the RT-Spark monitor through the laptop server on your home Wi-Fi. A dash (—), \"Unknown\" or \"Not current\" means there is no current reading. It never means the room is safe.\n\nCrying detection is an on-device estimate and can miss crying or react to other sounds. Always check the baby in person.</string>
+    <string name="footer_disclaimer">Classroom prototype · not a medical device · About</string>
+    <string name="ok">OK</string>
+
+    <!-- Dashboard -->
+    <string name="loading">Loading…</string>
+    <string name="monitoring_switch">Background monitoring</string>
+    <string name="monitoring_off_note">This phone will not notify you, even when the board is connected.</string>
+    <string name="monitoring_on_note">Checking the server for new alerts in the background.</string>
+    <string name="acknowledge">Acknowledge</string>
+    <string name="acknowledge_all">Acknowledge all</string>
+    <string name="acknowledge_all_sending">Acknowledging…</string>
+    <plurals name="acknowledge_all_progress">
+        <item quantity="one">%1$d of %2$d alert acknowledged</item>
+        <item quantity="other">%1$d of %2$d alerts acknowledged</item>
+    </plurals>
+    <plurals name="acknowledge_all_done">
+        <item quantity="one">%1$d alert acknowledged</item>
+        <item quantity="other">All %1$d alerts acknowledged</item>
+    </plurals>
+    <plurals name="acknowledge_all_partial">
+        <item quantity="one">Acknowledged: %1$d. %2$d alert failed. Tap Acknowledge all to retry remaining alerts.</item>
+        <item quantity="other">Acknowledged: %1$d. %2$d alerts failed. Tap Acknowledge all to retry remaining alerts.</item>
+    </plurals>
+
+    <!-- History -->
+    <string name="history_filter_hint">Search events and readings</string>
+
+    <!-- Settings -->
+    <string name="section_connection">Server connection</string>
+    <string name="server_address_label">Server address</string>
+    <string name="server_address_note">Your laptop, for example https://192.168.0.104:8443</string>
+    <string name="app_token_label">App token</string>
+    <string name="app_token_note">From tokens.txt. Stored only on this phone and always hidden.</string>
+    <string name="save">Save and test connection</string>
+    <string name="section_notifications">Notifications</string>
+    <string name="notify_env_label">Room-condition alerts</string>
+    <string name="notify_env_note">Temperature, humidity and light. Crying and board-offline alerts are always shown while background monitoring is on.</string>
+    <string name="section_thresholds">Alert thresholds</string>
+    <string name="section_policy">Server rules</string>
+    <string name="section_about">About</string>
+    <string name="version_label">App version</string>
+
+    <!-- Home overview + detail pages -->
+    <string name="card_sound">Sound</string>
+    <string name="card_room">Room</string>
+    <string name="page_sound">Sound</string>
+    <string name="page_room">Room</string>
+    <string name="page_connection">Connection</string>
+    <string name="page_alerts">Alerts</string>
+    <string name="back">Back</string>
+    <string name="reset_history">Reset</string>
+</resources>

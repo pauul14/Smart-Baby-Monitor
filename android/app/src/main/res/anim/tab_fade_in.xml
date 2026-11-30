@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Brief cross-fade between tabs; scaled (or removed) by the system "Transition animation scale" setting. -->
+<alpha xmlns:android="http://schemas.android.com/apk/res/android" android:duration="140"
+    android:fromAlpha="0" android:toAlpha="1" android:interpolator="@android:interpolator/decelerate_quad" />
